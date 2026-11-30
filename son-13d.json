@@ -1,6 +1,105 @@
 {
-  "guncellendi": "2026-11-28T04:06:42.811Z",
+  "guncellendi": "2026-11-30T18:52:32.999Z",
   "kayitlar": [
+    {
+      "tarih": "2026-11-13",
+      "dosyalama": "2026-11-30T17:47:20Z",
+      "ticker": "SGRP",
+      "sirket": "SPAR Group, Inc.",
+      "bildiren": "BROWN ROBERT G/ ve diğerleri",
+      "pay_yuzde": 27.3,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1004989/000109039426000015/0001090394-26-000015-index.htm"
+    },
+    {
+      "tarih": "2026-11-26",
+      "dosyalama": "2026-11-30T15:05:01Z",
+      "ticker": "VNET",
+      "sirket": "VNET Group, Inc.",
+      "bildiren": "PJ Millennium Limited Partnership ve diğerleri",
+      "pay_yuzde": 38.1,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1508475/000110465926132655/0001104659-26-132655-index.htm"
+    },
+    {
+      "tarih": "2026-11-23",
+      "dosyalama": "2026-11-30T14:04:34Z",
+      "ticker": "CUE",
+      "sirket": "Cue Biopharma, Inc.",
+      "bildiren": "OTSUKA Co., Ltd.",
+      "pay_yuzde": 8.83,
+      "tur": "13G",
+      "degisiklik": false,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1645460/000121465926014839/0001214659-26-014839-index.htm"
+    },
+    {
+      "tarih": "2026-11-03",
+      "dosyalama": "2026-11-30T13:55:37Z",
+      "ticker": "ADMQ",
+      "sirket": "ADM ENDEAVORS, INC.",
+      "bildiren": "Womack Financial LLC",
+      "pay_yuzde": 8.8,
+      "tur": "13G",
+      "degisiklik": false,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1588014/000210707926000012/0002107079-26-000012-index.htm"
+    },
+    {
+      "tarih": "2026-11-20",
+      "dosyalama": "2026-11-30T12:30:44Z",
+      "ticker": "EVRL",
+      "sirket": "Everli Global Holdings Inc.",
+      "bildiren": "Palella Holdings LLC ve diğerleri",
+      "pay_yuzde": 52.01,
+      "tur": "13D",
+      "degisiklik": false,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/2016221/000121390026124667/0001213900-26-124667-index.htm"
+    },
+    {
+      "tarih": "2026-11-30",
+      "dosyalama": "2026-11-30T12:00:26Z",
+      "ticker": "GDTC",
+      "sirket": "CytoMed Therapeutics Ltd",
+      "bildiren": "Choo Chee Kong",
+      "pay_yuzde": 26.18,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1873093/000149315226054568/0001493152-26-054568-index.htm"
+    },
+    {
+      "tarih": "2026-11-20",
+      "dosyalama": "2026-11-30T11:18:06Z",
+      "ticker": "AVZO",
+      "sirket": "Avenzo Therapeutics, Inc.",
+      "bildiren": "Deep Track Capital, LP ve diğerleri",
+      "pay_yuzde": 5.14,
+      "tur": "13G",
+      "degisiklik": false,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1739410/000117266126005480/0001172661-26-005480-index.htm"
+    },
+    {
+      "tarih": "2026-11-25",
+      "dosyalama": "2026-11-30T11:17:30Z",
+      "ticker": "BOLT",
+      "sirket": "Bolt Biotherapeutics, Inc.",
+      "bildiren": "Deep Track Capital, LP ve diğerleri",
+      "pay_yuzde": 5.15,
+      "tur": "13G",
+      "degisiklik": false,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1641281/000117266126005479/0001172661-26-005479-index.htm"
+    },
+    {
+      "tarih": "2026-11-23",
+      "dosyalama": "2026-11-30T11:16:32Z",
+      "ticker": "EVRL",
+      "sirket": "Everli Global Holdings Inc.",
+      "bildiren": "YA II PN, Ltd. ve diğerleri",
+      "pay_yuzde": 6.3,
+      "tur": "13G",
+      "degisiklik": false,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/2016221/000110465926132577/0001104659-26-132577-index.htm"
+    },
     {
       "tarih": "2026-11-27",
       "dosyalama": "2026-11-28T02:58:24Z",
@@ -761,17 +860,6 @@
       "sec_link": "https://www.sec.gov/Archives/edgar/data/1843974/000106299326006269/0001062993-26-006269-index.htm"
     },
     {
-      "tarih": "2026-11-20",
-      "dosyalama": "2026-11-24T23:34:59Z",
-      "ticker": "MDA",
-      "sirket": "MDA Space Ltd.",
-      "bildiren": "CSG SPACE A.S. ve diğerleri",
-      "pay_yuzde": 9.5,
-      "tur": "13D",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1857047/000121390026123797/0001213900-26-123797-index.htm"
-    },
-    {
       "tarih": "2026-11-18",
       "dosyalama": "2026-11-24T23:10:29Z",
       "ticker": "XTIA",
@@ -792,28 +880,6 @@
       "tur": "13G",
       "degisiklik": true,
       "sec_link": "https://www.sec.gov/Archives/edgar/data/65770/000205845126000003/0002058451-26-000003-index.htm"
-    },
-    {
-      "tarih": "2026-11-20",
-      "dosyalama": "2026-11-24T22:16:00Z",
-      "ticker": "MNR",
-      "sirket": "Mach Natural Resources LP",
-      "bildiren": "BCE-Mach Aggregator LLC ve diğerleri",
-      "pay_yuzde": 44,
-      "tur": "13D",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1980088/000121390026123754/0001213900-26-123754-index.htm"
-    },
-    {
-      "tarih": "2026-11-20",
-      "dosyalama": "2026-11-24T21:59:55Z",
-      "ticker": "EMPD",
-      "sirket": "Empery Digital Inc.",
-      "bildiren": "Brown, Tice ve diğerleri",
-      "pay_yuzde": 2.3,
-      "tur": "13D",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1829794/000199937126026221/0001999371-26-026221-index.htm"
     },
     {
       "tarih": "2026-11-17",
@@ -847,17 +913,6 @@
       "tur": "13G",
       "degisiklik": true,
       "sec_link": "https://www.sec.gov/Archives/edgar/data/1739410/000031506626002968/0000315066-26-002968-index.htm"
-    },
-    {
-      "tarih": "2026-11-17",
-      "dosyalama": "2026-11-24T21:22:35Z",
-      "ticker": "VNDA",
-      "sirket": "Vanda Pharmaceuticals Inc.",
-      "bildiren": "Mihael Hristos Polymeropoulos",
-      "pay_yuzde": 5.01,
-      "tur": "13D",
-      "degisiklik": false,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1347178/000119312526475804/0001193125-26-475804-index.htm"
     },
     {
       "tarih": "2026-11-24",
@@ -1045,61 +1100,6 @@
       "tur": "13G",
       "degisiklik": false,
       "sec_link": "https://www.sec.gov/Archives/edgar/data/1907709/000114036126045329/0001140361-26-045329-index.htm"
-    },
-    {
-      "tarih": "2026-11-16",
-      "dosyalama": "2026-11-23T21:34:55Z",
-      "ticker": "WWB",
-      "sirket": "Windward Bio Group AG",
-      "bildiren": "Novo Holdings A/S",
-      "pay_yuzde": 11.4,
-      "tur": "13G",
-      "degisiklik": false,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/2145089/000138832526000055/0001388325-26-000055-index.htm"
-    },
-    {
-      "tarih": "2026-11-16",
-      "dosyalama": "2026-11-23T21:23:28Z",
-      "ticker": "WWB",
-      "sirket": "Windward Bio Group AG",
-      "bildiren": "RA Capital Management, L.P. ve diğerleri",
-      "pay_yuzde": 8.1,
-      "tur": "13G",
-      "degisiklik": false,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/2145089/000134682426000303/0001346824-26-000303-index.htm"
-    },
-    {
-      "tarih": "2026-11-17",
-      "dosyalama": "2026-11-23T21:15:27Z",
-      "ticker": "IMDX",
-      "sirket": "Insight Molecular Diagnostics Inc.",
-      "bildiren": "Patrick W. Smith ve diğerleri",
-      "pay_yuzde": 10.7,
-      "tur": "13G",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1642380/000149315226053762/0001493152-26-053762-index.htm"
-    },
-    {
-      "tarih": "2026-09-30",
-      "dosyalama": "2026-11-23T21:09:15Z",
-      "ticker": "BRRK",
-      "sirket": "Bluerock Acquisition Corp. II",
-      "bildiren": "TD SECURITIES (USA) LLC ve diğerleri",
-      "pay_yuzde": 0,
-      "tur": "13G",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/2098410/000080301226000066/0000803012-26-000066-index.htm"
-    },
-    {
-      "tarih": "2026-11-16",
-      "dosyalama": "2026-11-23T21:05:26Z",
-      "ticker": "SPCB",
-      "sirket": "SuperCom Ltd",
-      "bildiren": "Joshua C. Adam ve diğerleri",
-      "pay_yuzde": 6,
-      "tur": "13G",
-      "degisiklik": false,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1291855/000116169726000263/0001161697-26-000263-index.htm"
     }
   ]
 }
