@@ -1,6 +1,19 @@
 {
-  "guncellendi": "2026-12-02T01:50:55.664Z",
+  "guncellendi": "2026-12-02T08:33:50.004Z",
   "kayitlar": [
+    {
+      "tarih": "2026-12-01",
+      "dosyalama": "2026-12-02T02:49:57Z",
+      "ticker": "BLKB",
+      "sirket": "BLACKBAUD INC",
+      "kisi": "CLEARLAKE CAPITAL GROUP, L.P.",
+      "unvan": "10% Owner",
+      "tur": "satim",
+      "adet": 8000000,
+      "fiyat": 51.77,
+      "toplam_usd": 414160000,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1688282/000090514826005194/0000905148-26-005194-index.htm"
+    },
     {
       "tarih": "2026-11-27",
       "dosyalama": "2026-12-02T00:35:09Z",
@@ -637,19 +650,6 @@
       "fiyat": 47.4792,
       "toplam_usd": 1589079.73,
       "sec_link": "https://www.sec.gov/Archives/edgar/data/2093167/000209316726000011/0002093167-26-000011-index.htm"
-    },
-    {
-      "tarih": "2026-11-27",
-      "dosyalama": "2026-11-30T23:30:38Z",
-      "ticker": "AAPL",
-      "sirket": "Apple Inc.",
-      "kisi": "Khan Sabih",
-      "unvan": "COO",
-      "tur": "satim",
-      "adet": 110000,
-      "fiyat": 352.82,
-      "toplam_usd": 38810200,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/2078476/000114036126046128/0001140361-26-046128-index.htm"
     }
   ]
 }
