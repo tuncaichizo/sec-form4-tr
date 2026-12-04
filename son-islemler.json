@@ -1,6 +1,19 @@
 {
-  "guncellendi": "2026-12-04T07:15:19.604Z",
+  "guncellendi": "2026-12-04T14:35:28.963Z",
   "kayitlar": [
+    {
+      "tarih": "2026-12-02",
+      "dosyalama": "2026-12-04T13:14:30Z",
+      "ticker": "AFL",
+      "sirket": "AFLAC INC",
+      "kisi": "Japan Post Holdings Co., Ltd.",
+      "unvan": "10% Owner",
+      "tur": "satim",
+      "adet": 15200,
+      "fiyat": 125.1686,
+      "toplam_usd": 1902562.3,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1783464/000110465926134601/0001104659-26-134601-index.htm"
+    },
     {
       "tarih": "2026-12-01",
       "dosyalama": "2026-12-04T02:32:55Z",
@@ -637,19 +650,6 @@
       "fiyat": 17.6735,
       "toplam_usd": 1578827.45,
       "sec_link": "https://www.sec.gov/Archives/edgar/data/1761918/000119312526487288/0001193125-26-487288-index.htm"
-    },
-    {
-      "tarih": "2026-12-01",
-      "dosyalama": "2026-12-03T22:33:41Z",
-      "ticker": "ERAS",
-      "sirket": "Erasca, Inc.",
-      "kisi": "Morris Shannon",
-      "unvan": "Chief Medical Officer",
-      "tur": "satim",
-      "adet": 314872,
-      "fiyat": 17.63,
-      "toplam_usd": 5551193.36,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1973527/000119312526487286/0001193125-26-487286-index.htm"
     }
   ]
 }

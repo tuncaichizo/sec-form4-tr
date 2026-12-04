@@ -1,6 +1,61 @@
 {
-  "guncellendi": "2026-12-04T07:18:35.082Z",
+  "guncellendi": "2026-12-04T14:40:02.869Z",
   "kayitlar": [
+    {
+      "tarih": "2026-11-30",
+      "dosyalama": "2026-12-04T14:39:16Z",
+      "ticker": "VGI",
+      "sirket": "Virtus Global Multi-Sector Income Fund",
+      "bildiren": "Sit Investment Associates, Inc. ve diğerleri",
+      "pay_yuzde": 23.4,
+      "tur": "13G",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1528811/000121390026126695/0001213900-26-126695-index.htm"
+    },
+    {
+      "tarih": "2026-11-30",
+      "dosyalama": "2026-12-04T14:27:48Z",
+      "ticker": "ELS",
+      "sirket": "Equity Lifestyle Properties, Inc.",
+      "bildiren": "Cohen & Steers, Inc. ve diğerleri",
+      "pay_yuzde": 4.72,
+      "tur": "13G",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/895417/000119312526487807/0001193125-26-487807-index.htm"
+    },
+    {
+      "tarih": "2026-06-26",
+      "dosyalama": "2026-12-04T13:30:41Z",
+      "ticker": "DSC",
+      "sirket": "DSC Holdings Ltd.",
+      "bildiren": "Primavera Capital Management Ltd ve diğerleri",
+      "pay_yuzde": 9.8,
+      "tur": "13G",
+      "degisiklik": false,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1966041/000094562126001500/0000945621-26-001500-index.htm"
+    },
+    {
+      "tarih": "2026-12-04",
+      "dosyalama": "2026-12-04T11:10:44Z",
+      "ticker": "PW",
+      "sirket": "Power REIT",
+      "bildiren": "Bradley & Daytona Railway and Land Co. LLC ve diğerleri",
+      "pay_yuzde": 5.2,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1532619/000200513826000014/0002005138-26-000014-index.htm"
+    },
+    {
+      "tarih": "2024-05-31",
+      "dosyalama": "2026-12-04T11:02:30Z",
+      "ticker": "KBDC",
+      "sirket": "Kayne Anderson BDC, Inc.",
+      "bildiren": "San Bernardino County Employees' Retirement Association",
+      "pay_yuzde": 7.2,
+      "tur": "13G",
+      "degisiklik": false,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1747172/000114036126046915/0001140361-26-046915-index.htm"
+    },
     {
       "tarih": "2026-12-01",
       "dosyalama": "2026-12-04T02:36:42Z",
@@ -1036,50 +1091,6 @@
       "sec_link": "https://www.sec.gov/Archives/edgar/data/1513845/000159588826000174/0001595888-26-000174-index.htm"
     },
     {
-      "tarih": "2026-12-02",
-      "dosyalama": "2026-12-02T21:05:20Z",
-      "ticker": "RMBI",
-      "sirket": "Richmond Mutual Bancorporation, Inc.",
-      "bildiren": "Douglas Eden",
-      "pay_yuzde": 8.3,
-      "tur": "13G",
-      "degisiklik": false,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1767837/000149315226054993/0001493152-26-054993-index.htm"
-    },
-    {
-      "tarih": "2026-12-02",
-      "dosyalama": "2026-12-02T21:05:20Z",
-      "ticker": "HWBK",
-      "sirket": "Hawthorn Bancshares, Inc.",
-      "bildiren": "Douglas Eden",
-      "pay_yuzde": 9.8,
-      "tur": "13G",
-      "degisiklik": false,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/893847/000149315226054991/0001493152-26-054991-index.htm"
-    },
-    {
-      "tarih": "2026-11-25",
-      "dosyalama": "2026-12-02T21:05:07Z",
-      "ticker": "JAGX",
-      "sirket": "Jaguar Health, Inc.",
-      "bildiren": "JANE STREET GROUP, LLC ve diğerleri",
-      "pay_yuzde": 5.6,
-      "tur": "13G",
-      "degisiklik": false,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1585608/000159588826000173/0001595888-26-000173-index.htm"
-    },
-    {
-      "tarih": "2026-07-16",
-      "dosyalama": "2026-12-02T21:04:16Z",
-      "ticker": "AMAC",
-      "sirket": "AMR Resources Acquisition Corp.",
-      "bildiren": "AMR Resources Sponsors, LLC ve diğerleri",
-      "pay_yuzde": 25.8,
-      "tur": "13G",
-      "degisiklik": false,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/2110119/000121390026125992/0001213900-26-125992-index.htm"
-    },
-    {
       "tarih": "2026-11-30",
       "dosyalama": "2026-12-02T21:01:18Z",
       "ticker": "SNTI",
@@ -1089,17 +1100,6 @@
       "tur": "13D",
       "degisiklik": true,
       "sec_link": "https://www.sec.gov/Archives/edgar/data/1854270/000107261326000942/0001072613-26-000942-index.htm"
-    },
-    {
-      "tarih": "2026-12-01",
-      "dosyalama": "2026-12-02T20:19:58Z",
-      "ticker": "RAKR",
-      "sirket": "Rainmaker Worldwide Inc.",
-      "bildiren": "Michael A. Skinner",
-      "pay_yuzde": 4.2,
-      "tur": "13D",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1872292/000149315226054974/0001493152-26-054974-index.htm"
     }
   ]
 }
