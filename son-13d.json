@@ -1,6 +1,28 @@
 {
-  "guncellendi": "2026-12-04T14:40:02.869Z",
+  "guncellendi": "2026-12-04T16:04:44.142Z",
   "kayitlar": [
+    {
+      "tarih": "2026-11-30",
+      "dosyalama": "2026-12-04T14:56:33Z",
+      "ticker": "EXR",
+      "sirket": "Extra Space Storage Inc.",
+      "bildiren": "Cohen & Steers, Inc. ve diğerleri",
+      "pay_yuzde": 4.51,
+      "tur": "13G",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1289490/000119312526487854/0001193125-26-487854-index.htm"
+    },
+    {
+      "tarih": "2026-11-06",
+      "dosyalama": "2026-12-04T14:46:34Z",
+      "ticker": "SMTK",
+      "sirket": "SmartKem, Inc.",
+      "bildiren": "Seven Knots, LLC (\"Seven Knots\") ve diğerleri",
+      "pay_yuzde": 9.5,
+      "tur": "13G",
+      "degisiklik": false,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1817760/000121390026126702/0001213900-26-126702-index.htm"
+    },
     {
       "tarih": "2026-11-30",
       "dosyalama": "2026-12-04T14:39:16Z",
@@ -1067,28 +1089,6 @@
       "tur": "13D",
       "degisiklik": true,
       "sec_link": "https://www.sec.gov/Archives/edgar/data/1593984/000119312526485238/0001193125-26-485238-index.htm"
-    },
-    {
-      "tarih": "2026-11-24",
-      "dosyalama": "2026-12-02T21:16:11Z",
-      "ticker": "RMTX",
-      "sirket": "Remix Therapeutics, Inc.",
-      "bildiren": "The Column Group IV GP, LP ve diğerleri",
-      "pay_yuzde": 9.99,
-      "tur": "13G",
-      "degisiklik": false,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1787297/000119312526485224/0001193125-26-485224-index.htm"
-    },
-    {
-      "tarih": "2026-11-25",
-      "dosyalama": "2026-12-02T21:08:40Z",
-      "ticker": "NBIS",
-      "sirket": "Nebius Group N.V.",
-      "bildiren": "JANE STREET GROUP, LLC ve diğerleri",
-      "pay_yuzde": 5.8,
-      "tur": "13G",
-      "degisiklik": false,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1513845/000159588826000174/0001595888-26-000174-index.htm"
     },
     {
       "tarih": "2026-11-30",
