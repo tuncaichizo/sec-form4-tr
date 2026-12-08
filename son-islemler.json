@@ -1,6 +1,45 @@
 {
-  "guncellendi": "2026-12-08T17:58:20.608Z",
+  "guncellendi": "2026-12-08T20:53:30.506Z",
   "kayitlar": [
+    {
+      "tarih": "2026-12-07",
+      "dosyalama": "2026-12-08T20:30:06Z",
+      "ticker": "FIX",
+      "sirket": "COMFORT SYSTEMS USA INC",
+      "kisi": "Lane Brian E.",
+      "unvan": "CHIEF EXECUTIVE OFF.",
+      "tur": "satim",
+      "adet": 5000,
+      "fiyat": 1131.2865,
+      "toplam_usd": 5656432.5,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1448240/000144824026000025/0001448240-26-000025-index.htm"
+    },
+    {
+      "tarih": "2026-12-07",
+      "dosyalama": "2026-12-08T20:15:55Z",
+      "ticker": "WMB",
+      "sirket": "WILLIAMS COMPANIES, INC.",
+      "kisi": "PICKLE DEBBIE L.",
+      "unvan": "SVP & Chief HR Officer",
+      "tur": "satim",
+      "adet": 29650,
+      "fiyat": 72.43,
+      "toplam_usd": 2147549.5,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1757747/000175774726000007/0001757747-26-000007-index.htm"
+    },
+    {
+      "tarih": "2026-12-07",
+      "dosyalama": "2026-12-08T19:06:02Z",
+      "ticker": "AUGO",
+      "sirket": "Aura Minerals Inc.",
+      "kisi": "Sousa Mauad Bruno",
+      "unvan": "Director",
+      "tur": "satim",
+      "adet": 60000,
+      "fiyat": 71.3509,
+      "toplam_usd": 4281054,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/2117905/000211790526000060/0002117905-26-000060-index.htm"
+    },
     {
       "tarih": "2026-12-04",
       "dosyalama": "2026-12-08T17:14:48Z",
@@ -611,45 +650,6 @@
       "fiyat": 14.2368,
       "toplam_usd": 2844897.03,
       "sec_link": "https://www.sec.gov/Archives/edgar/data/2150506/000215050626000005/0002150506-26-000005-index.htm"
-    },
-    {
-      "tarih": "2026-12-04",
-      "dosyalama": "2026-12-07T11:09:16Z",
-      "ticker": "CHKP",
-      "sirket": "CHECK POINT SOFTWARE TECHNOLOGIES LTD",
-      "kisi": "Shavit Shenhav Tal",
-      "unvan": "Director",
-      "tur": "satim",
-      "adet": 15000,
-      "fiyat": 179.6836,
-      "toplam_usd": 2695254,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1978618/000117891326005542/0001178913-26-005542-index.htm"
-    },
-    {
-      "tarih": "2026-12-04",
-      "dosyalama": "2026-12-05T02:34:25Z",
-      "ticker": "RDVT",
-      "sirket": "Red Violet, Inc.",
-      "kisi": "MacLachlan Daniel",
-      "unvan": "Chief Financial Officer",
-      "tur": "satim",
-      "adet": 25000,
-      "fiyat": 73.5,
-      "toplam_usd": 1837500,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1720116/000119312526488721/0001193125-26-488721-index.htm"
-    },
-    {
-      "tarih": "2026-12-04",
-      "dosyalama": "2026-12-05T02:33:27Z",
-      "ticker": "RDVT",
-      "sirket": "Red Violet, Inc.",
-      "kisi": "Dubner Derek",
-      "unvan": "Chief Executive Officer",
-      "tur": "satim",
-      "adet": 25000,
-      "fiyat": 73.5,
-      "toplam_usd": 1837500,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1720116/000119312526488719/0001193125-26-488719-index.htm"
     }
   ]
 }
