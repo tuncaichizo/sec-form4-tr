@@ -1,6 +1,72 @@
 {
-  "guncellendi": "2026-12-08T08:40:45.399Z",
+  "guncellendi": "2026-12-08T17:59:15.392Z",
   "kayitlar": [
+    {
+      "tarih": "2026-12-07",
+      "dosyalama": "2026-12-08T17:14:41Z",
+      "ticker": "FIBK",
+      "sirket": "FIRST INTERSTATE BANCSYSTEM INC",
+      "bildiren": "Risa K. Scott including affiliated shareholders ve diğerleri",
+      "pay_yuzde": 4.052,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/860413/000149315226055803/0001493152-26-055803-index.htm"
+    },
+    {
+      "tarih": "2026-12-05",
+      "dosyalama": "2026-12-08T15:36:36Z",
+      "ticker": "ZSTK",
+      "sirket": "ZeroStack Corp.",
+      "bildiren": "Reis-Faria Daniel",
+      "pay_yuzde": 36.8,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1790169/000091228226001621/0000912282-26-001621-index.htm"
+    },
+    {
+      "tarih": "2026-12-05",
+      "dosyalama": "2026-12-08T15:28:31Z",
+      "ticker": "ZSTK",
+      "sirket": "ZeroStack Corp.",
+      "bildiren": "Heinrich Michael ve diğerleri",
+      "pay_yuzde": 0,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1790169/000091228226001620/0000912282-26-001620-index.htm"
+    },
+    {
+      "tarih": "2026-12-07",
+      "dosyalama": "2026-12-08T12:44:54Z",
+      "ticker": "FFTT",
+      "sirket": "Masonglory Ltd",
+      "bildiren": "Fung & Tun Limited",
+      "pay_yuzde": 16.4,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/2020228/000118518526005850/0001185185-26-005850-index.htm"
+    },
+    {
+      "tarih": "2026-12-08",
+      "dosyalama": "2026-12-08T11:07:06Z",
+      "ticker": "ATXG",
+      "sirket": "Addentax Group Corp.",
+      "bildiren": "Chan Kai Sang",
+      "pay_yuzde": 15.06,
+      "tur": "13G",
+      "degisiklik": false,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1650101/000149315226055743/0001493152-26-055743-index.htm"
+    },
+    {
+      "tarih": "2026-12-08",
+      "dosyalama": "2026-12-08T11:03:26Z",
+      "ticker": "ATXG",
+      "sirket": "Addentax Group Corp.",
+      "bildiren": "Chan Kai Fung",
+      "pay_yuzde": 9.03,
+      "tur": "13G",
+      "degisiklik": false,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1650101/000149315226055738/0001493152-26-055738-index.htm"
+    },
     {
       "tarih": "2026-12-03",
       "dosyalama": "2026-12-08T02:03:40Z",
@@ -750,28 +816,6 @@
       "sec_link": "https://www.sec.gov/Archives/edgar/data/895417/000008025526000746/0000080255-26-000746-index.htm"
     },
     {
-      "tarih": "2026-11-30",
-      "dosyalama": "2026-12-07T18:50:37Z",
-      "ticker": "THC",
-      "sirket": "TENET HEALTHCARE CORP",
-      "bildiren": "T. Rowe Price Associates, Inc.",
-      "pay_yuzde": 10.1,
-      "tur": "13G",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/70318/000008025526000745/0000080255-26-000745-index.htm"
-    },
-    {
-      "tarih": "2026-11-30",
-      "dosyalama": "2026-12-07T18:50:36Z",
-      "ticker": "ENTG",
-      "sirket": "ENTEGRIS INC",
-      "bildiren": "T. Rowe Price Associates, Inc.",
-      "pay_yuzde": 10.4,
-      "tur": "13G",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1101302/000008025526000747/0000080255-26-000747-index.htm"
-    },
-    {
       "tarih": "2026-12-07",
       "dosyalama": "2026-12-07T17:39:46Z",
       "ticker": "TOP",
@@ -1056,50 +1100,6 @@
       "tur": "13D",
       "degisiklik": true,
       "sec_link": "https://www.sec.gov/Archives/edgar/data/1784535/000091228226001602/0000912282-26-001602-index.htm"
-    },
-    {
-      "tarih": "2026-09-23",
-      "dosyalama": "2026-12-04T18:11:20Z",
-      "ticker": "ONEN",
-      "sirket": "ONE Nuclear Energy Inc.",
-      "bildiren": "Robert Carilli",
-      "pay_yuzde": 27.93,
-      "tur": "13D",
-      "degisiklik": false,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1846416/000149315226055367/0001493152-26-055367-index.htm"
-    },
-    {
-      "tarih": "2026-11-27",
-      "dosyalama": "2026-12-04T16:51:21Z",
-      "ticker": "SGHC",
-      "sirket": "Super Group (SGHC) Limited",
-      "bildiren": "Chivers Limited ve diğerleri",
-      "pay_yuzde": 16.2,
-      "tur": "13D",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1878057/000101143826000745/0001011438-26-000745-index.htm"
-    },
-    {
-      "tarih": "2026-12-04",
-      "dosyalama": "2026-12-04T11:10:44Z",
-      "ticker": "PW",
-      "sirket": "Power REIT",
-      "bildiren": "Bradley & Daytona Railway and Land Co. LLC ve diğerleri",
-      "pay_yuzde": 5.2,
-      "tur": "13D",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1532619/000200513826000014/0002005138-26-000014-index.htm"
-    },
-    {
-      "tarih": "2026-12-01",
-      "dosyalama": "2026-12-04T02:36:42Z",
-      "ticker": "CNDT",
-      "sirket": "Conduent Incorporated",
-      "bildiren": "DD REVOCABLE TRUST ve diğerleri",
-      "pay_yuzde": 7.65,
-      "tur": "13D",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1677703/000110465926134507/0001104659-26-134507-index.htm"
     }
   ]
 }
