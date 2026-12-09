@@ -1,6 +1,71 @@
 {
-  "guncellendi": "2026-12-09T05:22:09.782Z",
+  "guncellendi": "2026-12-09T19:17:29.664Z",
   "kayitlar": [
+    {
+      "tarih": "2026-12-07",
+      "dosyalama": "2026-12-09T16:38:48Z",
+      "ticker": "EBAY",
+      "sirket": "EBAY INC",
+      "kisi": "Sweetnam Jordan Douglas Bradley",
+      "unvan": "SVP, Chief Commercial Officer",
+      "tur": "satim",
+      "adet": 36113,
+      "fiyat": 109.16,
+      "toplam_usd": 3942095.08,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/2067199/000106508826000241/0001065088-26-000241-index.htm"
+    },
+    {
+      "tarih": "2026-12-07",
+      "dosyalama": "2026-12-09T16:38:32Z",
+      "ticker": "TSEM",
+      "sirket": "TOWER SEMICONDUCTOR LTD",
+      "kisi": "Mor Rafy",
+      "unvan": "Chief Operating Officer",
+      "tur": "satim",
+      "adet": 36250,
+      "fiyat": 129.2771,
+      "toplam_usd": 4686294.92,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/2125353/000197640826001040/0001976408-26-001040-index.htm"
+    },
+    {
+      "tarih": "2026-12-07",
+      "dosyalama": "2026-12-09T14:59:10Z",
+      "ticker": "AFL",
+      "sirket": "AFLAC INC",
+      "kisi": "Japan Post Holdings Co., Ltd.",
+      "unvan": "10% Owner",
+      "tur": "satim",
+      "adet": 12000,
+      "fiyat": 125.1667,
+      "toplam_usd": 1502000.54,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1783464/000110465926135816/0001104659-26-135816-index.htm"
+    },
+    {
+      "tarih": "2026-12-07",
+      "dosyalama": "2026-12-09T12:59:10Z",
+      "ticker": "FRHC",
+      "sirket": "Freedom Holding Corp.",
+      "kisi": "Lukyanov Sergey",
+      "unvan": "*See Remarks",
+      "tur": "alim",
+      "adet": 12000,
+      "fiyat": 137.1587,
+      "toplam_usd": 1645904.5,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1996455/000092963826004586/0000929638-26-004586-index.htm"
+    },
+    {
+      "tarih": "2026-12-08",
+      "dosyalama": "2026-12-09T12:00:12Z",
+      "ticker": "BHVN",
+      "sirket": "Biohaven Ltd.",
+      "kisi": "Yetimoglu John",
+      "unvan": "Director",
+      "tur": "alim",
+      "adet": 750000,
+      "fiyat": 14.6235,
+      "toplam_usd": 10967625,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/2150506/000215050626000009/0002150506-26-000009-index.htm"
+    },
     {
       "tarih": "2026-12-07",
       "dosyalama": "2026-12-09T02:42:40Z",
@@ -585,71 +650,6 @@
       "fiyat": 136.6338,
       "toplam_usd": 1444766.12,
       "sec_link": "https://www.sec.gov/Archives/edgar/data/1666121/000166612126000035/0001666121-26-000035-index.htm"
-    },
-    {
-      "tarih": "2026-12-04",
-      "dosyalama": "2026-12-08T21:21:26Z",
-      "ticker": "AJG",
-      "sirket": "Arthur J. Gallagher & Co.",
-      "kisi": "HOWELL DOUGLAS K",
-      "unvan": "VP & Chief Financial Officer",
-      "tur": "satim",
-      "adet": 5000,
-      "fiyat": 292.155,
-      "toplam_usd": 1460775,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1222374/000035419026000235/0000354190-26-000235-index.htm"
-    },
-    {
-      "tarih": "2026-12-07",
-      "dosyalama": "2026-12-08T20:30:06Z",
-      "ticker": "FIX",
-      "sirket": "COMFORT SYSTEMS USA INC",
-      "kisi": "Lane Brian E.",
-      "unvan": "CHIEF EXECUTIVE OFF.",
-      "tur": "satim",
-      "adet": 5000,
-      "fiyat": 1131.2865,
-      "toplam_usd": 5656432.5,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1448240/000144824026000025/0001448240-26-000025-index.htm"
-    },
-    {
-      "tarih": "2026-12-07",
-      "dosyalama": "2026-12-08T20:15:55Z",
-      "ticker": "WMB",
-      "sirket": "WILLIAMS COMPANIES, INC.",
-      "kisi": "PICKLE DEBBIE L.",
-      "unvan": "SVP & Chief HR Officer",
-      "tur": "satim",
-      "adet": 29650,
-      "fiyat": 72.43,
-      "toplam_usd": 2147549.5,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1757747/000175774726000007/0001757747-26-000007-index.htm"
-    },
-    {
-      "tarih": "2026-12-07",
-      "dosyalama": "2026-12-08T19:06:02Z",
-      "ticker": "AUGO",
-      "sirket": "Aura Minerals Inc.",
-      "kisi": "Sousa Mauad Bruno",
-      "unvan": "Director",
-      "tur": "satim",
-      "adet": 60000,
-      "fiyat": 71.3509,
-      "toplam_usd": 4281054,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/2117905/000211790526000060/0002117905-26-000060-index.htm"
-    },
-    {
-      "tarih": "2026-12-04",
-      "dosyalama": "2026-12-08T17:14:48Z",
-      "ticker": "AUGO",
-      "sirket": "Aura Minerals Inc.",
-      "kisi": "Sousa Mauad Bruno",
-      "unvan": "Director",
-      "tur": "satim",
-      "adet": 67798,
-      "fiyat": 72.8,
-      "toplam_usd": 4935694.4,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/2117905/000211790526000059/0002117905-26-000059-index.htm"
     }
   ]
 }
