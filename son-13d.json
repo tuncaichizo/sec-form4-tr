@@ -1,6 +1,28 @@
 {
-  "guncellendi": "2026-12-09T19:18:15.685Z",
+  "guncellendi": "2026-12-09T20:23:27.032Z",
   "kayitlar": [
+    {
+      "tarih": "2026-12-08",
+      "dosyalama": "2026-12-09T20:10:32Z",
+      "ticker": "CBL",
+      "sirket": "CBL & ASSOCIATES PROPERTIES INC",
+      "bildiren": "Amster Howard ve diğerleri",
+      "pay_yuzde": 6.5,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/910612/000090485326000007/0000904853-26-000007-index.htm"
+    },
+    {
+      "tarih": "2026-04-01",
+      "dosyalama": "2026-12-09T19:21:57Z",
+      "ticker": "BOXL",
+      "sirket": "Boxlight Corp",
+      "bildiren": "J.J. Astor & Co. ve diğerleri",
+      "pay_yuzde": 20,
+      "tur": "13D",
+      "degisiklik": false,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1624512/000121390026127983/0001213900-26-127983-index.htm"
+    },
     {
       "tarih": "2026-06-30",
       "dosyalama": "2026-12-09T19:13:45Z",
@@ -1078,28 +1100,6 @@
       "tur": "13D",
       "degisiklik": false,
       "sec_link": "https://www.sec.gov/Archives/edgar/data/1653384/000140225826000004/0001402258-26-000004-index.htm"
-    },
-    {
-      "tarih": "2026-01-21",
-      "dosyalama": "2026-12-07T13:49:44Z",
-      "ticker": "LNZA",
-      "sirket": "LanzaTech Global, Inc.",
-      "bildiren": "SITEGROUND CAPITAL LTD ve diğerleri",
-      "pay_yuzde": 17.3,
-      "tur": "13D",
-      "degisiklik": false,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1843724/000153949726003190/0001539497-26-003190-index.htm"
-    },
-    {
-      "tarih": "2026-12-04",
-      "dosyalama": "2026-12-07T13:29:04Z",
-      "ticker": "KNOP",
-      "sirket": "KNOT Offshore Partners LP",
-      "bildiren": "683 Capital Partners, LP ve diğerleri",
-      "pay_yuzde": 4.8,
-      "tur": "13D",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1564180/000108514626000965/0001085146-26-000965-index.htm"
     }
   ]
 }

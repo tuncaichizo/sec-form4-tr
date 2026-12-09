@@ -1,6 +1,19 @@
 {
-  "guncellendi": "2026-12-09T19:17:29.664Z",
+  "guncellendi": "2026-12-09T20:23:08.175Z",
   "kayitlar": [
+    {
+      "tarih": "2026-12-08",
+      "dosyalama": "2026-12-09T20:06:39Z",
+      "ticker": "NE",
+      "sirket": "Noble Corp plc",
+      "kisi": "APMH Invest A/S",
+      "unvan": "10% Owner",
+      "tur": "alim",
+      "adet": 900000,
+      "fiyat": 39.8596,
+      "toplam_usd": 35873662.2,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1948709/000095010326019036/0000950103-26-019036-index.htm"
+    },
     {
       "tarih": "2026-12-07",
       "dosyalama": "2026-12-09T16:38:48Z",
@@ -637,19 +650,6 @@
       "fiyat": 138.5893,
       "toplam_usd": 1857097.04,
       "sec_link": "https://www.sec.gov/Archives/edgar/data/1666120/000166612026000050/0001666120-26-000050-index.htm"
-    },
-    {
-      "tarih": "2026-12-07",
-      "dosyalama": "2026-12-08T21:29:10Z",
-      "ticker": "TEAM",
-      "sirket": "Atlassian Corp",
-      "kisi": "Farquhar Scott",
-      "unvan": "Director",
-      "tur": "satim",
-      "adet": 10574,
-      "fiyat": 136.6338,
-      "toplam_usd": 1444766.12,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1666121/000166612126000035/0001666121-26-000035-index.htm"
     }
   ]
 }
