@@ -1,6 +1,72 @@
 {
-  "guncellendi": "2026-12-15T01:11:17.080Z",
+  "guncellendi": "2026-12-15T16:32:39.506Z",
   "kayitlar": [
+    {
+      "tarih": "2025-08-22",
+      "dosyalama": "2026-12-15T15:55:44Z",
+      "ticker": "RPDL",
+      "sirket": "Rapid Line Inc.",
+      "bildiren": "Nova Aura Limited ve diğerleri",
+      "pay_yuzde": 68.8,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1910975/000208641526000002/0002086415-26-000002-index.htm"
+    },
+    {
+      "tarih": "2026-12-03",
+      "dosyalama": "2026-12-15T15:34:03Z",
+      "ticker": "DDC",
+      "sirket": "DDC Enterprise Ltd",
+      "bildiren": "Chechin-Laurans Ludovic",
+      "pay_yuzde": 8.9,
+      "tur": "13G",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1808110/000216829626000002/0002168296-26-000002-index.htm"
+    },
+    {
+      "tarih": "2026-12-09",
+      "dosyalama": "2026-12-15T15:31:13Z",
+      "ticker": "ITP",
+      "sirket": "IT TECH PACKAGING, INC.",
+      "bildiren": "Stevens Gregg",
+      "pay_yuzde": 5.1,
+      "tur": "13D",
+      "degisiklik": false,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1358190/000217018026000001/0002170180-26-000001-index.htm"
+    },
+    {
+      "tarih": "2026-12-10",
+      "dosyalama": "2026-12-15T13:22:59Z",
+      "ticker": "OM",
+      "sirket": "Outset Medical, Inc.",
+      "bildiren": "Rubin Matthew",
+      "pay_yuzde": 5.2,
+      "tur": "13G",
+      "degisiklik": false,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1484612/000216923126000001/0002169231-26-000001-index.htm"
+    },
+    {
+      "tarih": "2026-12-08",
+      "dosyalama": "2026-12-15T12:39:43Z",
+      "ticker": "DHT",
+      "sirket": "DHT Holdings, Inc.",
+      "bildiren": "Quantum Crude Tankers Ltd ve diğerleri",
+      "pay_yuzde": 10.07,
+      "tur": "13G",
+      "degisiklik": false,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1331284/000119312526496730/0001193125-26-496730-index.htm"
+    },
+    {
+      "tarih": "2026-12-10",
+      "dosyalama": "2026-12-15T11:04:06Z",
+      "ticker": "TATT",
+      "sirket": "TAT Technologies Ltd",
+      "bildiren": "MEITAV INVESTMENT HOUSE LTD ve diğerleri",
+      "pay_yuzde": 14.16,
+      "tur": "13G",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/808439/000117891326005716/0001178913-26-005716-index.htm"
+    },
     {
       "tarih": "2026-12-10",
       "dosyalama": "2026-12-14T23:39:39Z",
@@ -981,28 +1047,6 @@
       "sec_link": "https://www.sec.gov/Archives/edgar/data/1070732/000106299326006464/0001062993-26-006464-index.htm"
     },
     {
-      "tarih": "2026-12-07",
-      "dosyalama": "2026-12-10T00:58:08Z",
-      "ticker": "GUER",
-      "sirket": "Guerrilla RF, Inc.",
-      "bildiren": "SALEM INVESTMENT PARTNERS V, LIMITED PARTNERSHIP ve diğerleri",
-      "pay_yuzde": 4.9,
-      "tur": "13D",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1832487/000143774926039284/0001437749-26-039284-index.htm"
-    },
-    {
-      "tarih": "2026-12-07",
-      "dosyalama": "2026-12-10T00:56:51Z",
-      "ticker": "GUER",
-      "sirket": "Guerrilla RF, Inc.",
-      "bildiren": "Bodford Alvin M. ve diğerleri",
-      "pay_yuzde": 9.8,
-      "tur": "13D",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1832487/000143774926039283/0001437749-26-039283-index.htm"
-    },
-    {
       "tarih": "2026-12-02",
       "dosyalama": "2026-12-09T23:15:20Z",
       "ticker": "JATT",
@@ -1056,50 +1100,6 @@
       "tur": "13G",
       "degisiklik": true,
       "sec_link": "https://www.sec.gov/Archives/edgar/data/820027/000201238326004007/0002012383-26-004007-index.htm"
-    },
-    {
-      "tarih": "2026-12-02",
-      "dosyalama": "2026-12-09T21:00:15Z",
-      "ticker": "RACV",
-      "sirket": "Research Alliance Corporation V",
-      "bildiren": "Deep Track Capital, LP ve diğerleri",
-      "pay_yuzde": 6.62,
-      "tur": "13G",
-      "degisiklik": false,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/2137779/000117266126005489/0001172661-26-005489-index.htm"
-    },
-    {
-      "tarih": "2026-12-02",
-      "dosyalama": "2026-12-09T21:00:04Z",
-      "ticker": "RACV",
-      "sirket": "Research Alliance Corporation V",
-      "bildiren": "Perceptive Advisors LLC ve diğerleri",
-      "pay_yuzde": 6.6,
-      "tur": "13G",
-      "degisiklik": false,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/2137779/000119312526492016/0001193125-26-492016-index.htm"
-    },
-    {
-      "tarih": "2026-06-30",
-      "dosyalama": "2026-12-09T19:13:45Z",
-      "ticker": "CNXU",
-      "sirket": "Conexeu Sciences Inc.",
-      "bildiren": "Wright Michael G.",
-      "pay_yuzde": 11.5,
-      "tur": "13G",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/2066836/000213718226000008/0002137182-26-000008-index.htm"
-    },
-    {
-      "tarih": "2026-12-08",
-      "dosyalama": "2026-12-09T18:45:34Z",
-      "ticker": "VRAX",
-      "sirket": "Virax Biolabs Group Ltd",
-      "bildiren": "Baggett Benjamin Matthew Wall",
-      "pay_yuzde": 8.6,
-      "tur": "13G",
-      "degisiklik": false,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1885827/000216377126000003/0002163771-26-000003-index.htm"
     }
   ]
 }
