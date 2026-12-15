@@ -1,6 +1,28 @@
 {
-  "guncellendi": "2026-12-14T22:58:57.141Z",
+  "guncellendi": "2026-12-15T01:11:17.080Z",
   "kayitlar": [
+    {
+      "tarih": "2026-12-10",
+      "dosyalama": "2026-12-14T23:39:39Z",
+      "ticker": "NMRA",
+      "sirket": "Neumora Therapeutics, Inc.",
+      "bildiren": "ARCH Venture Fund VII, L.P. ve diğerleri",
+      "pay_yuzde": 19.99,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1885522/000119312526496365/0001193125-26-496365-index.htm"
+    },
+    {
+      "tarih": "2026-12-11",
+      "dosyalama": "2026-12-14T23:25:30Z",
+      "ticker": "GF",
+      "sirket": "The New Germany Fund, Inc.",
+      "bildiren": "Saba Capital Management, L.P. ve diğerleri",
+      "pay_yuzde": 26.69,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/858706/000106299326006520/0001062993-26-006520-index.htm"
+    },
     {
       "tarih": "2026-12-10",
       "dosyalama": "2026-12-14T22:30:18Z",
@@ -990,28 +1012,6 @@
       "tur": "13G",
       "degisiklik": false,
       "sec_link": "https://www.sec.gov/Archives/edgar/data/2112446/000119312526492289/0001193125-26-492289-index.htm"
-    },
-    {
-      "tarih": "2026-12-07",
-      "dosyalama": "2026-12-09T22:46:22Z",
-      "ticker": "SAMG",
-      "sirket": "Silvercrest Asset Management Group Inc.",
-      "bildiren": "Equinox Partners Investment Management LLC ve diğerleri",
-      "pay_yuzde": 11.7,
-      "tur": "13D",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1549966/000101359426001259/0001013594-26-001259-index.htm"
-    },
-    {
-      "tarih": "2026-12-02",
-      "dosyalama": "2026-12-09T22:27:14Z",
-      "ticker": "VVVV",
-      "sirket": "vVARDIS Holding AG",
-      "bildiren": "Abivardi Bronner Haleh ve diğerleri",
-      "pay_yuzde": 49.7,
-      "tur": "13D",
-      "degisiklik": false,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1907709/000095010326019065/0000950103-26-019065-index.htm"
     },
     {
       "tarih": "2026-12-02",
