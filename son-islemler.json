@@ -1,6 +1,45 @@
 {
-  "guncellendi": "2026-12-16T16:56:43.364Z",
+  "guncellendi": "2026-12-16T18:27:41.284Z",
   "kayitlar": [
+    {
+      "tarih": "2026-12-15",
+      "dosyalama": "2026-12-16T18:21:11Z",
+      "ticker": "MCK",
+      "sirket": "MCKESSON CORP",
+      "kisi": "Smith LeAnn B",
+      "unvan": "EVP & Chief HR Officer",
+      "tur": "satim",
+      "adet": 1177,
+      "fiyat": 1054.04,
+      "toplam_usd": 1240605.08,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1955547/000092765326000297/0000927653-26-000297-index.htm"
+    },
+    {
+      "tarih": "2026-12-14",
+      "dosyalama": "2026-12-16T18:09:02Z",
+      "ticker": "TM",
+      "sirket": "TOYOTA MOTOR CORP/",
+      "kisi": "Sato Koji",
+      "unvan": "Vice Chairman",
+      "tur": "satim",
+      "adet": 100000,
+      "fiyat": 21.2,
+      "toplam_usd": 2120000,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/2119473/000094787126001107/0000947871-26-001107-index.htm"
+    },
+    {
+      "tarih": "2026-12-14",
+      "dosyalama": "2026-12-16T17:41:23Z",
+      "ticker": "RBCAA",
+      "sirket": "REPUBLIC BANCORP INC /KY/",
+      "kisi": "TRAGER STEVE",
+      "unvan": "EXECUTIVE CHAIR & CEO",
+      "tur": "alim",
+      "adet": 595851.774,
+      "fiyat": 77.78,
+      "toplam_usd": 46345350.98,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1078587/000107858726000002/0001078587-26-000002-index.htm"
+    },
     {
       "tarih": "2026-12-14",
       "dosyalama": "2026-12-16T14:30:27Z",
@@ -611,45 +650,6 @@
       "fiyat": 31.9645,
       "toplam_usd": 3196451.6,
       "sec_link": "https://www.sec.gov/Archives/edgar/data/1837240/000162828026079062/0001628280-26-079062-index.htm"
-    },
-    {
-      "tarih": "2026-12-10",
-      "dosyalama": "2026-12-15T02:15:03Z",
-      "ticker": "NMM",
-      "sirket": "Navios Maritime Partners L.P.",
-      "kisi": "Frangou Angeliki",
-      "unvan": "See Remarks",
-      "tur": "alim",
-      "adet": 17082,
-      "fiyat": 86.7162,
-      "toplam_usd": 1481286.13,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1415921/000119312526496528/0001193125-26-496528-index.htm"
-    },
-    {
-      "tarih": "2026-12-11",
-      "dosyalama": "2026-12-15T01:31:02Z",
-      "ticker": "TEAM",
-      "sirket": "Atlassian Corp",
-      "kisi": "Cannon-Brookes Michael",
-      "unvan": "CEO, Co-Founder",
-      "tur": "alim",
-      "adet": 13400,
-      "fiyat": 126.0145,
-      "toplam_usd": 1688593.71,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1666120/000166612026000054/0001666120-26-000054-index.htm"
-    },
-    {
-      "tarih": "2026-12-14",
-      "dosyalama": "2026-12-15T00:48:01Z",
-      "ticker": "ADPT",
-      "sirket": "Adaptive Biotechnologies Corp",
-      "kisi": "ROBINS CHAD M",
-      "unvan": "CEO and Chairman",
-      "tur": "satim",
-      "adet": 497530,
-      "fiyat": 29.8305,
-      "toplam_usd": 14841581,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1780649/000178064926000020/0001780649-26-000020-index.htm"
     }
   ]
 }

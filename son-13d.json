@@ -1,6 +1,72 @@
 {
-  "guncellendi": "2026-12-16T16:58:12.247Z",
+  "guncellendi": "2026-12-16T18:28:09.375Z",
   "kayitlar": [
+    {
+      "tarih": "2026-12-14",
+      "dosyalama": "2026-12-16T18:12:18Z",
+      "ticker": "RBCAA",
+      "sirket": "REPUBLIC BANCORP INC /KY/",
+      "bildiren": "GILMAN SHELDON G",
+      "pay_yuzde": 45.7,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/921557/000110465926137794/0001104659-26-137794-index.htm"
+    },
+    {
+      "tarih": "2026-12-09",
+      "dosyalama": "2026-12-16T18:06:53Z",
+      "ticker": "NIPG",
+      "sirket": "NIP Group Inc.",
+      "bildiren": "Noveau Jumpstar Limited ve diğerleri",
+      "pay_yuzde": 30,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1966233/000149315226056994/0001493152-26-056994-index.htm"
+    },
+    {
+      "tarih": "2026-12-14",
+      "dosyalama": "2026-12-16T18:05:51Z",
+      "ticker": "RBCAA",
+      "sirket": "REPUBLIC BANCORP INC /KY/",
+      "bildiren": "TEEBANK FAMILY LIMITED PARTNERSHIP",
+      "pay_yuzde": 41.1,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/921557/000110465926137787/0001104659-26-137787-index.htm"
+    },
+    {
+      "tarih": "2026-12-14",
+      "dosyalama": "2026-12-16T17:56:28Z",
+      "ticker": "RBCAA",
+      "sirket": "REPUBLIC BANCORP INC /KY/",
+      "bildiren": "Steven E. Trager",
+      "pay_yuzde": 53.2,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/921557/000110465926137778/0001104659-26-137778-index.htm"
+    },
+    {
+      "tarih": "2026-12-14",
+      "dosyalama": "2026-12-16T17:51:02Z",
+      "ticker": "RBCAA",
+      "sirket": "REPUBLIC BANCORP INC /KY/",
+      "bildiren": "Trager Trust of 2012",
+      "pay_yuzde": 45.4,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/921557/000110465926137776/0001104659-26-137776-index.htm"
+    },
+    {
+      "tarih": "2026-12-09",
+      "dosyalama": "2026-12-16T17:00:10Z",
+      "ticker": "KLAR",
+      "sirket": "Klarna Group plc",
+      "bildiren": "Heartland A/S ve diğerleri",
+      "pay_yuzde": 10.2,
+      "tur": "13G",
+      "degisiklik": false,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/2003292/000110465926137753/0001104659-26-137753-index.htm"
+    },
     {
       "tarih": "2026-12-11",
       "dosyalama": "2026-12-16T16:44:55Z",
@@ -827,28 +893,6 @@
       "sec_link": "https://www.sec.gov/Archives/edgar/data/808439/000117891326005685/0001178913-26-005685-index.htm"
     },
     {
-      "tarih": "2026-12-09",
-      "dosyalama": "2026-12-12T02:30:09Z",
-      "ticker": "CTRI",
-      "sirket": "Centuri Holdings, Inc.",
-      "bildiren": "Icahn Enterprises L.P. ve diğerleri",
-      "pay_yuzde": 6.28,
-      "tur": "13D",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1981599/000153949726003324/0001539497-26-003324-index.htm"
-    },
-    {
-      "tarih": "2026-12-09",
-      "dosyalama": "2026-12-12T01:42:38Z",
-      "ticker": "TVGN",
-      "sirket": "Tevogen Inc.",
-      "bildiren": "Kirti Desai",
-      "pay_yuzde": 2.74,
-      "tur": "13D",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1860871/000112329226001659/0001123292-26-001659-index.htm"
-    },
-    {
       "tarih": "2026-11-22",
       "dosyalama": "2026-12-12T01:37:24Z",
       "ticker": "GRDX",
@@ -858,39 +902,6 @@
       "tur": "13G",
       "degisiklik": false,
       "sec_link": "https://www.sec.gov/Archives/edgar/data/1604191/000110465926136652/0001104659-26-136652-index.htm"
-    },
-    {
-      "tarih": "2026-11-25",
-      "dosyalama": "2026-12-12T00:48:13Z",
-      "ticker": "FNKO",
-      "sirket": "Funko, Inc.",
-      "bildiren": "Fund 1 Investments, LLC",
-      "pay_yuzde": 9.1,
-      "tur": "13D",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1704711/000092189526003329/0000921895-26-003329-index.htm"
-    },
-    {
-      "tarih": "2026-12-10",
-      "dosyalama": "2026-12-12T00:11:28Z",
-      "ticker": "DHF",
-      "sirket": "BNY Mellon High Yield Strategies Fund",
-      "bildiren": "Saba Capital Management, L.P. ve diğerleri",
-      "pay_yuzde": 6.73,
-      "tur": "13D",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1057861/000106299326006497/0001062993-26-006497-index.htm"
-    },
-    {
-      "tarih": "2026-12-09",
-      "dosyalama": "2026-12-11T23:36:51Z",
-      "ticker": "OPAL",
-      "sirket": "OPAL Fuels Inc.",
-      "bildiren": "Mark Comora ve diğerleri",
-      "pay_yuzde": 83.4,
-      "tur": "13D",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1842279/000121390026129040/0001213900-26-129040-index.htm"
     },
     {
       "tarih": "2026-02-13",
@@ -1089,17 +1100,6 @@
       "tur": "13G",
       "degisiklik": false,
       "sec_link": "https://www.sec.gov/Archives/edgar/data/1877333/000216962126000002/0002169621-26-000002-index.htm"
-    },
-    {
-      "tarih": "2026-11-25",
-      "dosyalama": "2026-12-10T16:42:28Z",
-      "ticker": "LOOP",
-      "sirket": "Loop Industries, Inc.",
-      "bildiren": "Viking Capital Corp./ON",
-      "pay_yuzde": 22.9,
-      "tur": "13G",
-      "degisiklik": false,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1504678/000216962126000001/0002169621-26-000001-index.htm"
     }
   ]
 }
