@@ -1,6 +1,28 @@
 {
-  "guncellendi": "2026-12-16T02:11:44.526Z",
+  "guncellendi": "2026-12-16T07:46:59.537Z",
   "kayitlar": [
+    {
+      "tarih": "2026-12-15",
+      "dosyalama": "2026-12-16T02:29:19Z",
+      "ticker": "YFOR",
+      "sirket": "YYForce Inc.",
+      "bildiren": "Yinan Ren",
+      "pay_yuzde": null,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1985337/000214879626000001/0002148796-26-000001-index.htm"
+    },
+    {
+      "tarih": "2026-12-08",
+      "dosyalama": "2026-12-16T02:13:59Z",
+      "ticker": "TRLN",
+      "sirket": "Treeline Biosciences, Inc.",
+      "bildiren": "Access Industries Holdings LLC ve diğerleri",
+      "pay_yuzde": 11.5,
+      "tur": "13D",
+      "degisiklik": false,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1162194/000119312526498097/0001193125-26-498097-index.htm"
+    },
     {
       "tarih": "2026-12-11",
       "dosyalama": "2026-12-16T02:09:38Z",
@@ -905,17 +927,6 @@
     },
     {
       "tarih": "2026-12-09",
-      "dosyalama": "2026-12-11T21:30:29Z",
-      "ticker": "CTOR",
-      "sirket": "CITIUS ONCOLOGY, INC.",
-      "bildiren": "Citius Pharmaceuticals, Inc.",
-      "pay_yuzde": 69.6,
-      "tur": "13D",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1851484/000121390026128942/0001213900-26-128942-index.htm"
-    },
-    {
-      "tarih": "2026-12-09",
       "dosyalama": "2026-12-11T21:30:19Z",
       "ticker": "BV",
       "sirket": "BrightView Holdings, Inc.",
@@ -935,17 +946,6 @@
       "tur": "13G",
       "degisiklik": false,
       "sec_link": "https://www.sec.gov/Archives/edgar/data/1728117/000093583626000671/0000935836-26-000671-index.htm"
-    },
-    {
-      "tarih": "2026-12-09",
-      "dosyalama": "2026-12-11T21:15:13Z",
-      "ticker": "BARK",
-      "sirket": "Bark, Inc.",
-      "bildiren": "Resolute I, L.P. ve diğerleri",
-      "pay_yuzde": 3.5,
-      "tur": "13D",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1819574/000110465926136557/0001104659-26-136557-index.htm"
     },
     {
       "tarih": "2026-06-30",

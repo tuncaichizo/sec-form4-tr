@@ -1,6 +1,45 @@
 {
-  "guncellendi": "2026-12-16T02:07:08.303Z",
+  "guncellendi": "2026-12-16T07:46:51.202Z",
   "kayitlar": [
+    {
+      "tarih": "2026-03-10",
+      "dosyalama": "2026-12-16T02:56:13Z",
+      "ticker": "AXTI",
+      "sirket": "AXT INC",
+      "kisi": "YOUNG MORRIS S",
+      "unvan": "CEO",
+      "tur": "satim",
+      "adet": 227429,
+      "fiyat": 35.376,
+      "toplam_usd": 8045524.77,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1078582/000143774926039958/0001437749-26-039958-index.htm"
+    },
+    {
+      "tarih": "2026-12-14",
+      "dosyalama": "2026-12-16T02:40:55Z",
+      "ticker": "U",
+      "sirket": "Unity Software Inc.",
+      "kisi": "Yahes Jarrod",
+      "unvan": "SVP, Chief Financial Officer",
+      "tur": "satim",
+      "adet": 47000,
+      "fiyat": 53.82,
+      "toplam_usd": 2529540,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1810806/000179663526000014/0001796635-26-000014-index.htm"
+    },
+    {
+      "tarih": "2026-12-11",
+      "dosyalama": "2026-12-16T02:15:04Z",
+      "ticker": "NMM",
+      "sirket": "Navios Maritime Partners L.P.",
+      "kisi": "Frangou Angeliki",
+      "unvan": "See Remarks",
+      "tur": "alim",
+      "adet": 17082,
+      "fiyat": 85.1229,
+      "toplam_usd": 1454069.38,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1415921/000119312526498098/0001193125-26-498098-index.htm"
+    },
     {
       "tarih": "2026-12-15",
       "dosyalama": "2026-12-16T01:12:00Z",
@@ -611,45 +650,6 @@
       "fiyat": 116.35,
       "toplam_usd": 3026147.15,
       "sec_link": "https://www.sec.gov/Archives/edgar/data/2014633/000201463326000026/0002014633-26-000026-index.htm"
-    },
-    {
-      "tarih": "2026-12-11",
-      "dosyalama": "2026-12-14T21:11:20Z",
-      "ticker": "HPE",
-      "sirket": "Hewlett Packard Enterprise Co",
-      "kisi": "Culloty Maeve C",
-      "unvan": "EVP, Pres & CEO Financial Serv",
-      "tur": "satim",
-      "adet": 36951,
-      "fiyat": 43.6145,
-      "toplam_usd": 1611599.52,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/2060058/000206005826000010/0002060058-26-000010-index.htm"
-    },
-    {
-      "tarih": "2026-12-11",
-      "dosyalama": "2026-12-14T21:09:54Z",
-      "ticker": "LENZ",
-      "sirket": "LENZ Therapeutics, Inc.",
-      "kisi": "Leonard Braden Michael",
-      "unvan": "10% Owner",
-      "tur": "alim",
-      "adet": 975424,
-      "fiyat": 2.5806,
-      "toplam_usd": 2517172.48,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1815776/000137360426000091/0001373604-26-000091-index.htm"
-    },
-    {
-      "tarih": "2026-12-11",
-      "dosyalama": "2026-12-14T21:09:52Z",
-      "ticker": "HPE",
-      "sirket": "Hewlett Packard Enterprise Co",
-      "kisi": "Cox Jeremy",
-      "unvan": "SVP, Controller & CTO",
-      "tur": "satim",
-      "adet": 28775,
-      "fiyat": 44.5117,
-      "toplam_usd": 1280825.44,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1655286/000165528626000010/0001655286-26-000010-index.htm"
     }
   ]
 }
