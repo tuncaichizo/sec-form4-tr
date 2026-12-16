@@ -1,6 +1,72 @@
 {
-  "guncellendi": "2026-12-16T07:46:59.537Z",
+  "guncellendi": "2026-12-16T16:58:12.247Z",
   "kayitlar": [
+    {
+      "tarih": "2026-12-11",
+      "dosyalama": "2026-12-16T16:44:55Z",
+      "ticker": "CRDL",
+      "sirket": "Cardiol Therapeutics Inc.",
+      "bildiren": "Tejara Capital Ltd",
+      "pay_yuzde": 7.2,
+      "tur": "13G",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1702123/000187971326000004/0001879713-26-000004-index.htm"
+    },
+    {
+      "tarih": "2026-12-16",
+      "dosyalama": "2026-12-16T16:21:08Z",
+      "ticker": "BIYA",
+      "sirket": "Baiya International Group Inc.",
+      "bildiren": "Streeterville Capital LLC ve diğerleri",
+      "pay_yuzde": 9.9,
+      "tur": "13G",
+      "degisiklik": false,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1944712/000185141626000038/0001851416-26-000038-index.htm"
+    },
+    {
+      "tarih": "2026-12-02",
+      "dosyalama": "2026-12-16T16:19:34Z",
+      "ticker": "PVCT",
+      "sirket": "PROVECTUS BIOPHARMACEUTICALS, INC.",
+      "bildiren": "Pershing Edward",
+      "pay_yuzde": 12.76,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/315545/000149315226056981/0001493152-26-056981-index.htm"
+    },
+    {
+      "tarih": "2026-12-14",
+      "dosyalama": "2026-12-16T14:21:55Z",
+      "ticker": "NEXN",
+      "sirket": "Nexxen International Ltd.",
+      "bildiren": "Mithaq Capital SPC ve diğerleri",
+      "pay_yuzde": 21.9,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1849396/000183460026000051/0001834600-26-000051-index.htm"
+    },
+    {
+      "tarih": "2026-12-15",
+      "dosyalama": "2026-12-16T13:00:15Z",
+      "ticker": "TPET",
+      "sirket": "Trio Petroleum Corp.",
+      "bildiren": "Luminus Management, LLC ve diğerleri",
+      "pay_yuzde": 9.5,
+      "tur": "13G",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1898766/000110465926137608/0001104659-26-137608-index.htm"
+    },
+    {
+      "tarih": "2026-12-15",
+      "dosyalama": "2026-12-16T11:05:32Z",
+      "ticker": "RH",
+      "sirket": "RH",
+      "bildiren": "Gary G. Friedman",
+      "pay_yuzde": 21.69,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1528849/000110465926137525/0001104659-26-137525-index.htm"
+    },
     {
       "tarih": "2026-12-15",
       "dosyalama": "2026-12-16T02:29:19Z",
@@ -849,17 +915,6 @@
       "sec_link": "https://www.sec.gov/Archives/edgar/data/1789832/000139834426021753/0001398344-26-021753-index.htm"
     },
     {
-      "tarih": "2026-12-10",
-      "dosyalama": "2026-12-11T22:11:23Z",
-      "ticker": "CASK",
-      "sirket": "Sempreon, Inc. f/k/a MGP Ingredients, Inc.",
-      "bildiren": "Luxco 2017 Irrevocable Trust dated 6/19/2017 ve diğerleri",
-      "pay_yuzde": 30.3,
-      "tur": "13D",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/835011/000114036126047859/0001140361-26-047859-index.htm"
-    },
-    {
       "tarih": "2026-12-04",
       "dosyalama": "2026-12-11T22:00:08Z",
       "ticker": "RETO",
@@ -902,28 +957,6 @@
       "tur": "13G",
       "degisiklik": true,
       "sec_link": "https://www.sec.gov/Archives/edgar/data/1789832/000139834426021737/0001398344-26-021737-index.htm"
-    },
-    {
-      "tarih": "2026-12-09",
-      "dosyalama": "2026-12-11T21:34:10Z",
-      "ticker": "MBX",
-      "sirket": "MBX Biosciences, Inc.",
-      "bildiren": "ORBIMED ADVISORS LLC ve diğerleri",
-      "pay_yuzde": 4.2,
-      "tur": "13D",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1776111/000094787126001100/0000947871-26-001100-index.htm"
-    },
-    {
-      "tarih": "2026-12-09",
-      "dosyalama": "2026-12-11T21:31:54Z",
-      "ticker": "VOR",
-      "sirket": "VOR BIOPHARMA INC.",
-      "bildiren": "RA Capital Management, L.P. ve diğerleri",
-      "pay_yuzde": 18.4,
-      "tur": "13D",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1817229/000134682426000306/0001346824-26-000306-index.htm"
     },
     {
       "tarih": "2026-12-09",
@@ -1067,39 +1100,6 @@
       "tur": "13G",
       "degisiklik": false,
       "sec_link": "https://www.sec.gov/Archives/edgar/data/1504678/000216962126000001/0002169621-26-000001-index.htm"
-    },
-    {
-      "tarih": "2026-12-03",
-      "dosyalama": "2026-12-10T15:51:04Z",
-      "ticker": "RACV",
-      "sirket": "RESEARCH ALLIANCE CORPORATION V",
-      "bildiren": "Soleus Capital Master Fund, L.P. ve diğerleri",
-      "pay_yuzde": 5.3,
-      "tur": "13G",
-      "degisiklik": false,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/2137779/000121390026128229/0001213900-26-128229-index.htm"
-    },
-    {
-      "tarih": "2026-12-07",
-      "dosyalama": "2026-12-10T14:53:18Z",
-      "ticker": "SQNS",
-      "sirket": "SEQUANS COMMUNICATIONS",
-      "bildiren": "DANIEL ASHER ve diğerleri",
-      "pay_yuzde": 2.93,
-      "tur": "13G",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1383395/000121390026128206/0001213900-26-128206-index.htm"
-    },
-    {
-      "tarih": "2026-12-08",
-      "dosyalama": "2026-12-10T12:48:36Z",
-      "ticker": "CVM",
-      "sirket": "CEL SCI CORP",
-      "bildiren": "Geert R. Kersten",
-      "pay_yuzde": 5.2,
-      "tur": "13G",
-      "degisiklik": false,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/725363/000165495426010475/0001654954-26-010475-index.htm"
     }
   ]
 }
