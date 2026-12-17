@@ -1,6 +1,94 @@
 {
-  "guncellendi": "2026-12-17T00:35:26.506Z",
+  "guncellendi": "2026-12-17T06:35:47.733Z",
   "kayitlar": [
+    {
+      "tarih": "2026-12-16",
+      "dosyalama": "2026-12-17T02:49:29Z",
+      "ticker": "IMMR",
+      "sirket": "IMMERSION CORP",
+      "bildiren": "Irrevocable Larson Family Investment Trust ve diğerleri",
+      "pay_yuzde": 0.1,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1058811/000119312526500196/0001193125-26-500196-index.htm"
+    },
+    {
+      "tarih": "2026-12-14",
+      "dosyalama": "2026-12-17T02:38:27Z",
+      "ticker": "LOBO",
+      "sirket": "LOBO TECHNOLOGIES LTD.",
+      "bildiren": "Wealthford Capital Ltd. ve diğerleri",
+      "pay_yuzde": 20.05,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1932072/000149315226057101/0001493152-26-057101-index.htm"
+    },
+    {
+      "tarih": "2026-12-10",
+      "dosyalama": "2026-12-17T02:29:59Z",
+      "ticker": "GVAI",
+      "sirket": "Goodvision AI Holding Ltd",
+      "bildiren": "Yushan J. Zheng ve diğerleri",
+      "pay_yuzde": 19.9,
+      "tur": "13D",
+      "degisiklik": false,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/2026767/000149315226057098/0001493152-26-057098-index.htm"
+    },
+    {
+      "tarih": "2026-12-10",
+      "dosyalama": "2026-12-17T02:29:59Z",
+      "ticker": "GVAI",
+      "sirket": "Goodvision AI Holding Ltd",
+      "bildiren": "David Yi Wang ve diğerleri",
+      "pay_yuzde": 32.8,
+      "tur": "13D",
+      "degisiklik": false,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/2026767/000149315226057097/0001493152-26-057097-index.htm"
+    },
+    {
+      "tarih": "2026-12-10",
+      "dosyalama": "2026-12-17T02:29:59Z",
+      "ticker": "GVAI",
+      "sirket": "Goodvision AI Holding Ltd",
+      "bildiren": "WEIHAO ZHOU ve diğerleri",
+      "pay_yuzde": 13.3,
+      "tur": "13G",
+      "degisiklik": false,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/2026767/000149315226057096/0001493152-26-057096-index.htm"
+    },
+    {
+      "tarih": "2026-12-15",
+      "dosyalama": "2026-12-17T02:19:18Z",
+      "ticker": "GF",
+      "sirket": "The New Germany Fund, Inc.",
+      "bildiren": "Saba Capital Management, L.P. ve diğerleri",
+      "pay_yuzde": 28.93,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/858706/000106299326006584/0001062993-26-006584-index.htm"
+    },
+    {
+      "tarih": "2026-12-14",
+      "dosyalama": "2026-12-17T01:10:54Z",
+      "ticker": "RCUS",
+      "sirket": "Arcus Biosciences, Inc.",
+      "bildiren": "Gilead Sciences, Inc.",
+      "pay_yuzde": 17.7,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1724521/000112329226001697/0001123292-26-001697-index.htm"
+    },
+    {
+      "tarih": "2026-12-15",
+      "dosyalama": "2026-12-17T00:48:36Z",
+      "ticker": "RSVR",
+      "sirket": "Reservoir Media, Inc.",
+      "bildiren": "Wesbild Inc. ve diğerleri",
+      "pay_yuzde": 44.4,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1824403/000114036126048378/0001140361-26-048378-index.htm"
+    },
     {
       "tarih": "2026-12-09",
       "dosyalama": "2026-12-17T00:28:55Z",
@@ -695,50 +783,6 @@
       "sec_link": "https://www.sec.gov/Archives/edgar/data/1850270/000101143826000757/0001011438-26-000757-index.htm"
     },
     {
-      "tarih": "2026-12-14",
-      "dosyalama": "2026-12-15T19:30:09Z",
-      "ticker": "GME",
-      "sirket": "GameStop Corp.",
-      "bildiren": "Cohen Ryan",
-      "pay_yuzde": 8.4,
-      "tur": "13D",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1326380/000092189526003336/0000921895-26-003336-index.htm"
-    },
-    {
-      "tarih": "2026-12-10",
-      "dosyalama": "2026-12-15T19:24:59Z",
-      "ticker": "MG",
-      "sirket": "Mistras Group, Inc.",
-      "bildiren": "Stephanie Athena Foglia ve diğerleri",
-      "pay_yuzde": 19.1,
-      "tur": "13D",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1436126/000208228926000016/0002082289-26-000016-index.htm"
-    },
-    {
-      "tarih": "2026-12-02",
-      "dosyalama": "2026-12-15T17:01:04Z",
-      "ticker": "PVCT",
-      "sirket": "PROVECTUS BIOPHARMACEUTICALS, INC.",
-      "bildiren": "Dominic Rodrigues",
-      "pay_yuzde": 6.9,
-      "tur": "13D",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/315545/000149315226056796/0001493152-26-056796-index.htm"
-    },
-    {
-      "tarih": "2025-08-22",
-      "dosyalama": "2026-12-15T15:55:44Z",
-      "ticker": "RPDL",
-      "sirket": "Rapid Line Inc.",
-      "bildiren": "Nova Aura Limited ve diğerleri",
-      "pay_yuzde": 68.8,
-      "tur": "13D",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1910975/000208641526000002/0002086415-26-000002-index.htm"
-    },
-    {
       "tarih": "2026-12-03",
       "dosyalama": "2026-12-15T15:34:03Z",
       "ticker": "DDC",
@@ -748,17 +792,6 @@
       "tur": "13G",
       "degisiklik": true,
       "sec_link": "https://www.sec.gov/Archives/edgar/data/1808110/000216829626000002/0002168296-26-000002-index.htm"
-    },
-    {
-      "tarih": "2026-12-09",
-      "dosyalama": "2026-12-15T15:31:13Z",
-      "ticker": "ITP",
-      "sirket": "IT TECH PACKAGING, INC.",
-      "bildiren": "Stevens Gregg",
-      "pay_yuzde": 5.1,
-      "tur": "13D",
-      "degisiklik": false,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1358190/000217018026000001/0002170180-26-000001-index.htm"
     },
     {
       "tarih": "2026-12-10",
@@ -792,28 +825,6 @@
       "tur": "13G",
       "degisiklik": true,
       "sec_link": "https://www.sec.gov/Archives/edgar/data/808439/000117891326005716/0001178913-26-005716-index.htm"
-    },
-    {
-      "tarih": "2026-12-10",
-      "dosyalama": "2026-12-14T23:39:39Z",
-      "ticker": "NMRA",
-      "sirket": "Neumora Therapeutics, Inc.",
-      "bildiren": "ARCH Venture Fund VII, L.P. ve diğerleri",
-      "pay_yuzde": 19.99,
-      "tur": "13D",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1885522/000119312526496365/0001193125-26-496365-index.htm"
-    },
-    {
-      "tarih": "2026-12-11",
-      "dosyalama": "2026-12-14T23:25:30Z",
-      "ticker": "GF",
-      "sirket": "The New Germany Fund, Inc.",
-      "bildiren": "Saba Capital Management, L.P. ve diğerleri",
-      "pay_yuzde": 26.69,
-      "tur": "13D",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/858706/000106299326006520/0001062993-26-006520-index.htm"
     },
     {
       "tarih": "2026-12-09",
@@ -1089,17 +1100,6 @@
       "tur": "13G",
       "degisiklik": false,
       "sec_link": "https://www.sec.gov/Archives/edgar/data/764065/000091957426008454/0000919574-26-008454-index.htm"
-    },
-    {
-      "tarih": "2026-12-07",
-      "dosyalama": "2026-12-11T16:59:24Z",
-      "ticker": "AMSS",
-      "sirket": "AMASS Brands Inc.",
-      "bildiren": "Z1967 Limited",
-      "pay_yuzde": 0,
-      "tur": "13G",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1851491/000110465926136482/0001104659-26-136482-index.htm"
     }
   ]
 }
