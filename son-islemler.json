@@ -1,6 +1,19 @@
 {
-  "guncellendi": "2026-12-17T06:34:59.901Z",
+  "guncellendi": "2026-12-17T12:43:02.625Z",
   "kayitlar": [
+    {
+      "tarih": "2026-12-16",
+      "dosyalama": "2026-12-17T11:07:43Z",
+      "ticker": "USAR",
+      "sirket": "USA Rare Earth, Inc.",
+      "kisi": "BLITZER MICHAEL",
+      "unvan": "Director",
+      "tur": "alim",
+      "adet": 600000,
+      "fiyat": 4.66,
+      "toplam_usd": 2796000,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1970622/000145842326000014/0001458423-26-000014-index.htm"
+    },
     {
       "tarih": "2026-12-14",
       "dosyalama": "2026-12-17T02:44:09Z",
@@ -637,19 +650,6 @@
       "fiyat": 51.75,
       "toplam_usd": 207000000,
       "sec_link": "https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm"
-    },
-    {
-      "tarih": "2026-12-14",
-      "dosyalama": "2026-12-16T21:38:34Z",
-      "ticker": "SSNC",
-      "sirket": "SS&C Technologies Holdings Inc",
-      "kisi": "BOULANGER NORMAND A",
-      "unvan": "Director",
-      "tur": "satim",
-      "adet": 15000,
-      "fiyat": 76.0511,
-      "toplam_usd": 1140766.5,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1402436/000119312526499461/0001193125-26-499461-index.htm"
     }
   ]
 }
