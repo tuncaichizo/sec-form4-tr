@@ -1,6 +1,71 @@
 {
-  "guncellendi": "2026-12-18T12:21:14.349Z",
+  "guncellendi": "2026-12-18T14:14:51.295Z",
   "kayitlar": [
+    {
+      "tarih": "2026-12-17",
+      "dosyalama": "2026-12-18T14:08:22Z",
+      "ticker": "TRMD",
+      "sirket": "TORM plc",
+      "kisi": "Christensen Lars",
+      "unvan": "Head of Projects",
+      "tur": "satim",
+      "adet": 42533,
+      "fiyat": 34.5445,
+      "toplam_usd": 1469280.33,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/2124113/000091957426008499/0000919574-26-008499-index.htm"
+    },
+    {
+      "tarih": "2026-12-17",
+      "dosyalama": "2026-12-18T14:00:11Z",
+      "ticker": "BILI",
+      "sirket": "Bilibili Inc.",
+      "kisi": "Chen Rui",
+      "unvan": "Chairman of the Board and CEO",
+      "tur": "satim",
+      "adet": 2500000,
+      "fiyat": 12.38,
+      "toplam_usd": 30950000,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1765369/000095010326019488/0000950103-26-019488-index.htm"
+    },
+    {
+      "tarih": "2026-12-16",
+      "dosyalama": "2026-12-18T13:34:43Z",
+      "ticker": "AFL",
+      "sirket": "AFLAC INC",
+      "kisi": "Japan Post Holdings Co., Ltd.",
+      "unvan": "10% Owner",
+      "tur": "satim",
+      "adet": 11000,
+      "fiyat": 112.2875,
+      "toplam_usd": 1235162,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1783464/000110465926138898/0001104659-26-138898-index.htm"
+    },
+    {
+      "tarih": "2026-12-16",
+      "dosyalama": "2026-12-18T13:18:37Z",
+      "ticker": "BEAM",
+      "sirket": "Beam Therapeutics Inc.",
+      "kisi": "FMR LLC",
+      "unvan": "10% Owner",
+      "tur": "satim",
+      "adet": 185161,
+      "fiyat": 26.68,
+      "toplam_usd": 4940095.48,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1745999/000119312526502178/0001193125-26-502178-index.htm"
+    },
+    {
+      "tarih": "2026-12-17",
+      "dosyalama": "2026-12-18T13:09:24Z",
+      "ticker": "VIAV",
+      "sirket": "VIAVI SOLUTIONS INC.",
+      "kisi": "Daskal Ilan",
+      "unvan": "EVP, CFO",
+      "tur": "satim",
+      "adet": 115361,
+      "fiyat": 35.78,
+      "toplam_usd": 4127616.58,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1446964/000091209326000126/0000912093-26-000126-index.htm"
+    },
     {
       "tarih": "2026-12-16",
       "dosyalama": "2026-12-18T02:35:01Z",
@@ -585,71 +650,6 @@
       "fiyat": 14.8419,
       "toplam_usd": 3898804.59,
       "sec_link": "https://www.sec.gov/Archives/edgar/data/1845257/000119312526501410/0001193125-26-501410-index.htm"
-    },
-    {
-      "tarih": "2026-12-15",
-      "dosyalama": "2026-12-17T21:30:15Z",
-      "ticker": "PANW",
-      "sirket": "Palo Alto Networks Inc",
-      "kisi": "Klarich Lee",
-      "unvan": "EVP Chief Product & Tech Ofcr",
-      "tur": "satim",
-      "adet": 47197,
-      "fiyat": 438.9552,
-      "toplam_usd": 20717369.29,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1682260/000149315226057221/0001493152-26-057221-index.htm"
-    },
-    {
-      "tarih": "2026-12-15",
-      "dosyalama": "2026-12-17T21:21:33Z",
-      "ticker": "AMD",
-      "sirket": "ADVANCED MICRO DEVICES INC",
-      "kisi": "Su Lisa T",
-      "unvan": "Chair, President & CEO",
-      "tur": "satim",
-      "adet": 40000,
-      "fiyat": 410.8761,
-      "toplam_usd": 16435042.4,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1405109/000000248826000231/0000002488-26-000231-index.htm"
-    },
-    {
-      "tarih": "2026-12-16",
-      "dosyalama": "2026-12-17T21:20:56Z",
-      "ticker": "MDT",
-      "sirket": "Medtronic plc",
-      "kisi": "KIIL HARRY SKIP",
-      "unvan": "EVP & President Cardiovascular",
-      "tur": "satim",
-      "adet": 33955,
-      "fiyat": 94.6863,
-      "toplam_usd": 3215074.21,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1708062/000170806226000017/0001708062-26-000017-index.htm"
-    },
-    {
-      "tarih": "2026-12-15",
-      "dosyalama": "2026-12-17T21:19:12Z",
-      "ticker": "AMD",
-      "sirket": "ADVANCED MICRO DEVICES INC",
-      "kisi": "Norrod Forrest Eugene",
-      "unvan": "EVP,Networking & Systems Strat",
-      "tur": "satim",
-      "adet": 10000,
-      "fiyat": 416.5304,
-      "toplam_usd": 4165304.2,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1622864/000000248826000229/0000002488-26-000229-index.htm"
-    },
-    {
-      "tarih": "2026-12-16",
-      "dosyalama": "2026-12-17T21:15:44Z",
-      "ticker": "HNGE",
-      "sirket": "Hinge Health, Inc.",
-      "kisi": "Mecklenburg Gabriel M.I.",
-      "unvan": "Director",
-      "tur": "satim",
-      "adet": 54860,
-      "fiyat": 120.7885,
-      "toplam_usd": 6626456.45,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/2062781/000206278126000031/0002062781-26-000031-index.htm"
     }
   ]
 }

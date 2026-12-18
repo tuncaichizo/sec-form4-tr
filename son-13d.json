@@ -1,6 +1,28 @@
 {
-  "guncellendi": "2026-12-18T12:22:16.412Z",
+  "guncellendi": "2026-12-18T14:15:10.240Z",
   "kayitlar": [
+    {
+      "tarih": "2026-12-16",
+      "dosyalama": "2026-12-18T13:23:13Z",
+      "ticker": "VMAR",
+      "sirket": "Vision Marine Technologies Inc.",
+      "bildiren": "Diveroli Investment Group LLC ve diğerleri",
+      "pay_yuzde": 11.3,
+      "tur": "13G",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1813783/000149315226057294/0001493152-26-057294-index.htm"
+    },
+    {
+      "tarih": "2026-12-15",
+      "dosyalama": "2026-12-18T12:39:06Z",
+      "ticker": "RAKR",
+      "sirket": "Rainmaker Worldwide Inc.",
+      "bildiren": "James Samuel Ross",
+      "pay_yuzde": 5.8,
+      "tur": "13G",
+      "degisiklik": false,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1872292/000149315226057292/0001493152-26-057292-index.htm"
+    },
     {
       "tarih": "2026-12-04",
       "dosyalama": "2026-12-18T11:11:19Z",
@@ -1078,28 +1100,6 @@
       "tur": "13G",
       "degisiklik": true,
       "sec_link": "https://www.sec.gov/Archives/edgar/data/1815776/000137360426000093/0001373604-26-000093-index.htm"
-    },
-    {
-      "tarih": "2026-12-07",
-      "dosyalama": "2026-12-14T21:16:47Z",
-      "ticker": "OCS",
-      "sirket": "Oculis Holding AG",
-      "bildiren": "TCG Crossover GP III, LLC ve diğerleri",
-      "pay_yuzde": 9,
-      "tur": "13G",
-      "degisiklik": false,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1953530/000119312526495957/0001193125-26-495957-index.htm"
-    },
-    {
-      "tarih": "2026-04-09",
-      "dosyalama": "2026-12-14T18:33:18Z",
-      "ticker": "DBHL",
-      "sirket": "DEEP ISOLATION NUCLEAR, INC.",
-      "bildiren": "Richard Muller",
-      "pay_yuzde": 2.5,
-      "tur": "13G",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1918080/000121390026129218/0001213900-26-129218-index.htm"
     }
   ]
 }
