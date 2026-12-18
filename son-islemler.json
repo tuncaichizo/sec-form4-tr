@@ -1,6 +1,32 @@
 {
-  "guncellendi": "2026-12-18T14:14:51.295Z",
+  "guncellendi": "2026-12-18T19:01:48.514Z",
   "kayitlar": [
+    {
+      "tarih": "2026-12-17",
+      "dosyalama": "2026-12-18T17:55:05Z",
+      "ticker": "WAB",
+      "sirket": "WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP",
+      "kisi": "DeNinno David L",
+      "unvan": "Exec VP, General Counsel, Sec.",
+      "tur": "satim",
+      "adet": 6000,
+      "fiyat": 277.84,
+      "toplam_usd": 1667040,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1543091/000154309126000004/0001543091-26-000004-index.htm"
+    },
+    {
+      "tarih": "2026-12-16",
+      "dosyalama": "2026-12-18T17:32:49Z",
+      "ticker": "PRTA",
+      "sirket": "PROTHENA CORP PUBLIC LTD CO",
+      "kisi": "SCULLY WILLIAM P",
+      "unvan": "10% Owner",
+      "tur": "alim",
+      "adet": 131000,
+      "fiyat": 7.8429,
+      "toplam_usd": 1027419.9,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1559053/000104546326000031/0001045463-26-000031-index.htm"
+    },
     {
       "tarih": "2026-12-17",
       "dosyalama": "2026-12-18T14:08:22Z",
@@ -624,32 +650,6 @@
       "fiyat": 2.5,
       "toplam_usd": 14750507.5,
       "sec_link": "https://www.sec.gov/Archives/edgar/data/1313756/000090266426004882/0000902664-26-004882-index.htm"
-    },
-    {
-      "tarih": "2026-12-15",
-      "dosyalama": "2026-12-17T21:30:32Z",
-      "ticker": "LFST",
-      "sirket": "LifeStance Health Group, Inc.",
-      "kisi": "Varanakis Ann",
-      "unvan": "Chief People Officer",
-      "tur": "satim",
-      "adet": 211142,
-      "fiyat": 14.79,
-      "toplam_usd": 3122790.18,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1965703/000119312526501415/0001193125-26-501415-index.htm"
-    },
-    {
-      "tarih": "2026-12-16",
-      "dosyalama": "2026-12-17T21:30:24Z",
-      "ticker": "LFST",
-      "sirket": "LifeStance Health Group, Inc.",
-      "kisi": "Burdick Kenneth A",
-      "unvan": "Director",
-      "tur": "satim",
-      "adet": 262689,
-      "fiyat": 14.8419,
-      "toplam_usd": 3898804.59,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1845257/000119312526501410/0001193125-26-501410-index.htm"
     }
   ]
 }

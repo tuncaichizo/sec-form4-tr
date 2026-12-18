@@ -1,6 +1,50 @@
 {
-  "guncellendi": "2026-12-18T14:15:10.240Z",
+  "guncellendi": "2026-12-18T19:02:21.483Z",
   "kayitlar": [
+    {
+      "tarih": "2026-12-02",
+      "dosyalama": "2026-12-18T17:49:13Z",
+      "ticker": "COSM",
+      "sirket": "Cosmos Health Inc.",
+      "bildiren": "Siokas Grigorios",
+      "pay_yuzde": 17.1,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1474167/000147793226007616/0001477932-26-007616-index.htm"
+    },
+    {
+      "tarih": "2026-12-16",
+      "dosyalama": "2026-12-18T17:01:42Z",
+      "ticker": "ARAY",
+      "sirket": "Accuray Inc",
+      "bildiren": "The TCW Group, Inc., on behalf of the TCW Business Unit",
+      "pay_yuzde": 34,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1138723/000110465926138988/0001104659-26-138988-index.htm"
+    },
+    {
+      "tarih": "2026-12-16",
+      "dosyalama": "2026-12-18T16:03:18Z",
+      "ticker": "BBCI",
+      "sirket": "Bradbury Capital Inc.",
+      "bildiren": "Loo See Yuen ve diğerleri",
+      "pay_yuzde": 54.5,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1986694/000149315226057314/0001493152-26-057314-index.htm"
+    },
+    {
+      "tarih": "2026-11-16",
+      "dosyalama": "2026-12-18T15:24:33Z",
+      "ticker": "CVKD",
+      "sirket": "Cadrenal Therapeutics, Inc.",
+      "bildiren": "Baggett Benjamin Matthew Wall",
+      "pay_yuzde": 9.1,
+      "tur": "13G",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1937993/000216377126000004/0002163771-26-000004-index.htm"
+    },
     {
       "tarih": "2026-12-16",
       "dosyalama": "2026-12-18T13:23:13Z",
@@ -706,17 +750,6 @@
       "sec_link": "https://www.sec.gov/Archives/edgar/data/1620737/000119312526499836/0001193125-26-499836-index.htm"
     },
     {
-      "tarih": "2026-12-14",
-      "dosyalama": "2026-12-16T23:52:54Z",
-      "ticker": "SGP",
-      "sirket": "SpyGlass Pharma, Inc.",
-      "bildiren": "New Enterprise Associates 17, L.P. ve diğerleri",
-      "pay_yuzde": 21,
-      "tur": "13D",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1778922/000107261326000972/0001072613-26-000972-index.htm"
-    },
-    {
       "tarih": "2026-11-24",
       "dosyalama": "2026-12-16T23:22:31Z",
       "ticker": "MMLP",
@@ -759,28 +792,6 @@
       "tur": "13G",
       "degisiklik": false,
       "sec_link": "https://www.sec.gov/Archives/edgar/data/2145371/000090883426000619/0000908834-26-000619-index.htm"
-    },
-    {
-      "tarih": "2026-12-15",
-      "dosyalama": "2026-12-16T21:49:14Z",
-      "ticker": "BRN",
-      "sirket": "BARNWELL INDUSTRIES INC",
-      "bildiren": "JCP Investment Partnership, LP ve diğerleri",
-      "pay_yuzde": 4.9,
-      "tur": "13D",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/10048/000092189526003348/0000921895-26-003348-index.htm"
-    },
-    {
-      "tarih": "2026-12-14",
-      "dosyalama": "2026-12-16T21:43:17Z",
-      "ticker": "MBX",
-      "sirket": "MBX BIOSCIENCES, INC.",
-      "bildiren": "Frazier Life Sciences Public Fund, L.P. ve diğerleri",
-      "pay_yuzde": 9.5,
-      "tur": "13D",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1776111/000123191926001732/0001231919-26-001732-index.htm"
     },
     {
       "tarih": "2026-12-09",
@@ -1089,17 +1100,6 @@
       "tur": "13G",
       "degisiklik": false,
       "sec_link": "https://www.sec.gov/Archives/edgar/data/2033991/000137647426000749/0001376474-26-000749-index.htm"
-    },
-    {
-      "tarih": "2026-12-11",
-      "dosyalama": "2026-12-14T21:18:16Z",
-      "ticker": "LENZ",
-      "sirket": "LENZ Therapeutics, Inc.",
-      "bildiren": "BML Investment Partners, L.P. ve diğerleri",
-      "pay_yuzde": 14,
-      "tur": "13G",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1815776/000137360426000093/0001373604-26-000093-index.htm"
     }
   ]
 }
