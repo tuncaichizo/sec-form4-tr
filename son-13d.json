@@ -1,6 +1,61 @@
 {
-  "guncellendi": "2026-12-17T22:36:59.987Z",
+  "guncellendi": "2026-12-18T01:46:55.869Z",
   "kayitlar": [
+    {
+      "tarih": "2026-12-07",
+      "dosyalama": "2026-12-18T00:34:11Z",
+      "ticker": "ALLR",
+      "sirket": "Allarity Therapeutics, Inc.",
+      "bildiren": "Olmsted Investments LLC",
+      "pay_yuzde": 6.6,
+      "tur": "13G",
+      "degisiklik": false,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1860657/000203578226000003/0002035782-26-000003-index.htm"
+    },
+    {
+      "tarih": "2026-12-16",
+      "dosyalama": "2026-12-18T00:07:36Z",
+      "ticker": "ZONE",
+      "sirket": "Zone Frontier Inc.",
+      "bildiren": "Field Jacob Robert",
+      "pay_yuzde": 9.94,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1956741/000121390026130620/0001213900-26-130620-index.htm"
+    },
+    {
+      "tarih": "2026-11-16",
+      "dosyalama": "2026-12-17T23:42:23Z",
+      "ticker": "WATR",
+      "sirket": "Air Water Ventures Ltd",
+      "bildiren": "Tau Capital Holding Ltd ve diğerleri",
+      "pay_yuzde": 35.7,
+      "tur": "13D",
+      "degisiklik": false,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/2092314/000092963826004744/0000929638-26-004744-index.htm"
+    },
+    {
+      "tarih": "2026-12-15",
+      "dosyalama": "2026-12-17T23:40:11Z",
+      "ticker": "ABEO",
+      "sirket": "ABEONA THERAPEUTICS INC.",
+      "bildiren": "Funicular Funds, LP ve diğerleri",
+      "pay_yuzde": 11.2,
+      "tur": "13G",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/318306/000207367926000184/0002073679-26-000184-index.htm"
+    },
+    {
+      "tarih": "2026-12-03",
+      "dosyalama": "2026-12-17T23:02:12Z",
+      "ticker": "TCI",
+      "sirket": "TRANSCONTINENTAL REALTY INVESTORS INC",
+      "bildiren": "AMERICAN REALTY INVESTORS INC ve diğerleri",
+      "pay_yuzde": 87.6,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/733590/000127334826000016/0001273348-26-000016-index.htm"
+    },
     {
       "tarih": "2026-12-15",
       "dosyalama": "2026-12-17T22:21:37Z",
@@ -684,28 +739,6 @@
       "sec_link": "https://www.sec.gov/Archives/edgar/data/921557/000110465926137787/0001104659-26-137787-index.htm"
     },
     {
-      "tarih": "2026-12-14",
-      "dosyalama": "2026-12-16T17:56:28Z",
-      "ticker": "RBCAA",
-      "sirket": "REPUBLIC BANCORP INC /KY/",
-      "bildiren": "Steven E. Trager",
-      "pay_yuzde": 53.2,
-      "tur": "13D",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/921557/000110465926137778/0001104659-26-137778-index.htm"
-    },
-    {
-      "tarih": "2026-12-14",
-      "dosyalama": "2026-12-16T17:51:02Z",
-      "ticker": "RBCAA",
-      "sirket": "REPUBLIC BANCORP INC /KY/",
-      "bildiren": "Trager Trust of 2012",
-      "pay_yuzde": 45.4,
-      "tur": "13D",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/921557/000110465926137776/0001104659-26-137776-index.htm"
-    },
-    {
       "tarih": "2026-12-09",
       "dosyalama": "2026-12-16T17:00:10Z",
       "ticker": "KLAR",
@@ -737,17 +770,6 @@
       "tur": "13G",
       "degisiklik": false,
       "sec_link": "https://www.sec.gov/Archives/edgar/data/1944712/000185141626000038/0001851416-26-000038-index.htm"
-    },
-    {
-      "tarih": "2026-12-02",
-      "dosyalama": "2026-12-16T16:19:34Z",
-      "ticker": "PVCT",
-      "sirket": "PROVECTUS BIOPHARMACEUTICALS, INC.",
-      "bildiren": "Pershing Edward",
-      "pay_yuzde": 12.76,
-      "tur": "13D",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/315545/000149315226056981/0001493152-26-056981-index.htm"
     },
     {
       "tarih": "2026-12-15",
@@ -1078,28 +1100,6 @@
       "tur": "13G",
       "degisiklik": true,
       "sec_link": "https://www.sec.gov/Archives/edgar/data/2088103/000137647426000748/0001376474-26-000748-index.htm"
-    },
-    {
-      "tarih": "2026-09-30",
-      "dosyalama": "2026-12-11T22:41:52Z",
-      "ticker": "HESM",
-      "sirket": "Hess Midstream LP",
-      "bildiren": "ALPS Advisors, Inc. ve diğerleri",
-      "pay_yuzde": 23.51,
-      "tur": "13G",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1789832/000139834426021753/0001398344-26-021753-index.htm"
-    },
-    {
-      "tarih": "2026-12-04",
-      "dosyalama": "2026-12-11T22:00:08Z",
-      "ticker": "RETO",
-      "sirket": "ReTo Eco-Solutions, Inc.",
-      "bildiren": "Orca Capital AG",
-      "pay_yuzde": 9.9,
-      "tur": "13G",
-      "degisiklik": false,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1687277/000149315226056452/0001493152-26-056452-index.htm"
     }
   ]
 }
