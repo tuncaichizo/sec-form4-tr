@@ -1,6 +1,58 @@
 {
-  "guncellendi": "2026-12-18T01:44:36.237Z",
+  "guncellendi": "2026-12-18T07:20:40.228Z",
   "kayitlar": [
+    {
+      "tarih": "2026-12-16",
+      "dosyalama": "2026-12-18T02:35:01Z",
+      "ticker": "BE",
+      "sirket": "Bloom Energy Corp",
+      "kisi": "Kurzymski Maciej",
+      "unvan": "Chief Accounting Officer",
+      "tur": "satim",
+      "adet": 8036,
+      "fiyat": 188.06,
+      "toplam_usd": 1511250.16,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/2067410/000119312526501844/0001193125-26-501844-index.htm"
+    },
+    {
+      "tarih": "2026-12-17",
+      "dosyalama": "2026-12-18T02:05:05Z",
+      "ticker": "NTRA",
+      "sirket": "Natera, Inc.",
+      "kisi": "Baynes Roy D.",
+      "unvan": "Director",
+      "tur": "satim",
+      "adet": 6869,
+      "fiyat": 330.9776,
+      "toplam_usd": 2273485.32,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1680739/000168073926000017/0001680739-26-000017-index.htm"
+    },
+    {
+      "tarih": "2026-12-16",
+      "dosyalama": "2026-12-18T02:02:36Z",
+      "ticker": "TVTX",
+      "sirket": "Travere Therapeutics, Inc.",
+      "kisi": "Squarer Ron",
+      "unvan": "Director",
+      "tur": "satim",
+      "adet": 27500,
+      "fiyat": 59.8662,
+      "toplam_usd": 1646321.6,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1454001/000145400126000005/0001454001-26-000005-index.htm"
+    },
+    {
+      "tarih": "2026-12-16",
+      "dosyalama": "2026-12-18T02:00:07Z",
+      "ticker": "GRMN",
+      "sirket": "GARMIN LTD",
+      "kisi": "PEMBLE CLIFTON A",
+      "unvan": "President and CEO",
+      "tur": "satim",
+      "adet": 5338,
+      "fiyat": 271.619,
+      "toplam_usd": 1449902.24,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1264835/000119312526501810/0001193125-26-501810-index.htm"
+    },
     {
       "tarih": "2026-12-15",
       "dosyalama": "2026-12-18T01:30:05Z",
@@ -598,58 +650,6 @@
       "fiyat": 120.7885,
       "toplam_usd": 6626456.45,
       "sec_link": "https://www.sec.gov/Archives/edgar/data/2062781/000206278126000031/0002062781-26-000031-index.htm"
-    },
-    {
-      "tarih": "2026-12-16",
-      "dosyalama": "2026-12-17T21:15:37Z",
-      "ticker": "CXM",
-      "sirket": "Sprinklr, Inc.",
-      "kisi": "Suri Karthik",
-      "unvan": "Chief Product & CSO",
-      "tur": "satim",
-      "adet": 212418,
-      "fiyat": 5.6081,
-      "toplam_usd": 1191261.38,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/2093505/000209350526000007/0002093505-26-000007-index.htm"
-    },
-    {
-      "tarih": "2026-12-16",
-      "dosyalama": "2026-12-17T11:07:43Z",
-      "ticker": "USAR",
-      "sirket": "USA Rare Earth, Inc.",
-      "kisi": "BLITZER MICHAEL",
-      "unvan": "Director",
-      "tur": "alim",
-      "adet": 600000,
-      "fiyat": 4.66,
-      "toplam_usd": 2796000,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1970622/000145842326000014/0001458423-26-000014-index.htm"
-    },
-    {
-      "tarih": "2026-12-14",
-      "dosyalama": "2026-12-17T02:44:09Z",
-      "ticker": "ZM",
-      "sirket": "Zoom Communications, Inc.",
-      "kisi": "Yuan Eric S.",
-      "unvan": "Chief Executive Officer",
-      "tur": "satim",
-      "adet": 22999,
-      "fiyat": 86.7848,
-      "toplam_usd": 1995963.73,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1773298/000158552126000179/0001585521-26-000179-index.htm"
-    },
-    {
-      "tarih": "2026-12-14",
-      "dosyalama": "2026-12-17T02:36:23Z",
-      "ticker": "LOBO",
-      "sirket": "LOBO TECHNOLOGIES LTD.",
-      "kisi": "Xu Huajian",
-      "unvan": "CEO/Chairman",
-      "tur": "alim",
-      "adet": 5000000,
-      "fiyat": 0.44,
-      "toplam_usd": 2200000,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1932072/000149315226057100/0001493152-26-057100-index.htm"
     }
   ]
 }
