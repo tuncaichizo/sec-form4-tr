@@ -1,6 +1,39 @@
 {
-  "guncellendi": "2026-12-18T07:21:16.492Z",
+  "guncellendi": "2026-12-18T12:22:16.412Z",
   "kayitlar": [
+    {
+      "tarih": "2026-12-04",
+      "dosyalama": "2026-12-18T11:11:19Z",
+      "ticker": "APYX",
+      "sirket": "Apyx Medical Corporation",
+      "bildiren": "William Weeks Vanderfelt",
+      "pay_yuzde": 0,
+      "tur": "13G",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/719135/000119312526502018/0001193125-26-502018-index.htm"
+    },
+    {
+      "tarih": "2025-09-30",
+      "dosyalama": "2026-12-18T11:10:59Z",
+      "ticker": "APYX",
+      "sirket": "Apyx Medical Corporation",
+      "bildiren": "William Weeks Vanderfelt",
+      "pay_yuzde": 8.4,
+      "tur": "13G",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/719135/000119312526502016/0001193125-26-502016-index.htm"
+    },
+    {
+      "tarih": "2024-12-31",
+      "dosyalama": "2026-12-18T11:10:09Z",
+      "ticker": "APYX",
+      "sirket": "Apyx Medical Corporation",
+      "bildiren": "William Weeks Vanderfelt",
+      "pay_yuzde": 9,
+      "tur": "13G",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/719135/000119312526502014/0001193125-26-502014-index.htm"
+    },
     {
       "tarih": "2026-12-14",
       "dosyalama": "2026-12-18T02:32:15Z",
@@ -1067,39 +1100,6 @@
       "tur": "13G",
       "degisiklik": true,
       "sec_link": "https://www.sec.gov/Archives/edgar/data/1918080/000121390026129218/0001213900-26-129218-index.htm"
-    },
-    {
-      "tarih": "2026-12-09",
-      "dosyalama": "2026-12-14T18:09:52Z",
-      "ticker": "CDNL",
-      "sirket": "Cardinal Infrastructure Group Inc.",
-      "bildiren": "Jessica R. Myers ve diğerleri",
-      "pay_yuzde": 8,
-      "tur": "13G",
-      "degisiklik": false,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/2079999/000092189526003332/0000921895-26-003332-index.htm"
-    },
-    {
-      "tarih": "2026-12-08",
-      "dosyalama": "2026-12-14T13:31:37Z",
-      "ticker": "ATRO",
-      "sirket": "ASTRONICS CORPORATION",
-      "bildiren": "Thebes Offshore Master Fund, LP ve diğerleri",
-      "pay_yuzde": 5.1,
-      "tur": "13G",
-      "degisiklik": false,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/8063/000101359426001264/0001013594-26-001264-index.htm"
-    },
-    {
-      "tarih": "2026-12-14",
-      "dosyalama": "2026-12-14T12:08:11Z",
-      "ticker": "TATT",
-      "sirket": "TAT Technologies Ltd",
-      "bildiren": "Y.D. More Investments Ltd ve diğerleri",
-      "pay_yuzde": 14.15,
-      "tur": "13G",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/808439/000117891326005685/0001178913-26-005685-index.htm"
     }
   ]
 }
