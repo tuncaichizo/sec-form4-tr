@@ -1,6 +1,28 @@
 {
-  "guncellendi": "2026-12-19T01:45:43.858Z",
+  "guncellendi": "2026-12-19T07:02:19.961Z",
   "kayitlar": [
+    {
+      "tarih": "2026-12-11",
+      "dosyalama": "2026-12-19T02:35:25Z",
+      "ticker": "AVRX",
+      "sirket": "Avere Therapeutics, Inc.",
+      "bildiren": "Hansoh Pharma International Limited ve diğerleri",
+      "pay_yuzde": 29.75,
+      "tur": "13D",
+      "degisiklik": false,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1661059/000119312526503598/0001193125-26-503598-index.htm"
+    },
+    {
+      "tarih": "2026-12-11",
+      "dosyalama": "2026-12-19T02:31:38Z",
+      "ticker": "LIMN",
+      "sirket": "Liminatus Pharma, Inc.",
+      "bildiren": "Quantinum Investment Co., Ltd. ve diğerleri",
+      "pay_yuzde": 7.7,
+      "tur": "13D",
+      "degisiklik": false,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1971387/000110465926139284/0001104659-26-139284-index.htm"
+    },
     {
       "tarih": "2026-12-16",
       "dosyalama": "2026-12-19T01:41:52Z",
@@ -836,28 +858,6 @@
       "tur": "13D",
       "degisiklik": true,
       "sec_link": "https://www.sec.gov/Archives/edgar/data/1824403/000114036126048458/0001140361-26-048458-index.htm"
-    },
-    {
-      "tarih": "2026-12-15",
-      "dosyalama": "2026-12-17T15:29:30Z",
-      "ticker": "RSVR",
-      "sirket": "Reservoir Media, Inc.",
-      "bildiren": "ER Reservoir LLC ve diğerleri",
-      "pay_yuzde": 21.34,
-      "tur": "13D",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1824403/000114036126048454/0001140361-26-048454-index.htm"
-    },
-    {
-      "tarih": "2026-12-15",
-      "dosyalama": "2026-12-17T15:24:09Z",
-      "ticker": "RSVR",
-      "sirket": "Reservoir Media, Inc.",
-      "bildiren": "ER Reservoir LLC ve diğerleri",
-      "pay_yuzde": 21.34,
-      "tur": "13D",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1824403/000114036126048450/0001140361-26-048450-index.htm"
     },
     {
       "tarih": "2026-12-16",

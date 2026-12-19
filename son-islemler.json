@@ -1,6 +1,32 @@
 {
-  "guncellendi": "2026-12-19T01:44:44.219Z",
+  "guncellendi": "2026-12-19T07:02:11.705Z",
   "kayitlar": [
+    {
+      "tarih": "2026-12-17",
+      "dosyalama": "2026-12-19T02:15:45Z",
+      "ticker": "PUBM",
+      "sirket": "PubMatic, Inc.",
+      "kisi": "Goel Rajeev K.",
+      "unvan": "CHIEF EXECUTIVE OFFICER",
+      "tur": "satim",
+      "adet": 50495,
+      "fiyat": 23.0198,
+      "toplam_usd": 1162384.67,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1833511/000183351126000045/0001833511-26-000045-index.htm"
+    },
+    {
+      "tarih": "2026-12-18",
+      "dosyalama": "2026-12-19T01:54:04Z",
+      "ticker": "DAL",
+      "sirket": "DELTA AIR LINES, INC.",
+      "kisi": "BERKSHIRE HATHAWAY INC",
+      "unvan": "10% Owner",
+      "tur": "alim",
+      "adet": 3815762,
+      "fiyat": 80.827,
+      "toplam_usd": 308416553.3,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526503585/0001193125-26-503585-index.htm"
+    },
     {
       "tarih": "2026-12-18",
       "dosyalama": "2026-12-19T01:08:06Z",
@@ -624,32 +650,6 @@
       "fiyat": 0.2,
       "toplam_usd": 4472608.8,
       "sec_link": "https://www.sec.gov/Archives/edgar/data/1876454/000092963826004758/0000929638-26-004758-index.htm"
-    },
-    {
-      "tarih": "2026-12-18",
-      "dosyalama": "2026-12-18T21:20:28Z",
-      "ticker": "PEB",
-      "sirket": "Pebblebrook Hotel Trust",
-      "kisi": "BORTZ JON E",
-      "unvan": "Chairman and CEO",
-      "tur": "satim",
-      "adet": 109540,
-      "fiyat": 20.04,
-      "toplam_usd": 2195181.6,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1474098/000122931026000016/0001229310-26-000016-index.htm"
-    },
-    {
-      "tarih": "2026-12-16",
-      "dosyalama": "2026-12-18T21:15:31Z",
-      "ticker": "INSM",
-      "sirket": "INSMED Inc",
-      "kisi": "Kane Patrick Kevin",
-      "unvan": "Corporate Controller",
-      "tur": "satim",
-      "adet": 16000,
-      "fiyat": 170.01,
-      "toplam_usd": 2720160,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/2162177/000162828026080406/0001628280-26-080406-index.htm"
     }
   ]
 }
