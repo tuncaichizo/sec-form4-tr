@@ -1,6 +1,83 @@
 {
-  "guncellendi": "2026-12-19T07:02:19.961Z",
+  "guncellendi": "2026-12-21T14:45:02.405Z",
   "kayitlar": [
+    {
+      "tarih": "2026-12-18",
+      "dosyalama": "2026-12-21T14:03:57Z",
+      "ticker": "IMUX",
+      "sirket": "Immunic, Inc.",
+      "bildiren": "Luminus Management, LLC ve diğerleri",
+      "pay_yuzde": 8.8,
+      "tur": "13G",
+      "degisiklik": false,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1280776/000110465926139432/0001104659-26-139432-index.htm"
+    },
+    {
+      "tarih": "2026-12-17",
+      "dosyalama": "2026-12-21T13:46:14Z",
+      "ticker": "MXF",
+      "sirket": "The Mexico Fund, Inc.",
+      "bildiren": "Saba Capital Management, L.P. ve diğerleri",
+      "pay_yuzde": 21.33,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/65433/000106299326006626/0001062993-26-006626-index.htm"
+    },
+    {
+      "tarih": "2026-12-17",
+      "dosyalama": "2026-12-21T13:00:10Z",
+      "ticker": "MFP",
+      "sirket": "Midera Food Processing, Inc.",
+      "bildiren": "Garden Investment Management, L.P. ve diğerleri",
+      "pay_yuzde": 8,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/2088281/000121390026131129/0001213900-26-131129-index.htm"
+    },
+    {
+      "tarih": "2026-12-18",
+      "dosyalama": "2026-12-21T12:43:23Z",
+      "ticker": "HEPS",
+      "sirket": "D-MARKET Electronic Services & Trading",
+      "bildiren": "Joint Stock Company Kaspi.kz",
+      "pay_yuzde": 93.51,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1850235/000119312526504248/0001193125-26-504248-index.htm"
+    },
+    {
+      "tarih": "2026-12-21",
+      "dosyalama": "2026-12-21T12:39:11Z",
+      "ticker": "CXAI",
+      "sirket": "CXApp Inc.",
+      "bildiren": "Avondale Capital, LLC ve diğerleri",
+      "pay_yuzde": 9.9,
+      "tur": "13G",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1820875/000206299626000004/0002062996-26-000004-index.htm"
+    },
+    {
+      "tarih": "2026-12-21",
+      "dosyalama": "2026-12-21T12:34:51Z",
+      "ticker": "PETS",
+      "sirket": "PETMED EXPRESS INC",
+      "bildiren": "SilverCape Investments Limited ve diğerleri",
+      "pay_yuzde": 11.6,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1040130/000121390026131123/0001213900-26-131123-index.htm"
+    },
+    {
+      "tarih": "2026-12-17",
+      "dosyalama": "2026-12-21T11:10:27Z",
+      "ticker": "LKNCY",
+      "sirket": "Luckin Coffee Inc.",
+      "bildiren": "Centurium Holdings Ltd. ve diğerleri",
+      "pay_yuzde": 19.6,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1767582/000110465926139322/0001104659-26-139322-index.htm"
+    },
     {
       "tarih": "2026-12-11",
       "dosyalama": "2026-12-19T02:35:25Z",
@@ -805,61 +882,6 @@
       "sec_link": "https://www.sec.gov/Archives/edgar/data/1712463/000199937126027856/0001999371-26-027856-index.htm"
     },
     {
-      "tarih": "2026-12-15",
-      "dosyalama": "2026-12-17T18:03:19Z",
-      "ticker": "BOC",
-      "sirket": "Boston Omaha Corporation",
-      "bildiren": "Magnolia Capital Fund, LP ve diğerleri",
-      "pay_yuzde": 16.1,
-      "tur": "13D",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1494582/000139834426021909/0001398344-26-021909-index.htm"
-    },
-    {
-      "tarih": "2026-12-16",
-      "dosyalama": "2026-12-17T17:28:59Z",
-      "ticker": "AD",
-      "sirket": "ARRAY DIGITAL INFRASTRUCTURE, INC.",
-      "bildiren": "Hawk Ridge Capital Management, L.P. ve diğerleri",
-      "pay_yuzde": 6.9,
-      "tur": "13D",
-      "degisiklik": false,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/821130/000110465926138316/0001104659-26-138316-index.htm"
-    },
-    {
-      "tarih": "2026-12-10",
-      "dosyalama": "2026-12-17T16:13:09Z",
-      "ticker": "FLUX",
-      "sirket": "Flux Power Holdings, Inc.",
-      "bildiren": "Cleveland Capital Management, L.L.C. ve diğerleri",
-      "pay_yuzde": 19.79,
-      "tur": "13D",
-      "degisiklik": false,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1083743/000091957426008494/0000919574-26-008494-index.htm"
-    },
-    {
-      "tarih": "2026-12-15",
-      "dosyalama": "2026-12-17T15:38:43Z",
-      "ticker": "RSVR",
-      "sirket": "Reservoir Media, Inc.",
-      "bildiren": "ER Reservoir LLC ve diğerleri",
-      "pay_yuzde": 21.34,
-      "tur": "13D",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1824403/000114036126048461/0001140361-26-048461-index.htm"
-    },
-    {
-      "tarih": "2026-12-15",
-      "dosyalama": "2026-12-17T15:33:53Z",
-      "ticker": "RSVR",
-      "sirket": "Reservoir Media, Inc.",
-      "bildiren": "ER Reservoir LLC ve diğerleri",
-      "pay_yuzde": 21.34,
-      "tur": "13D",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1824403/000114036126048458/0001140361-26-048458-index.htm"
-    },
-    {
       "tarih": "2026-12-16",
       "dosyalama": "2026-12-17T14:30:39Z",
       "ticker": "CRGO",
@@ -1078,28 +1100,6 @@
       "tur": "13G",
       "degisiklik": false,
       "sec_link": "https://www.sec.gov/Archives/edgar/data/1943421/000149315226056879/0001493152-26-056879-index.htm"
-    },
-    {
-      "tarih": "2026-09-30",
-      "dosyalama": "2026-12-15T21:59:52Z",
-      "ticker": "RNAQ",
-      "sirket": "Rainier Acquisition Corporation",
-      "bildiren": "ATW SPAC Management LLC ve diğerleri",
-      "pay_yuzde": 5.4,
-      "tur": "13G",
-      "degisiklik": false,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/2147219/000187849526000016/0001878495-26-000016-index.htm"
-    },
-    {
-      "tarih": "2026-11-05",
-      "dosyalama": "2026-12-15T21:06:31Z",
-      "ticker": "ELPW",
-      "sirket": "Elong Power Holding Ltd.",
-      "bildiren": "Alta Partners LLC",
-      "pay_yuzde": 9.9,
-      "tur": "13G",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/2015691/000109489126000342/0001094891-26-000342-index.htm"
     }
   ]
 }

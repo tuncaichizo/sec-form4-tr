@@ -1,6 +1,45 @@
 {
-  "guncellendi": "2026-12-19T11:44:50.363Z",
+  "guncellendi": "2026-12-21T14:44:27.883Z",
   "kayitlar": [
+    {
+      "tarih": "2026-12-18",
+      "dosyalama": "2026-12-21T13:14:31Z",
+      "ticker": "LI",
+      "sirket": "Li Auto Inc.",
+      "kisi": "Li Tie",
+      "unvan": "Chief Financial Officer",
+      "tur": "satim",
+      "adet": 400000,
+      "fiyat": 5.7279,
+      "toplam_usd": 2291148.2,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1966264/000110465926139394/0001104659-26-139394-index.htm"
+    },
+    {
+      "tarih": "2026-12-18",
+      "dosyalama": "2026-12-21T13:12:57Z",
+      "ticker": "LI",
+      "sirket": "Li Auto Inc.",
+      "kisi": "Ma Donghui",
+      "unvan": "President",
+      "tur": "satim",
+      "adet": 707680,
+      "fiyat": 5.766,
+      "toplam_usd": 4080494.76,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1966261/000110465926139392/0001104659-26-139392-index.htm"
+    },
+    {
+      "tarih": "2026-12-17",
+      "dosyalama": "2026-12-21T13:00:11Z",
+      "ticker": "AFL",
+      "sirket": "AFLAC INC",
+      "kisi": "Japan Post Holdings Co., Ltd.",
+      "unvan": "10% Owner",
+      "tur": "satim",
+      "adet": 11500,
+      "fiyat": 113.2935,
+      "toplam_usd": 1302875,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1783464/000110465926139386/0001104659-26-139386-index.htm"
+    },
     {
       "tarih": "2026-12-17",
       "dosyalama": "2026-12-19T02:15:45Z",
@@ -611,45 +650,6 @@
       "fiyat": 304.56,
       "toplam_usd": 2322270,
       "sec_link": "https://www.sec.gov/Archives/edgar/data/1196727/000122520826009806/0001225208-26-009806-index.htm"
-    },
-    {
-      "tarih": "2026-12-17",
-      "dosyalama": "2026-12-18T21:25:48Z",
-      "ticker": "JBL",
-      "sirket": "JABIL INC",
-      "kisi": "Dastoor Michael",
-      "unvan": "CEO",
-      "tur": "satim",
-      "adet": 21041,
-      "fiyat": 297.47,
-      "toplam_usd": 6259066.27,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1295399/000122520826009805/0001225208-26-009805-index.htm"
-    },
-    {
-      "tarih": "2026-12-17",
-      "dosyalama": "2026-12-18T21:25:45Z",
-      "ticker": "JBL",
-      "sirket": "JABIL INC",
-      "kisi": "Melachrino Kristine",
-      "unvan": "EVP, General Counsel",
-      "tur": "satim",
-      "adet": 6682,
-      "fiyat": 304.4714,
-      "toplam_usd": 2034477.89,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1965119/000122520826009803/0001225208-26-009803-index.htm"
-    },
-    {
-      "tarih": "2026-12-16",
-      "dosyalama": "2026-12-18T21:21:16Z",
-      "ticker": "AAWH",
-      "sirket": "Ascend Wellness Holdings, Inc.",
-      "kisi": "Millstreet Capital Management LLC",
-      "unvan": "Former 10% Owner",
-      "tur": "satim",
-      "adet": 22363044,
-      "fiyat": 0.2,
-      "toplam_usd": 4472608.8,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1876454/000092963826004758/0000929638-26-004758-index.htm"
     }
   ]
 }
