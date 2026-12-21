@@ -1,6 +1,32 @@
 {
-  "guncellendi": "2026-12-21T14:44:27.883Z",
+  "guncellendi": "2026-12-21T17:16:22.678Z",
   "kayitlar": [
+    {
+      "tarih": "2026-12-18",
+      "dosyalama": "2026-12-21T16:40:58Z",
+      "ticker": "LSCC",
+      "sirket": "LATTICE SEMICONDUCTOR CORP",
+      "kisi": "Desale Pravin",
+      "unvan": "SVP, R&D",
+      "tur": "satim",
+      "adet": 16970,
+      "fiyat": 185.8274,
+      "toplam_usd": 3153490.75,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1992449/000143774926040393/0001437749-26-040393-index.htm"
+    },
+    {
+      "tarih": "2026-12-18",
+      "dosyalama": "2026-12-21T16:35:55Z",
+      "ticker": "LSCC",
+      "sirket": "LATTICE SEMICONDUCTOR CORP",
+      "kisi": "Feanny Tracy Ann",
+      "unvan": "SVP, General Counsel",
+      "tur": "satim",
+      "adet": 10534,
+      "fiyat": 185.7549,
+      "toplam_usd": 1956741.61,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1891117/000143774926040391/0001437749-26-040391-index.htm"
+    },
     {
       "tarih": "2026-12-18",
       "dosyalama": "2026-12-21T13:14:31Z",
@@ -624,32 +650,6 @@
       "fiyat": 65.4296,
       "toplam_usd": 3598628,
       "sec_link": "https://www.sec.gov/Archives/edgar/data/2120538/000119312526503320/0001193125-26-503320-index.htm"
-    },
-    {
-      "tarih": "2026-12-16",
-      "dosyalama": "2026-12-18T21:30:04Z",
-      "ticker": "TBBB",
-      "sirket": "BBB FOODS INC",
-      "kisi": "Apalategui Diego Ezequiel",
-      "unvan": "Director of Sales & Operations",
-      "tur": "satim",
-      "adet": 45168,
-      "fiyat": 65.442,
-      "toplam_usd": 2955884.26,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/2120530/000119312526503319/0001193125-26-503319-index.htm"
-    },
-    {
-      "tarih": "2026-12-17",
-      "dosyalama": "2026-12-18T21:25:50Z",
-      "ticker": "JBL",
-      "sirket": "JABIL INC",
-      "kisi": "BORGES STEVEN D",
-      "unvan": "EVP, Global Business Units",
-      "tur": "satim",
-      "adet": 7625,
-      "fiyat": 304.56,
-      "toplam_usd": 2322270,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1196727/000122520826009806/0001225208-26-009806-index.htm"
     }
   ]
 }

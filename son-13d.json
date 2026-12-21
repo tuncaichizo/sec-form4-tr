@@ -1,6 +1,28 @@
 {
-  "guncellendi": "2026-12-21T14:45:02.405Z",
+  "guncellendi": "2026-12-21T17:16:42.369Z",
   "kayitlar": [
+    {
+      "tarih": "2026-12-07",
+      "dosyalama": "2026-12-21T16:47:31Z",
+      "ticker": "SQNS",
+      "sirket": "Sequans Communications",
+      "bildiren": "LAROCQUE JOHN PAUL ve diğerleri",
+      "pay_yuzde": 7.72,
+      "tur": "13G",
+      "degisiklik": false,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1383395/000121390026131204/0001213900-26-131204-index.htm"
+    },
+    {
+      "tarih": "2026-12-15",
+      "dosyalama": "2026-12-21T15:28:22Z",
+      "ticker": "TRUG",
+      "sirket": "TruGolf Holdings, Inc.",
+      "bildiren": "McCright Douglas Ray",
+      "pay_yuzde": 10.8,
+      "tur": "13G",
+      "degisiklik": false,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1857086/000217053326000001/0002170533-26-000001-index.htm"
+    },
     {
       "tarih": "2026-12-18",
       "dosyalama": "2026-12-21T14:03:57Z",
@@ -1078,28 +1100,6 @@
       "tur": "13G",
       "degisiklik": false,
       "sec_link": "https://www.sec.gov/Archives/edgar/data/1280776/000121465926015479/0001214659-26-015479-index.htm"
-    },
-    {
-      "tarih": "2026-12-09",
-      "dosyalama": "2026-12-15T22:00:01Z",
-      "ticker": "NIVF",
-      "sirket": "NewGen Global Ltd",
-      "bildiren": "Orca Capital AG",
-      "pay_yuzde": 0,
-      "tur": "13G",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1981662/000149315226056878/0001493152-26-056878-index.htm"
-    },
-    {
-      "tarih": "2026-12-08",
-      "dosyalama": "2026-12-15T22:00:01Z",
-      "ticker": "RUBI",
-      "sirket": "Rubico Inc.",
-      "bildiren": "Orca Capital AG",
-      "pay_yuzde": 9.99,
-      "tur": "13G",
-      "degisiklik": false,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1943421/000149315226056879/0001493152-26-056879-index.htm"
     }
   ]
 }
