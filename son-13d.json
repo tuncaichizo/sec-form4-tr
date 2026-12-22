@@ -1,6 +1,39 @@
 {
-  "guncellendi": "2026-12-22T11:48:58.328Z",
+  "guncellendi": "2026-12-22T13:46:44.520Z",
   "kayitlar": [
+    {
+      "tarih": "2026-12-16",
+      "dosyalama": "2026-12-22T13:20:58Z",
+      "ticker": "FLO",
+      "sirket": "FLOWERS FOODS INC",
+      "bildiren": "HESTIA CAPITAL PARTNERS LP ve diğerleri",
+      "pay_yuzde": 7.2,
+      "tur": "13D",
+      "degisiklik": false,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1128928/000119380526001666/0001193805-26-001666-index.htm"
+    },
+    {
+      "tarih": "2026-12-21",
+      "dosyalama": "2026-12-22T12:51:40Z",
+      "ticker": "CGNT",
+      "sirket": "Cognyte Software Ltd.",
+      "bildiren": "Edenbrook Capital, LLC ve diğerleri",
+      "pay_yuzde": 10.64,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1824814/000091957426008544/0000919574-26-008544-index.htm"
+    },
+    {
+      "tarih": "2026-12-16",
+      "dosyalama": "2026-12-22T12:24:08Z",
+      "ticker": "SGML",
+      "sirket": "Sigma Lithium Corp",
+      "bildiren": "HOLD Alapkezelo Zrt.",
+      "pay_yuzde": 5.4,
+      "tur": "13G",
+      "degisiklik": false,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1848309/000208635826000008/0002086358-26-000008-index.htm"
+    },
     {
       "tarih": "2026-12-21",
       "dosyalama": "2026-12-22T11:00:39Z",
@@ -937,28 +970,6 @@
       "sec_link": "https://www.sec.gov/Archives/edgar/data/719135/000119312526502014/0001193125-26-502014-index.htm"
     },
     {
-      "tarih": "2026-12-14",
-      "dosyalama": "2026-12-18T02:32:15Z",
-      "ticker": "PMAX",
-      "sirket": "Powell Max Limited",
-      "bildiren": "Hyperscale Data, Inc. ve diğerleri",
-      "pay_yuzde": 4.99,
-      "tur": "13D",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/2012096/000119380526001643/0001193805-26-001643-index.htm"
-    },
-    {
-      "tarih": "2026-12-15",
-      "dosyalama": "2026-12-18T02:30:31Z",
-      "ticker": "CTRI",
-      "sirket": "Centuri Holdings, Inc.",
-      "bildiren": "Icahn Enterprises L.P. ve diğerleri",
-      "pay_yuzde": 4.53,
-      "tur": "13D",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1981599/000153949726003365/0001539497-26-003365-index.htm"
-    },
-    {
       "tarih": "2026-12-10",
       "dosyalama": "2026-12-18T02:06:14Z",
       "ticker": "ONON",
@@ -1089,17 +1100,6 @@
       "tur": "13G",
       "degisiklik": true,
       "sec_link": "https://www.sec.gov/Archives/edgar/data/1680581/000121465926015528/0001214659-26-015528-index.htm"
-    },
-    {
-      "tarih": "2026-11-24",
-      "dosyalama": "2026-12-16T23:22:31Z",
-      "ticker": "MMLP",
-      "sirket": "MARTIN MIDSTREAM PARTNERS L.P.",
-      "bildiren": "Raymond T. Hyer ve diğerleri",
-      "pay_yuzde": 6.26,
-      "tur": "13G",
-      "degisiklik": false,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1176334/000119380526001634/0001193805-26-001634-index.htm"
     }
   ]
 }

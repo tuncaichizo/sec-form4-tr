@@ -1,6 +1,19 @@
 {
-  "guncellendi": "2026-12-22T11:48:48.374Z",
+  "guncellendi": "2026-12-22T13:46:15.919Z",
   "kayitlar": [
+    {
+      "tarih": "2026-12-21",
+      "dosyalama": "2026-12-22T12:15:37Z",
+      "ticker": "SBLK",
+      "sirket": "Star Bulk Carriers Corp.",
+      "kisi": "Karellis Nikolaos",
+      "unvan": "Director",
+      "tur": "satim",
+      "adet": 2000,
+      "fiyat": 56340,
+      "toplam_usd": 112680000,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/2011929/000201192926000011/0002011929-26-000011-index.htm"
+    },
     {
       "tarih": "2026-12-18",
       "dosyalama": "2026-12-22T01:37:41Z",
@@ -637,19 +650,6 @@
       "fiyat": 168.4744,
       "toplam_usd": 3369487.73,
       "sec_link": "https://www.sec.gov/Archives/edgar/data/938543/000095014226003348/0000950142-26-003348-index.htm"
-    },
-    {
-      "tarih": "2026-12-17",
-      "dosyalama": "2026-12-21T21:01:03Z",
-      "ticker": "XNCR",
-      "sirket": "Xencor Inc",
-      "kisi": "Desjarlais John R",
-      "unvan": "SR. VICE PRESIDENT & CSO",
-      "tur": "satim",
-      "adet": 64172,
-      "fiyat": 39.3783,
-      "toplam_usd": 2526984.27,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1591313/000159131326000008/0001591313-26-000008-index.htm"
     }
   ]
 }
