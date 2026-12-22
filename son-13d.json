@@ -1,6 +1,39 @@
 {
-  "guncellendi": "2026-12-22T13:46:44.520Z",
+  "guncellendi": "2026-12-22T18:22:20.004Z",
   "kayitlar": [
+    {
+      "tarih": "2026-12-18",
+      "dosyalama": "2026-12-22T18:05:03Z",
+      "ticker": "JOB",
+      "sirket": "GEE Group Inc.",
+      "bildiren": "Zeff Capital, LP ve diğerleri",
+      "pay_yuzde": 5.4,
+      "tur": "13G",
+      "degisiklik": false,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/40570/000142050626002973/0001420506-26-002973-index.htm"
+    },
+    {
+      "tarih": "2026-11-09",
+      "dosyalama": "2026-12-22T16:32:42Z",
+      "ticker": "RMSG",
+      "sirket": "Real Messenger Corp",
+      "bildiren": "Kwai Hoi MA ve diğerleri",
+      "pay_yuzde": 51.95,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1983324/000149315226057819/0001493152-26-057819-index.htm"
+    },
+    {
+      "tarih": "2026-12-08",
+      "dosyalama": "2026-12-22T14:42:39Z",
+      "ticker": "CVM",
+      "sirket": "CEL SCI CORP",
+      "bildiren": "Steven Anthony Manis",
+      "pay_yuzde": 10.4,
+      "tur": "13G",
+      "degisiklik": false,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/725363/000165495426010745/0001654954-26-010745-index.htm"
+    },
     {
       "tarih": "2026-12-16",
       "dosyalama": "2026-12-22T13:20:58Z",
@@ -893,17 +926,6 @@
       "sec_link": "https://www.sec.gov/Archives/edgar/data/1138723/000110465926138988/0001104659-26-138988-index.htm"
     },
     {
-      "tarih": "2026-12-16",
-      "dosyalama": "2026-12-18T16:03:18Z",
-      "ticker": "BBCI",
-      "sirket": "Bradbury Capital Inc.",
-      "bildiren": "Loo See Yuen ve diğerleri",
-      "pay_yuzde": 54.5,
-      "tur": "13D",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1986694/000149315226057314/0001493152-26-057314-index.htm"
-    },
-    {
       "tarih": "2026-11-16",
       "dosyalama": "2026-12-18T15:24:33Z",
       "ticker": "CVKD",
@@ -1078,28 +1100,6 @@
       "tur": "13G",
       "degisiklik": true,
       "sec_link": "https://www.sec.gov/Archives/edgar/data/1762506/000117184326008126/0001171843-26-008126-index.htm"
-    },
-    {
-      "tarih": "2026-12-10",
-      "dosyalama": "2026-12-17T02:29:59Z",
-      "ticker": "GVAI",
-      "sirket": "Goodvision AI Holding Ltd",
-      "bildiren": "WEIHAO ZHOU ve diğerleri",
-      "pay_yuzde": 13.3,
-      "tur": "13G",
-      "degisiklik": false,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/2026767/000149315226057096/0001493152-26-057096-index.htm"
-    },
-    {
-      "tarih": "2026-12-14",
-      "dosyalama": "2026-12-17T00:01:11Z",
-      "ticker": "SLTE",
-      "sirket": "Slate Medicines, Inc. (f/k/a Fulcrum Therapeutics, Inc.)",
-      "bildiren": "TANG CAPITAL MANAGEMENT, LLC ve diğerleri",
-      "pay_yuzde": 0.5,
-      "tur": "13G",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1680581/000121465926015528/0001214659-26-015528-index.htm"
     }
   ]
 }
