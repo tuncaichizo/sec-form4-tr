@@ -1,6 +1,17 @@
 {
-  "guncellendi": "2026-12-22T04:17:50.351Z",
+  "guncellendi": "2026-12-22T11:48:58.328Z",
   "kayitlar": [
+    {
+      "tarih": "2026-12-21",
+      "dosyalama": "2026-12-22T11:00:39Z",
+      "ticker": "KLXE",
+      "sirket": "KLX Energy Services Holdings, Inc.",
+      "bildiren": "STEEL PARTNERS HOLDINGS L.P. ve diğerleri",
+      "pay_yuzde": 9.9,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1738827/000119380526001665/0001193805-26-001665-index.htm"
+    },
     {
       "tarih": "2026-12-18",
       "dosyalama": "2026-12-22T02:58:36Z",
@@ -946,17 +957,6 @@
       "tur": "13D",
       "degisiklik": true,
       "sec_link": "https://www.sec.gov/Archives/edgar/data/1981599/000153949726003365/0001539497-26-003365-index.htm"
-    },
-    {
-      "tarih": "2026-12-15",
-      "dosyalama": "2026-12-18T02:30:02Z",
-      "ticker": "MNRO",
-      "sirket": "MONRO, INC.",
-      "bildiren": "Icahn Enterprises L.P. ve diğerleri",
-      "pay_yuzde": 0,
-      "tur": "13D",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/876427/000153949726003364/0001539497-26-003364-index.htm"
     },
     {
       "tarih": "2026-12-10",
