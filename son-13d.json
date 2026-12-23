@@ -1,6 +1,105 @@
 {
-  "guncellendi": "2026-12-22T23:30:51.306Z",
+  "guncellendi": "2026-12-23T03:34:22.167Z",
   "kayitlar": [
+    {
+      "tarih": "2026-12-15",
+      "dosyalama": "2026-12-23T02:52:29Z",
+      "ticker": "CVI",
+      "sirket": "CVR ENERGY, INC.",
+      "bildiren": "Trafigura US Holdings, Inc. ve diğerleri",
+      "pay_yuzde": 9.5,
+      "tur": "13D",
+      "degisiklik": false,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1376139/000119312526507184/0001193125-26-507184-index.htm"
+    },
+    {
+      "tarih": "2026-12-21",
+      "dosyalama": "2026-12-23T02:46:06Z",
+      "ticker": "DH",
+      "sirket": "Definitive Healthcare Corp.",
+      "bildiren": "Jason Ronald Krantz",
+      "pay_yuzde": 17.5,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1861795/000119312526507173/0001193125-26-507173-index.htm"
+    },
+    {
+      "tarih": "2026-12-21",
+      "dosyalama": "2026-12-23T02:35:16Z",
+      "ticker": "DH",
+      "sirket": "Definitive Healthcare Corp.",
+      "bildiren": "Advent International, L.P. ve diğerleri",
+      "pay_yuzde": 57.62,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1861795/000114036126049301/0001140361-26-049301-index.htm"
+    },
+    {
+      "tarih": "2026-12-21",
+      "dosyalama": "2026-12-23T01:45:40Z",
+      "ticker": "ECAT",
+      "sirket": "BlackRock ESG Capital Allocation Term Trust",
+      "bildiren": "Saba Capital Management, L.P. ve diğerleri",
+      "pay_yuzde": 11.64,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1864843/000106299326006670/0001062993-26-006670-index.htm"
+    },
+    {
+      "tarih": "2026-12-21",
+      "dosyalama": "2026-12-23T01:39:14Z",
+      "ticker": "MPA",
+      "sirket": "BlackRock MuniYield Pennsylvania Quality Fund",
+      "bildiren": "Saba Capital Management, L.P. ve diğerleri",
+      "pay_yuzde": 5.05,
+      "tur": "13D",
+      "degisiklik": false,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/891038/000106299326006667/0001062993-26-006667-index.htm"
+    },
+    {
+      "tarih": "2026-12-15",
+      "dosyalama": "2026-12-23T01:33:38Z",
+      "ticker": "EVGO",
+      "sirket": "EVgo Inc.",
+      "bildiren": "SOROS FUND MANAGEMENT LLC ve diğerleri",
+      "pay_yuzde": 5.8,
+      "tur": "13D",
+      "degisiklik": false,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1821159/000090266426004953/0000902664-26-004953-index.htm"
+    },
+    {
+      "tarih": "2026-12-18",
+      "dosyalama": "2026-12-23T01:14:16Z",
+      "ticker": "BETR",
+      "sirket": "Better Home & Finance Holding Co",
+      "bildiren": "Steven Sarracino ve diğerleri",
+      "pay_yuzde": 5.9,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1835856/000090883426000632/0000908834-26-000632-index.htm"
+    },
+    {
+      "tarih": "2026-12-18",
+      "dosyalama": "2026-12-23T00:53:39Z",
+      "ticker": "BL",
+      "sirket": "BLACKLINE, INC.",
+      "bildiren": "Fivespan Partners, LP ve diğerleri",
+      "pay_yuzde": 7.4,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1666134/000121390026132042/0001213900-26-132042-index.htm"
+    },
+    {
+      "tarih": "2026-12-16",
+      "dosyalama": "2026-12-23T00:25:37Z",
+      "ticker": "VOYG",
+      "sirket": "Voyager Technologies, Inc./TX",
+      "bildiren": "Senvest Management, LLC ve diğerleri",
+      "pay_yuzde": 5.2,
+      "tur": "13G",
+      "degisiklik": false,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1788060/000090266426004948/0000902664-26-004948-index.htm"
+    },
     {
       "tarih": "2026-12-15",
       "dosyalama": "2026-12-22T23:05:05Z",
@@ -773,50 +872,6 @@
     },
     {
       "tarih": "2026-12-11",
-      "dosyalama": "2026-12-19T02:35:25Z",
-      "ticker": "AVRX",
-      "sirket": "Avere Therapeutics, Inc.",
-      "bildiren": "Hansoh Pharma International Limited ve diğerleri",
-      "pay_yuzde": 29.75,
-      "tur": "13D",
-      "degisiklik": false,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1661059/000119312526503598/0001193125-26-503598-index.htm"
-    },
-    {
-      "tarih": "2026-12-11",
-      "dosyalama": "2026-12-19T02:31:38Z",
-      "ticker": "LIMN",
-      "sirket": "Liminatus Pharma, Inc.",
-      "bildiren": "Quantinum Investment Co., Ltd. ve diğerleri",
-      "pay_yuzde": 7.7,
-      "tur": "13D",
-      "degisiklik": false,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1971387/000110465926139284/0001104659-26-139284-index.htm"
-    },
-    {
-      "tarih": "2026-12-16",
-      "dosyalama": "2026-12-19T01:41:52Z",
-      "ticker": "PDEX",
-      "sirket": "PRO DEX INC",
-      "bildiren": "FARNAM STREET PARTNERS LP /MN ve diğerleri",
-      "pay_yuzde": 8.1,
-      "tur": "13D",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/788920/000105846526000001/0001058465-26-000001-index.htm"
-    },
-    {
-      "tarih": "2026-12-17",
-      "dosyalama": "2026-12-19T00:08:49Z",
-      "ticker": "BFLY",
-      "sirket": "Butterfly Network, Inc.",
-      "bildiren": "Rothberg Jonathan M. ve diğerleri",
-      "pay_yuzde": 100,
-      "tur": "13D",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1804176/000110465926139241/0001104659-26-139241-index.htm"
-    },
-    {
-      "tarih": "2026-12-11",
       "dosyalama": "2026-12-18T22:21:59Z",
       "ticker": "SPRB",
       "sirket": "Spruce Biosciences, Inc.",
@@ -839,39 +894,6 @@
     },
     {
       "tarih": "2026-12-11",
-      "dosyalama": "2026-12-18T22:18:14Z",
-      "ticker": "AVRX",
-      "sirket": "Avere Therapeutics, Inc.",
-      "bildiren": "Venrock Healthcare Capital Partners III, L.P. ve diğerleri",
-      "pay_yuzde": 9.6,
-      "tur": "13D",
-      "degisiklik": false,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1661059/000173804826000102/0001738048-26-000102-index.htm"
-    },
-    {
-      "tarih": "2026-12-16",
-      "dosyalama": "2026-12-18T22:06:11Z",
-      "ticker": "BKV",
-      "sirket": "BKV CORPORATION",
-      "bildiren": "Banpu Public Company Limited ve diğerleri",
-      "pay_yuzde": 65.27,
-      "tur": "13D",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1838406/000110465926139195/0001104659-26-139195-index.htm"
-    },
-    {
-      "tarih": "2026-12-16",
-      "dosyalama": "2026-12-18T22:04:43Z",
-      "ticker": "SYY",
-      "sirket": "Sysco Holdings Corporation",
-      "bildiren": "Ki Atlantic Holdings Limited ve diğerleri",
-      "pay_yuzde": 11.4,
-      "tur": "13D",
-      "degisiklik": false,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/2134688/000114036126048879/0001140361-26-048879-index.htm"
-    },
-    {
-      "tarih": "2026-12-11",
       "dosyalama": "2026-12-18T22:02:59Z",
       "ticker": "AVRX",
       "sirket": "Avere Therapeutics, Inc.",
@@ -880,17 +902,6 @@
       "tur": "13G",
       "degisiklik": false,
       "sec_link": "https://www.sec.gov/Archives/edgar/data/1661059/000095014226003340/0000950142-26-003340-index.htm"
-    },
-    {
-      "tarih": "2026-12-16",
-      "dosyalama": "2026-12-18T21:56:01Z",
-      "ticker": "JILL",
-      "sirket": "J.Jill, Inc.",
-      "bildiren": "TowerBrook Investors, Ltd. ve diğerleri",
-      "pay_yuzde": 49,
-      "tur": "13D",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1687932/000095014226003337/0000950142-26-003337-index.htm"
     },
     {
       "tarih": "2026-12-16",
@@ -1089,17 +1100,6 @@
       "tur": "13G",
       "degisiklik": false,
       "sec_link": "https://www.sec.gov/Archives/edgar/data/1858985/000090514826005390/0000905148-26-005390-index.htm"
-    },
-    {
-      "tarih": "2026-12-08",
-      "dosyalama": "2026-12-18T01:54:17Z",
-      "ticker": "SLXN",
-      "sirket": "Silexion Therapeutics Corp",
-      "bildiren": "NeuroSense Therapeutics Ltd.",
-      "pay_yuzde": 16.66,
-      "tur": "13G",
-      "degisiklik": false,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/2022416/000121390026130645/0001213900-26-130645-index.htm"
     }
   ]
 }
