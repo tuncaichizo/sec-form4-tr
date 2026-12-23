@@ -1,6 +1,32 @@
 {
-  "guncellendi": "2026-12-23T13:27:47.338Z",
+  "guncellendi": "2026-12-23T17:46:07.831Z",
   "kayitlar": [
+    {
+      "tarih": "2026-12-21",
+      "dosyalama": "2026-12-23T16:35:02Z",
+      "ticker": "AFL",
+      "sirket": "AFLAC INC",
+      "kisi": "Japan Post Holdings Co., Ltd.",
+      "unvan": "10% Owner",
+      "tur": "satim",
+      "adet": 10335,
+      "fiyat": 113.88,
+      "toplam_usd": 1176949.8,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1783464/000110465926140464/0001104659-26-140464-index.htm"
+    },
+    {
+      "tarih": "2026-12-21",
+      "dosyalama": "2026-12-23T16:00:03Z",
+      "ticker": "XPEV",
+      "sirket": "XPENG INC.",
+      "kisi": "Gu Brian Hongdi",
+      "unvan": "Vice Chairman & Co-President",
+      "tur": "satim",
+      "adet": 2000000,
+      "fiyat": 5.06,
+      "toplam_usd": 10120000,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1976174/000119312526507827/0001193125-26-507827-index.htm"
+    },
     {
       "tarih": "2026-12-21",
       "dosyalama": "2026-12-23T11:03:29Z",
@@ -624,32 +650,6 @@
       "fiyat": 19.9,
       "toplam_usd": 18806116.9,
       "sec_link": "https://www.sec.gov/Archives/edgar/data/2081119/000121390026131923/0001213900-26-131923-index.htm"
-    },
-    {
-      "tarih": "2026-12-21",
-      "dosyalama": "2026-12-22T21:02:05Z",
-      "ticker": "NUE",
-      "sirket": "NUCOR CORP",
-      "kisi": "QUERY KENNETH REX",
-      "unvan": "Executive Vice President",
-      "tur": "satim",
-      "adet": 7500,
-      "fiyat": 263.6173,
-      "toplam_usd": 1977129.49,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/73309/000007330926000144/0000073309-26-000144-index.htm"
-    },
-    {
-      "tarih": "2026-12-21",
-      "dosyalama": "2026-12-22T20:02:51Z",
-      "ticker": "PHVS",
-      "sirket": "Pharvaris N.V.",
-      "kisi": "Modig Berndt",
-      "unvan": "Chief Executive Officer",
-      "tur": "satim",
-      "adet": 96696,
-      "fiyat": 31.3071,
-      "toplam_usd": 3027275.4,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1643072/000119312526506734/0001193125-26-506734-index.htm"
     }
   ]
 }

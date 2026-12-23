@@ -1,6 +1,72 @@
 {
-  "guncellendi": "2026-12-23T13:28:19.489Z",
+  "guncellendi": "2026-12-23T17:46:32.324Z",
   "kayitlar": [
+    {
+      "tarih": "2026-11-30",
+      "dosyalama": "2026-12-23T16:40:54Z",
+      "ticker": "TPST",
+      "sirket": "Tempest Therapeutics, Inc.",
+      "bildiren": "Factor Bioscience LLC ve diğerleri",
+      "pay_yuzde": 18.1,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1544227/000208818326000005/0002088183-26-000005-index.htm"
+    },
+    {
+      "tarih": "2026-12-18",
+      "dosyalama": "2026-12-23T16:38:00Z",
+      "ticker": "JAGX",
+      "sirket": "Jaguar Health, Inc.",
+      "bildiren": "Streeterville Capital LLC ve diğerleri",
+      "pay_yuzde": 9.9,
+      "tur": "13G",
+      "degisiklik": false,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1585608/000185141626000042/0001851416-26-000042-index.htm"
+    },
+    {
+      "tarih": "2026-12-17",
+      "dosyalama": "2026-12-23T16:04:29Z",
+      "ticker": "TDW",
+      "sirket": "Tidewater Inc.",
+      "bildiren": "Robert E. Robotti ve diğerleri",
+      "pay_yuzde": 4.7,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/98222/000114036126049378/0001140361-26-049378-index.htm"
+    },
+    {
+      "tarih": "2026-12-14",
+      "dosyalama": "2026-12-23T16:02:50Z",
+      "ticker": "AEXA",
+      "sirket": "American Exceptionalism Acquisition Corp. A",
+      "bildiren": "RP Investment Advisors LP ve diğerleri",
+      "pay_yuzde": 5,
+      "tur": "13G",
+      "degisiklik": false,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/2079173/000176739326000026/0001767393-26-000026-index.htm"
+    },
+    {
+      "tarih": "2026-12-18",
+      "dosyalama": "2026-12-23T15:52:59Z",
+      "ticker": "CLYD",
+      "sirket": "Clywedog Therapeutics Holdings, Inc.",
+      "bildiren": "Frank W. Cawood",
+      "pay_yuzde": 5.1,
+      "tur": "13G",
+      "degisiklik": false,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/2094256/000175392626002497/0001753926-26-002497-index.htm"
+    },
+    {
+      "tarih": "2026-12-17",
+      "dosyalama": "2026-12-23T13:58:08Z",
+      "ticker": "NAMI",
+      "sirket": "Jinxin Technology Holding Co",
+      "bildiren": "HK EDUCATION VISION HOLDING CO., Ltd ve diğerleri",
+      "pay_yuzde": 22.8,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1967631/000121390026132143/0001213900-26-132143-index.htm"
+    },
     {
       "tarih": "2026-12-17",
       "dosyalama": "2026-12-23T11:06:35Z",
@@ -827,28 +893,6 @@
       "sec_link": "https://www.sec.gov/Archives/edgar/data/65433/000106299326006626/0001062993-26-006626-index.htm"
     },
     {
-      "tarih": "2026-12-17",
-      "dosyalama": "2026-12-21T13:00:10Z",
-      "ticker": "MFP",
-      "sirket": "Midera Food Processing, Inc.",
-      "bildiren": "Garden Investment Management, L.P. ve diğerleri",
-      "pay_yuzde": 8,
-      "tur": "13D",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/2088281/000121390026131129/0001213900-26-131129-index.htm"
-    },
-    {
-      "tarih": "2026-12-18",
-      "dosyalama": "2026-12-21T12:43:23Z",
-      "ticker": "HEPS",
-      "sirket": "D-MARKET Electronic Services & Trading",
-      "bildiren": "Joint Stock Company Kaspi.kz",
-      "pay_yuzde": 93.51,
-      "tur": "13D",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1850235/000119312526504248/0001193125-26-504248-index.htm"
-    },
-    {
       "tarih": "2026-12-21",
       "dosyalama": "2026-12-21T12:39:11Z",
       "ticker": "CXAI",
@@ -858,17 +902,6 @@
       "tur": "13G",
       "degisiklik": true,
       "sec_link": "https://www.sec.gov/Archives/edgar/data/1820875/000206299626000004/0002062996-26-000004-index.htm"
-    },
-    {
-      "tarih": "2026-12-21",
-      "dosyalama": "2026-12-21T12:34:51Z",
-      "ticker": "PETS",
-      "sirket": "PETMED EXPRESS INC",
-      "bildiren": "SilverCape Investments Limited ve diğerleri",
-      "pay_yuzde": 11.6,
-      "tur": "13D",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1040130/000121390026131123/0001213900-26-131123-index.htm"
     },
     {
       "tarih": "2026-12-11",
@@ -1067,39 +1100,6 @@
       "tur": "13G",
       "degisiklik": true,
       "sec_link": "https://www.sec.gov/Archives/edgar/data/719135/000119312526502018/0001193125-26-502018-index.htm"
-    },
-    {
-      "tarih": "2025-09-30",
-      "dosyalama": "2026-12-18T11:10:59Z",
-      "ticker": "APYX",
-      "sirket": "Apyx Medical Corporation",
-      "bildiren": "William Weeks Vanderfelt",
-      "pay_yuzde": 8.4,
-      "tur": "13G",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/719135/000119312526502016/0001193125-26-502016-index.htm"
-    },
-    {
-      "tarih": "2024-12-31",
-      "dosyalama": "2026-12-18T11:10:09Z",
-      "ticker": "APYX",
-      "sirket": "Apyx Medical Corporation",
-      "bildiren": "William Weeks Vanderfelt",
-      "pay_yuzde": 9,
-      "tur": "13G",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/719135/000119312526502014/0001193125-26-502014-index.htm"
-    },
-    {
-      "tarih": "2026-12-10",
-      "dosyalama": "2026-12-18T02:06:14Z",
-      "ticker": "ONON",
-      "sirket": "On Holding AG",
-      "bildiren": "VIKING GLOBAL INVESTORS LP ve diğerleri",
-      "pay_yuzde": 6,
-      "tur": "13G",
-      "degisiklik": false,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1858985/000090514826005390/0000905148-26-005390-index.htm"
     }
   ]
 }
