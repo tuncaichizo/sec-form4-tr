@@ -1,6 +1,17 @@
 {
-  "guncellendi": "2026-12-24T02:48:10.006Z",
+  "guncellendi": "2026-12-24T09:30:46.790Z",
   "kayitlar": [
+    {
+      "tarih": "2026-12-18",
+      "dosyalama": "2026-12-24T02:50:09Z",
+      "ticker": "AATD",
+      "sirket": "Serapha Bio, Inc.",
+      "bildiren": "QM312 Limited ve diğerleri",
+      "pay_yuzde": 5.9,
+      "tur": "13G",
+      "degisiklik": false,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1782303/000213619226000002/0002136192-26-000002-index.htm"
+    },
     {
       "tarih": "2026-12-21",
       "dosyalama": "2026-12-24T02:40:21Z",
@@ -1089,17 +1100,6 @@
       "tur": "13G",
       "degisiklik": false,
       "sec_link": "https://www.sec.gov/Archives/edgar/data/1683553/000110465926139205/0001104659-26-139205-index.htm"
-    },
-    {
-      "tarih": "2026-12-09",
-      "dosyalama": "2026-12-18T22:21:53Z",
-      "ticker": "EMO",
-      "sirket": "ClearBridge Energy Midstream Opportunity Fund Inc.",
-      "bildiren": "THRIVENT FINANCIAL FOR LUTHERANS",
-      "pay_yuzde": 20.6,
-      "tur": "13G",
-      "degisiklik": false,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1517518/000031498426000053/0000314984-26-000053-index.htm"
     }
   ]
 }
