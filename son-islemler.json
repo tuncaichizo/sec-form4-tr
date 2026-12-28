@@ -1,6 +1,19 @@
 {
-  "guncellendi": "2026-12-28T16:00:36.940Z",
+  "guncellendi": "2026-12-28T16:41:02.863Z",
   "kayitlar": [
+    {
+      "tarih": "2026-11-25",
+      "dosyalama": "2026-12-28T16:23:36Z",
+      "ticker": "DMAC",
+      "sirket": "DiaMedica Therapeutics Inc.",
+      "kisi": "TRILL AB",
+      "unvan": "10% Owner",
+      "tur": "alim",
+      "adet": 1562500,
+      "fiyat": 7.9752,
+      "toplam_usd": 12461250,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1983161/000188743626000007/0001887436-26-000007-index.htm"
+    },
     {
       "tarih": "2026-12-23",
       "dosyalama": "2026-12-28T15:44:11Z",
@@ -637,19 +650,6 @@
       "fiyat": 5.8214,
       "toplam_usd": 2553932.08,
       "sec_link": "https://www.sec.gov/Archives/edgar/data/1601806/000160180626000009/0001601806-26-000009-index.htm"
-    },
-    {
-      "tarih": "2026-12-18",
-      "dosyalama": "2026-12-23T02:49:31Z",
-      "ticker": "CMCT",
-      "sirket": "Creative Media & Community Trust Corp",
-      "kisi": "Shemesh Avraham",
-      "unvan": "Director",
-      "tur": "alim",
-      "adet": 438712,
-      "fiyat": 5.8214,
-      "toplam_usd": 2553932.08,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1601805/000160180526000009/0001601805-26-000009-index.htm"
     }
   ]
 }

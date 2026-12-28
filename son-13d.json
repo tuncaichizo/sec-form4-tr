@@ -1,6 +1,17 @@
 {
-  "guncellendi": "2026-12-28T16:00:47.079Z",
+  "guncellendi": "2026-12-28T16:41:05.625Z",
   "kayitlar": [
+    {
+      "tarih": "2026-12-23",
+      "dosyalama": "2026-12-28T16:07:37Z",
+      "ticker": "DDC",
+      "sirket": "DDC Enterprise Ltd",
+      "bildiren": "Chechin-Laurans Ludovic",
+      "pay_yuzde": 13.9,
+      "tur": "13G",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1808110/000216829626000003/0002168296-26-000003-index.htm"
+    },
     {
       "tarih": "2026-12-17",
       "dosyalama": "2026-12-28T14:45:15Z",
@@ -1089,17 +1100,6 @@
       "tur": "13G",
       "degisiklik": false,
       "sec_link": "https://www.sec.gov/Archives/edgar/data/1383395/000121390026131204/0001213900-26-131204-index.htm"
-    },
-    {
-      "tarih": "2026-12-15",
-      "dosyalama": "2026-12-21T15:28:22Z",
-      "ticker": "TRUG",
-      "sirket": "TruGolf Holdings, Inc.",
-      "bildiren": "McCright Douglas Ray",
-      "pay_yuzde": 10.8,
-      "tur": "13G",
-      "degisiklik": false,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1857086/000217053326000001/0002170533-26-000001-index.htm"
     }
   ]
 }
