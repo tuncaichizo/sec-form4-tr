@@ -1,6 +1,19 @@
 {
-  "guncellendi": "2026-12-24T13:34:55.625Z",
+  "guncellendi": "2026-12-28T16:00:36.940Z",
   "kayitlar": [
+    {
+      "tarih": "2026-12-23",
+      "dosyalama": "2026-12-28T15:44:11Z",
+      "ticker": "BNC",
+      "sirket": "BNB Standard Corp",
+      "kisi": "YZILabs Management Ltd.",
+      "unvan": "10% Owner",
+      "tur": "alim",
+      "adet": 482694,
+      "fiyat": 2.9117,
+      "toplam_usd": 1405484.04,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/2098271/000092189526003399/0000921895-26-003399-index.htm"
+    },
     {
       "tarih": "2026-12-21",
       "dosyalama": "2026-12-24T02:45:09Z",
@@ -637,19 +650,6 @@
       "fiyat": 5.8214,
       "toplam_usd": 2553932.08,
       "sec_link": "https://www.sec.gov/Archives/edgar/data/1601805/000160180526000009/0001601805-26-000009-index.htm"
-    },
-    {
-      "tarih": "2026-12-18",
-      "dosyalama": "2026-12-23T02:48:46Z",
-      "ticker": "CMCT",
-      "sirket": "Creative Media & Community Trust Corp",
-      "kisi": "RESSLER RICHARD S",
-      "unvan": "Director",
-      "tur": "alim",
-      "adet": 438712,
-      "fiyat": 5.8214,
-      "toplam_usd": 2553932.08,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/908311/000090429026000013/0000904290-26-000013-index.htm"
     }
   ]
 }

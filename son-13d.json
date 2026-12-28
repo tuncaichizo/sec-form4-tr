@@ -1,6 +1,138 @@
 {
-  "guncellendi": "2026-12-24T09:30:46.790Z",
+  "guncellendi": "2026-12-28T16:00:47.079Z",
   "kayitlar": [
+    {
+      "tarih": "2026-12-17",
+      "dosyalama": "2026-12-28T14:45:15Z",
+      "ticker": "ABX",
+      "sirket": "Abacus Global Management, Inc.",
+      "bildiren": "Doma Perpetual Capital Management LLC ve diğerleri",
+      "pay_yuzde": 5.8,
+      "tur": "13G",
+      "degisiklik": false,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1814287/000117266126005509/0001172661-26-005509-index.htm"
+    },
+    {
+      "tarih": "2026-12-28",
+      "dosyalama": "2026-12-28T13:55:11Z",
+      "ticker": "AGCC",
+      "sirket": "Agencia Comercial Spirits Ltd.",
+      "bildiren": "WANG JUNYUAN",
+      "pay_yuzde": 0.164,
+      "tur": "13G",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/2060016/000121390026132833/0001213900-26-132833-index.htm"
+    },
+    {
+      "tarih": "2026-12-28",
+      "dosyalama": "2026-12-28T13:47:01Z",
+      "ticker": "PW",
+      "sirket": "Power REIT",
+      "bildiren": "Bradley & Daytona Railway & Land Co. LLC ve diğerleri",
+      "pay_yuzde": 3,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1532619/000200513826000018/0002005138-26-000018-index.htm"
+    },
+    {
+      "tarih": "2026-12-22",
+      "dosyalama": "2026-12-28T13:36:58Z",
+      "ticker": "BPRE",
+      "sirket": "Bluerock Private Real Estate Fund",
+      "bildiren": "Saba Capital Management, L.P. ve diğerleri",
+      "pay_yuzde": 5.12,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1551047/000106299326006690/0001062993-26-006690-index.htm"
+    },
+    {
+      "tarih": "2026-12-22",
+      "dosyalama": "2026-12-28T13:33:58Z",
+      "ticker": "OXLC",
+      "sirket": "Oxford Lane Capital Corp.",
+      "bildiren": "Saba Capital Management, L.P. ve diğerleri",
+      "pay_yuzde": 6.7,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1495222/000106299326006688/0001062993-26-006688-index.htm"
+    },
+    {
+      "tarih": "2026-12-23",
+      "dosyalama": "2026-12-28T13:31:42Z",
+      "ticker": "USA",
+      "sirket": "Liberty All-Star Equity Fund",
+      "bildiren": "Saba Capital Management, L.P. ve diğerleri",
+      "pay_yuzde": 5.04,
+      "tur": "13D",
+      "degisiklik": false,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/799195/000106299326006686/0001062993-26-006686-index.htm"
+    },
+    {
+      "tarih": "2018-09-30",
+      "dosyalama": "2026-12-28T12:30:59Z",
+      "ticker": "UMEW",
+      "sirket": "UMeWorld Inc.",
+      "bildiren": "LEE MAN CHING",
+      "pay_yuzde": 6.2,
+      "tur": "13D",
+      "degisiklik": false,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1114936/000121360326000004/0001213603-26-000004-index.htm"
+    },
+    {
+      "tarih": "2026-12-22",
+      "dosyalama": "2026-12-28T12:24:01Z",
+      "ticker": "EMPD",
+      "sirket": "Empery Digital Inc.",
+      "bildiren": "Mink Brook Asset Management LLC ve diğerleri",
+      "pay_yuzde": 7.4,
+      "tur": "13G",
+      "degisiklik": false,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1829794/000205220526000011/0002052205-26-000011-index.htm"
+    },
+    {
+      "tarih": "2026-11-30",
+      "dosyalama": "2026-12-28T12:11:17Z",
+      "ticker": "NTRP",
+      "sirket": "NextTrip, Inc.",
+      "bildiren": "William Kerby",
+      "pay_yuzde": 16.5,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/788611/000149315226058308/0001493152-26-058308-index.htm"
+    },
+    {
+      "tarih": "2026-08-25",
+      "dosyalama": "2026-12-28T12:11:09Z",
+      "ticker": "NTRP",
+      "sirket": "NextTrip, Inc.",
+      "bildiren": "Donald Monaco",
+      "pay_yuzde": 17.2,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/788611/000149315226058307/0001493152-26-058307-index.htm"
+    },
+    {
+      "tarih": "2026-12-03",
+      "dosyalama": "2026-12-28T12:10:59Z",
+      "ticker": "NTRP",
+      "sirket": "NextTrip, Inc.",
+      "bildiren": "David Jiang",
+      "pay_yuzde": 12.2,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/788611/000149315226058306/0001493152-26-058306-index.htm"
+    },
+    {
+      "tarih": "2026-12-21",
+      "dosyalama": "2026-12-28T11:04:15Z",
+      "ticker": "IDT",
+      "sirket": "IDT CORP",
+      "bildiren": "Howard S. Jonas",
+      "pay_yuzde": 9,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1005731/000121390026132702/0001213900-26-132702-index.htm"
+    },
     {
       "tarih": "2026-12-18",
       "dosyalama": "2026-12-24T02:50:09Z",
@@ -673,61 +805,6 @@
       "sec_link": "https://www.sec.gov/Archives/edgar/data/1861795/000114036126049301/0001140361-26-049301-index.htm"
     },
     {
-      "tarih": "2026-12-21",
-      "dosyalama": "2026-12-23T01:45:40Z",
-      "ticker": "ECAT",
-      "sirket": "BlackRock ESG Capital Allocation Term Trust",
-      "bildiren": "Saba Capital Management, L.P. ve diğerleri",
-      "pay_yuzde": 11.64,
-      "tur": "13D",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1864843/000106299326006670/0001062993-26-006670-index.htm"
-    },
-    {
-      "tarih": "2026-12-21",
-      "dosyalama": "2026-12-23T01:39:14Z",
-      "ticker": "MPA",
-      "sirket": "BlackRock MuniYield Pennsylvania Quality Fund",
-      "bildiren": "Saba Capital Management, L.P. ve diğerleri",
-      "pay_yuzde": 5.05,
-      "tur": "13D",
-      "degisiklik": false,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/891038/000106299326006667/0001062993-26-006667-index.htm"
-    },
-    {
-      "tarih": "2026-12-15",
-      "dosyalama": "2026-12-23T01:33:38Z",
-      "ticker": "EVGO",
-      "sirket": "EVgo Inc.",
-      "bildiren": "SOROS FUND MANAGEMENT LLC ve diğerleri",
-      "pay_yuzde": 5.8,
-      "tur": "13D",
-      "degisiklik": false,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1821159/000090266426004953/0000902664-26-004953-index.htm"
-    },
-    {
-      "tarih": "2026-12-18",
-      "dosyalama": "2026-12-23T01:14:16Z",
-      "ticker": "BETR",
-      "sirket": "Better Home & Finance Holding Co",
-      "bildiren": "Steven Sarracino ve diğerleri",
-      "pay_yuzde": 5.9,
-      "tur": "13D",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1835856/000090883426000632/0000908834-26-000632-index.htm"
-    },
-    {
-      "tarih": "2026-12-18",
-      "dosyalama": "2026-12-23T00:53:39Z",
-      "ticker": "BL",
-      "sirket": "BLACKLINE, INC.",
-      "bildiren": "Fivespan Partners, LP ve diğerleri",
-      "pay_yuzde": 7.4,
-      "tur": "13D",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1666134/000121390026132042/0001213900-26-132042-index.htm"
-    },
-    {
       "tarih": "2026-12-16",
       "dosyalama": "2026-12-23T00:25:37Z",
       "ticker": "VOYG",
@@ -739,17 +816,6 @@
       "sec_link": "https://www.sec.gov/Archives/edgar/data/1788060/000090266426004948/0000902664-26-004948-index.htm"
     },
     {
-      "tarih": "2026-12-15",
-      "dosyalama": "2026-12-22T23:05:05Z",
-      "ticker": "CSV",
-      "sirket": "CARRIAGE SERVICES INC",
-      "bildiren": "Engine Capital, L.P. ve diğerleri",
-      "pay_yuzde": 7.3,
-      "tur": "13D",
-      "degisiklik": false,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1016281/000092189526003369/0000921895-26-003369-index.htm"
-    },
-    {
       "tarih": "2026-12-17",
       "dosyalama": "2026-12-22T22:54:34Z",
       "ticker": "XNDU",
@@ -759,28 +825,6 @@
       "tur": "13G",
       "degisiklik": false,
       "sec_link": "https://www.sec.gov/Archives/edgar/data/2097163/000110465926140198/0001104659-26-140198-index.htm"
-    },
-    {
-      "tarih": "2026-12-18",
-      "dosyalama": "2026-12-22T22:30:32Z",
-      "ticker": "MTN",
-      "sirket": "Vail Resorts, Inc.",
-      "bildiren": "Oasis Management Co Ltd. ve diğerleri",
-      "pay_yuzde": 9.6,
-      "tur": "13D",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/812011/000090266426004946/0000902664-26-004946-index.htm"
-    },
-    {
-      "tarih": "2026-12-18",
-      "dosyalama": "2026-12-22T22:25:24Z",
-      "ticker": "XPOF",
-      "sirket": "Xponential Fitness, Inc.",
-      "bildiren": "Fund 1 Investments, LLC",
-      "pay_yuzde": 8.4,
-      "tur": "13D",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1802156/000092189526003367/0000921895-26-003367-index.htm"
     },
     {
       "tarih": "2026-12-15",
@@ -803,17 +847,6 @@
       "tur": "13G",
       "degisiklik": false,
       "sec_link": "https://www.sec.gov/Archives/edgar/data/1595974/000110465926140169/0001104659-26-140169-index.htm"
-    },
-    {
-      "tarih": "2026-12-10",
-      "dosyalama": "2026-12-22T21:45:50Z",
-      "ticker": "NXL",
-      "sirket": "Nexalin Technology, Inc.",
-      "bildiren": "Greenlight Ventures, LLC",
-      "pay_yuzde": 15.8,
-      "tur": "13D",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626013727/0001829126-26-013727-index.htm"
     },
     {
       "tarih": "2026-12-17",
@@ -1067,39 +1100,6 @@
       "tur": "13G",
       "degisiklik": false,
       "sec_link": "https://www.sec.gov/Archives/edgar/data/1857086/000217053326000001/0002170533-26-000001-index.htm"
-    },
-    {
-      "tarih": "2026-12-18",
-      "dosyalama": "2026-12-21T14:03:57Z",
-      "ticker": "IMUX",
-      "sirket": "Immunic, Inc.",
-      "bildiren": "Luminus Management, LLC ve diğerleri",
-      "pay_yuzde": 8.8,
-      "tur": "13G",
-      "degisiklik": false,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1280776/000110465926139432/0001104659-26-139432-index.htm"
-    },
-    {
-      "tarih": "2026-12-21",
-      "dosyalama": "2026-12-21T12:39:11Z",
-      "ticker": "CXAI",
-      "sirket": "CXApp Inc.",
-      "bildiren": "Avondale Capital, LLC ve diğerleri",
-      "pay_yuzde": 9.9,
-      "tur": "13G",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1820875/000206299626000004/0002062996-26-000004-index.htm"
-    },
-    {
-      "tarih": "2026-12-11",
-      "dosyalama": "2026-12-18T22:21:59Z",
-      "ticker": "SPRB",
-      "sirket": "Spruce Biosciences, Inc.",
-      "bildiren": "Millennium Management LLC ve diğerleri",
-      "pay_yuzde": 5.1,
-      "tur": "13G",
-      "degisiklik": false,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1683553/000110465926139205/0001104659-26-139205-index.htm"
     }
   ]
 }
