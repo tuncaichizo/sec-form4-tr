@@ -1,6 +1,58 @@
 {
-  "guncellendi": "2026-12-29T15:59:48.708Z",
+  "guncellendi": "2026-12-29T22:08:49.637Z",
   "kayitlar": [
+    {
+      "tarih": "2026-12-29",
+      "dosyalama": "2026-12-29T21:54:52Z",
+      "ticker": "BBTX",
+      "sirket": "Bambusa Therapeutics, Inc.",
+      "kisi": "RA CAPITAL MANAGEMENT, L.P.",
+      "unvan": "Director",
+      "tur": "alim",
+      "adet": 86097,
+      "fiyat": 14.8199,
+      "toplam_usd": 1275950.22,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/2044950/000123191926001797/0001231919-26-001797-index.htm"
+    },
+    {
+      "tarih": "2026-12-28",
+      "dosyalama": "2026-12-29T21:41:24Z",
+      "ticker": "DDOG",
+      "sirket": "Datadog, Inc.",
+      "kisi": "Le-Quoc Alexis",
+      "unvan": "Chief Technology Officer",
+      "tur": "satim",
+      "adet": 49961,
+      "fiyat": 193.9741,
+      "toplam_usd": 9691138.27,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1783984/000178398426000004/0001783984-26-000004-index.htm"
+    },
+    {
+      "tarih": "2026-12-23",
+      "dosyalama": "2026-12-29T21:30:23Z",
+      "ticker": "PANW",
+      "sirket": "Palo Alto Networks Inc",
+      "kisi": "Golechha Dipak",
+      "unvan": "EVP, Chief Financial Officer",
+      "tur": "satim",
+      "adet": 7500,
+      "fiyat": 496.2405,
+      "toplam_usd": 3721803.52,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1852540/000149315226058600/0001493152-26-058600-index.htm"
+    },
+    {
+      "tarih": "2026-12-24",
+      "dosyalama": "2026-12-29T18:14:54Z",
+      "ticker": "DRI",
+      "sirket": "DARDEN RESTAURANTS INC",
+      "kisi": "Burrowes Todd",
+      "unvan": "Group Pres, Pres, Chuy's",
+      "tur": "satim",
+      "adet": 33727,
+      "fiyat": 245.0493,
+      "toplam_usd": 8264777.2,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1579551/000122520826009879/0001225208-26-009879-index.htm"
+    },
     {
       "tarih": "2026-12-24",
       "dosyalama": "2026-12-29T13:30:18Z",
@@ -598,58 +650,6 @@
       "fiyat": 7.9752,
       "toplam_usd": 12461250,
       "sec_link": "https://www.sec.gov/Archives/edgar/data/1983161/000188743626000007/0001887436-26-000007-index.htm"
-    },
-    {
-      "tarih": "2026-12-23",
-      "dosyalama": "2026-12-28T15:44:11Z",
-      "ticker": "BNC",
-      "sirket": "BNB Standard Corp",
-      "kisi": "YZILabs Management Ltd.",
-      "unvan": "10% Owner",
-      "tur": "alim",
-      "adet": 482694,
-      "fiyat": 2.9117,
-      "toplam_usd": 1405484.04,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/2098271/000092189526003399/0000921895-26-003399-index.htm"
-    },
-    {
-      "tarih": "2026-12-24",
-      "dosyalama": "2026-12-28T14:53:45Z",
-      "ticker": "NYAX",
-      "sirket": "Nayax Ltd.",
-      "kisi": "Sharir Keren",
-      "unvan": "President",
-      "tur": "satim",
-      "adet": 32600,
-      "fiyat": 53.2539,
-      "toplam_usd": 1736077.43,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1901279/000197640826001077/0001976408-26-001077-index.htm"
-    },
-    {
-      "tarih": "2026-12-23",
-      "dosyalama": "2026-12-28T14:01:46Z",
-      "ticker": "FINV",
-      "sirket": "FinVolution Group",
-      "kisi": "Zhang Jun",
-      "unvan": "Director",
-      "tur": "satim",
-      "adet": 2550000,
-      "fiyat": 0.585,
-      "toplam_usd": 1491750,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1691445/000149315226058353/0001493152-26-058353-index.htm"
-    },
-    {
-      "tarih": "2026-12-22",
-      "dosyalama": "2026-12-28T14:01:36Z",
-      "ticker": "AFL",
-      "sirket": "AFLAC INC",
-      "kisi": "Japan Post Holdings Co., Ltd.",
-      "unvan": "10% Owner",
-      "tur": "satim",
-      "adet": 11000,
-      "fiyat": 115.01,
-      "toplam_usd": 1265110,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/4977/000110465926140817/0001104659-26-140817-index.htm"
     }
   ]
 }
