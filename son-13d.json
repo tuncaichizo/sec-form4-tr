@@ -1,6 +1,17 @@
 {
-  "guncellendi": "2026-12-29T14:49:21.307Z",
+  "guncellendi": "2026-12-29T15:59:55.458Z",
   "kayitlar": [
+    {
+      "tarih": "2026-12-28",
+      "dosyalama": "2026-12-29T15:01:07Z",
+      "ticker": "ULCC",
+      "sirket": "Frontier Group Holdings, Inc.",
+      "bildiren": "DB Holdings III, LP ve diğerleri",
+      "pay_yuzde": 7.3,
+      "tur": "13G",
+      "degisiklik": false,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1670076/000119312526511556/0001193125-26-511556-index.htm"
+    },
     {
       "tarih": "2026-12-24",
       "dosyalama": "2026-12-29T13:54:30Z",
@@ -1089,17 +1100,6 @@
       "tur": "13G",
       "degisiklik": false,
       "sec_link": "https://www.sec.gov/Archives/edgar/data/1680581/000117266126005508/0001172661-26-005508-index.htm"
-    },
-    {
-      "tarih": "2026-09-30",
-      "dosyalama": "2026-12-22T19:20:30Z",
-      "ticker": "BOC",
-      "sirket": "Boston Omaha Corporation",
-      "bildiren": "Elgethun Capital Management",
-      "pay_yuzde": 5.1,
-      "tur": "13G",
-      "degisiklik": false,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1494582/000142050626002976/0001420506-26-002976-index.htm"
     }
   ]
 }
