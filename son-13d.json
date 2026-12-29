@@ -1,6 +1,28 @@
 {
-  "guncellendi": "2026-12-29T07:46:03.820Z",
+  "guncellendi": "2026-12-29T14:49:21.307Z",
   "kayitlar": [
+    {
+      "tarih": "2026-12-24",
+      "dosyalama": "2026-12-29T13:54:30Z",
+      "ticker": "VEON",
+      "sirket": "VEON LTD.",
+      "bildiren": "LPE Middle East Limited ve diğerleri",
+      "pay_yuzde": 45.5,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1468091/000119312526511422/0001193125-26-511422-index.htm"
+    },
+    {
+      "tarih": "2026-12-22",
+      "dosyalama": "2026-12-29T13:12:09Z",
+      "ticker": "BORR",
+      "sirket": "Borr Drilling Ltd",
+      "bildiren": "cobas asset management, sgiic, s.a.",
+      "pay_yuzde": 10,
+      "tur": "13G",
+      "degisiklik": false,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1715497/000170593126000004/0001705931-26-000004-index.htm"
+    },
     {
       "tarih": "2026-12-17",
       "dosyalama": "2026-12-29T02:30:03Z",
@@ -872,17 +894,6 @@
     },
     {
       "tarih": "2026-12-21",
-      "dosyalama": "2026-12-23T21:18:19Z",
-      "ticker": "BAK",
-      "sirket": "BRASKEM SA",
-      "bildiren": "Carlos Slim Helu ve diğerleri",
-      "pay_yuzde": 3.7,
-      "tur": "13D",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1071438/000092189526003386/0000921895-26-003386-index.htm"
-    },
-    {
-      "tarih": "2026-12-21",
       "dosyalama": "2026-12-23T21:17:37Z",
       "ticker": "DAC",
       "sirket": "Danaos Corporation",
@@ -1089,17 +1100,6 @@
       "tur": "13G",
       "degisiklik": false,
       "sec_link": "https://www.sec.gov/Archives/edgar/data/1494582/000142050626002976/0001420506-26-002976-index.htm"
-    },
-    {
-      "tarih": "2026-12-18",
-      "dosyalama": "2026-12-22T18:05:03Z",
-      "ticker": "JOB",
-      "sirket": "GEE Group Inc.",
-      "bildiren": "Zeff Capital, LP ve diğerleri",
-      "pay_yuzde": 5.4,
-      "tur": "13G",
-      "degisiklik": false,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/40570/000142050626002973/0001420506-26-002973-index.htm"
     }
   ]
 }
