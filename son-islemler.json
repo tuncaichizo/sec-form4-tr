@@ -1,6 +1,58 @@
 {
-  "guncellendi": "2026-12-29T00:48:45.502Z",
+  "guncellendi": "2026-12-29T07:45:47.525Z",
   "kayitlar": [
+    {
+      "tarih": "2026-12-23",
+      "dosyalama": "2026-12-29T02:02:45Z",
+      "ticker": "ELMT",
+      "sirket": "Elmet Group Co.",
+      "kisi": "Fox Derek Scott",
+      "unvan": "President, CMC",
+      "tur": "satim",
+      "adet": 64452,
+      "fiyat": 23.0198,
+      "toplam_usd": 1483669.3,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/2129376/000121390026133285/0001213900-26-133285-index.htm"
+    },
+    {
+      "tarih": "2026-12-23",
+      "dosyalama": "2026-12-29T01:41:16Z",
+      "ticker": "NAVN",
+      "sirket": "Navan, Inc.",
+      "kisi": "Cohen Ariel M.",
+      "unvan": "Chairperson and CEO",
+      "tur": "satim",
+      "adet": 45498,
+      "fiyat": 32.2579,
+      "toplam_usd": 1467669.93,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1853730/000162828026081337/0001628280-26-081337-index.htm"
+    },
+    {
+      "tarih": "2026-12-24",
+      "dosyalama": "2026-12-29T01:00:08Z",
+      "ticker": "CRWD",
+      "sirket": "CrowdStrike Holdings, Inc.",
+      "kisi": "Kurtz George",
+      "unvan": "PRESIDENT AND CEO",
+      "tur": "satim",
+      "adet": 20000,
+      "fiyat": 258.0053,
+      "toplam_usd": 5160105.05,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1778564/000177856426000241/0001778564-26-000241-index.htm"
+    },
+    {
+      "tarih": "2026-12-23",
+      "dosyalama": "2026-12-29T01:00:05Z",
+      "ticker": "CRWD",
+      "sirket": "CrowdStrike Holdings, Inc.",
+      "kisi": "Saha Anurag",
+      "unvan": "CHIEF ACCOUNTING OFFICER",
+      "tur": "satim",
+      "adet": 6098,
+      "fiyat": 253.2399,
+      "toplam_usd": 1544257.02,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1921602/000192160226000016/0001921602-26-000016-index.htm"
+    },
     {
       "tarih": "2026-12-28",
       "dosyalama": "2026-12-29T00:38:35Z",
@@ -598,58 +650,6 @@
       "fiyat": 87.6451,
       "toplam_usd": 1692514.53,
       "sec_link": "https://www.sec.gov/Archives/edgar/data/1496862/000149686226000019/0001496862-26-000019-index.htm"
-    },
-    {
-      "tarih": "2026-12-23",
-      "dosyalama": "2026-12-23T21:42:46Z",
-      "ticker": "ETON",
-      "sirket": "Eton Pharmaceuticals, Inc.",
-      "kisi": "Krempa David",
-      "unvan": "Chief Business Officer",
-      "tur": "satim",
-      "adet": 156614,
-      "fiyat": 70.4854,
-      "toplam_usd": 11039005.5,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1968254/000162828026081159/0001628280-26-081159-index.htm"
-    },
-    {
-      "tarih": "2024-09-25",
-      "dosyalama": "2026-12-23T21:35:10Z",
-      "ticker": "BTMD",
-      "sirket": "biote Corp.",
-      "kisi": "325 CAPITAL LLC",
-      "unvan": "10% Owner",
-      "tur": "alim",
-      "adet": 916055,
-      "fiyat": 6.0475,
-      "toplam_usd": 5539818.69,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1972759/000092189526003390/0000921895-26-003390-index.htm"
-    },
-    {
-      "tarih": "2026-11-20",
-      "dosyalama": "2026-12-23T21:33:41Z",
-      "ticker": "APEI",
-      "sirket": "AMERICAN PUBLIC EDUCATION INC",
-      "kisi": "325 CAPITAL LLC",
-      "unvan": "See Footnotes",
-      "tur": "alim",
-      "adet": 158720,
-      "fiyat": 40.8101,
-      "toplam_usd": 6477384.38,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1972759/000092189526003389/0000921895-26-003389-index.htm"
-    },
-    {
-      "tarih": "2026-12-22",
-      "dosyalama": "2026-12-23T21:24:23Z",
-      "ticker": "VMRK",
-      "sirket": "VIVMARK RESIDENTIAL",
-      "kisi": "NEITHERCUT DAVID J",
-      "unvan": "Director",
-      "tur": "satim",
-      "adet": 75186,
-      "fiyat": 66.0971,
-      "toplam_usd": 4969579.94,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1219726/000090610726000096/0000906107-26-000096-index.htm"
     }
   ]
 }

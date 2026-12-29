@@ -1,6 +1,28 @@
 {
-  "guncellendi": "2026-12-29T00:49:58.157Z",
+  "guncellendi": "2026-12-29T07:46:03.820Z",
   "kayitlar": [
+    {
+      "tarih": "2026-12-17",
+      "dosyalama": "2026-12-29T02:30:03Z",
+      "ticker": "JUNS",
+      "sirket": "JUPITER NEUROSCIENCES, INC.",
+      "bildiren": "Ikarian Capital, LLC ve diğerleri",
+      "pay_yuzde": 12.7,
+      "tur": "13D",
+      "degisiklik": false,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1679628/000119312526511070/0001193125-26-511070-index.htm"
+    },
+    {
+      "tarih": "2026-12-22",
+      "dosyalama": "2026-12-29T02:08:29Z",
+      "ticker": "ELRY",
+      "sirket": "Elroy Air, Inc.",
+      "bildiren": "Columbus Circle 2 Sponsor Co ve diğerleri",
+      "pay_yuzde": 0.1,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/2088805/000121390026133288/0001213900-26-133288-index.htm"
+    },
     {
       "tarih": "2026-12-23",
       "dosyalama": "2026-12-29T00:49:07Z",
@@ -871,17 +893,6 @@
       "sec_link": "https://www.sec.gov/Archives/edgar/data/1369241/000121390026132492/0001213900-26-132492-index.htm"
     },
     {
-      "tarih": "2026-12-22",
-      "dosyalama": "2026-12-23T21:15:30Z",
-      "ticker": "SCAT",
-      "sirket": "Southern Cross Acquisition II Corp.",
-      "bildiren": "Southern Cross Acquisition II Sponsor Corp. ve diğerleri",
-      "pay_yuzde": 25.53,
-      "tur": "13D",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/2133239/000192998026000670/0001929980-26-000670-index.htm"
-    },
-    {
       "tarih": "2026-12-21",
       "dosyalama": "2026-12-23T21:15:30Z",
       "ticker": "ACNT",
@@ -891,17 +902,6 @@
       "tur": "13G",
       "degisiklik": false,
       "sec_link": "https://www.sec.gov/Archives/edgar/data/95953/000121390026132486/0001213900-26-132486-index.htm"
-    },
-    {
-      "tarih": "2026-12-22",
-      "dosyalama": "2026-12-23T21:15:20Z",
-      "ticker": "SCAT",
-      "sirket": "Southern Cross Acquisition II Corp.",
-      "bildiren": "Xiao Yanbing",
-      "pay_yuzde": 25.53,
-      "tur": "13D",
-      "degisiklik": false,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/2133239/000192998026000669/0001929980-26-000669-index.htm"
     },
     {
       "tarih": "2026-12-18",
