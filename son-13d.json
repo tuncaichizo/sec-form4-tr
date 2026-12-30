@@ -1,6 +1,39 @@
 {
-  "guncellendi": "2026-12-30T13:56:19.026Z",
+  "guncellendi": "2026-12-30T17:34:37.764Z",
   "kayitlar": [
+    {
+      "tarih": "2026-12-22",
+      "dosyalama": "2026-12-30T16:27:26Z",
+      "ticker": "SKYA",
+      "sirket": "SkyAI, Inc.",
+      "bildiren": "Avenir Tech Ltd ve diğerleri",
+      "pay_yuzde": 6.4,
+      "tur": "13G",
+      "degisiklik": false,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1737995/000202970826000003/0002029708-26-000003-index.htm"
+    },
+    {
+      "tarih": "2026-12-22",
+      "dosyalama": "2026-12-30T15:21:16Z",
+      "ticker": "CLNN",
+      "sirket": "Clene Inc.",
+      "bildiren": "Kalehua Capital Management LLC ve diğerleri",
+      "pay_yuzde": 6.1,
+      "tur": "13G",
+      "degisiklik": false,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1822791/000210618126000012/0002106181-26-000012-index.htm"
+    },
+    {
+      "tarih": "2026-12-22",
+      "dosyalama": "2026-12-30T15:08:10Z",
+      "ticker": "VGZ",
+      "sirket": "Vista Gold Corp.",
+      "bildiren": "Kopernik Global Investors, LLC ve diğerleri",
+      "pay_yuzde": 0,
+      "tur": "13G",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/783324/000093041326003728/0000930413-26-003728-index.htm"
+    },
     {
       "tarih": "2026-12-23",
       "dosyalama": "2026-12-30T13:32:01Z",
@@ -1067,39 +1100,6 @@
       "tur": "13G",
       "degisiklik": false,
       "sec_link": "https://www.sec.gov/Archives/edgar/data/1847409/000094787126001128/0000947871-26-001128-index.htm"
-    },
-    {
-      "tarih": "2026-07-10",
-      "dosyalama": "2026-12-23T21:30:01Z",
-      "ticker": "SLGB",
-      "sirket": "Smart Logistics Global Ltd",
-      "bildiren": "ASL Ventures Ltd ve diğerleri",
-      "pay_yuzde": 81.3,
-      "tur": "13G",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1987189/000121390026132520/0001213900-26-132520-index.htm"
-    },
-    {
-      "tarih": "2026-12-22",
-      "dosyalama": "2026-12-23T21:18:59Z",
-      "ticker": "DSGN",
-      "sirket": "DESIGN THERAPEUTICS, INC.",
-      "bildiren": "Light Irrevocable Trust #1 dated April 22, 2019",
-      "pay_yuzde": 1.9,
-      "tur": "13G",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1807120/000184930626000001/0001849306-26-000001-index.htm"
-    },
-    {
-      "tarih": "2026-12-21",
-      "dosyalama": "2026-12-23T21:17:37Z",
-      "ticker": "DAC",
-      "sirket": "Danaos Corporation",
-      "bildiren": "MRMP-Managers LLC ve diğerleri",
-      "pay_yuzde": 5.35,
-      "tur": "13G",
-      "degisiklik": false,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1369241/000121390026132492/0001213900-26-132492-index.htm"
     }
   ]
 }
