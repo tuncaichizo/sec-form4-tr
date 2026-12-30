@@ -1,6 +1,45 @@
 {
-  "guncellendi": "2026-12-30T09:57:44.575Z",
+  "guncellendi": "2026-12-30T13:55:59.701Z",
   "kayitlar": [
+    {
+      "tarih": "2026-12-29",
+      "dosyalama": "2026-12-30T13:49:43Z",
+      "ticker": "AME",
+      "sirket": "AMETEK INC/",
+      "kisi": "Speranza Emanuela",
+      "unvan": "CHIEF COMMERCIAL OFFICER",
+      "tur": "satim",
+      "adet": 7670,
+      "fiyat": 241.2031,
+      "toplam_usd": 1850027.78,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1893078/000103786826000209/0001037868-26-000209-index.htm"
+    },
+    {
+      "tarih": "2026-12-30",
+      "dosyalama": "2026-12-30T13:43:29Z",
+      "ticker": "BORR",
+      "sirket": "Borr Drilling Ltd",
+      "kisi": "Troim Tor Olav",
+      "unvan": "Director",
+      "tur": "alim",
+      "adet": 4000000,
+      "fiyat": 4.55,
+      "toplam_usd": 18200000,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1715497/000162828026081463/0001628280-26-081463-index.htm"
+    },
+    {
+      "tarih": "2026-12-28",
+      "dosyalama": "2026-12-30T11:11:38Z",
+      "ticker": "PDD",
+      "sirket": "PDD Holdings Inc.",
+      "kisi": "Zhao Jiazhen",
+      "unvan": "Co-Chief Executive Officer",
+      "tur": "satim",
+      "adet": 60000,
+      "fiyat": 88.46,
+      "toplam_usd": 5307600,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1983928/000110465926141463/0001104659-26-141463-index.htm"
+    },
     {
       "tarih": "2026-12-23",
       "dosyalama": "2026-12-30T01:15:56Z",
@@ -611,45 +650,6 @@
       "fiyat": 795,
       "toplam_usd": 12201660,
       "sec_link": "https://www.sec.gov/Archives/edgar/data/1027664/000117891326005905/0001178913-26-005905-index.htm"
-    },
-    {
-      "tarih": "2026-12-22",
-      "dosyalama": "2026-12-28T21:09:25Z",
-      "ticker": "ESLT",
-      "sirket": "ELBIT SYSTEMS LTD",
-      "kisi": "Delmar Haim Daniel",
-      "unvan": "Executive Vice President",
-      "tur": "satim",
-      "adet": 12279,
-      "fiyat": 795,
-      "toplam_usd": 9761805,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/2108837/000117891326005904/0001178913-26-005904-index.htm"
-    },
-    {
-      "tarih": "2026-12-22",
-      "dosyalama": "2026-12-28T21:09:06Z",
-      "ticker": "ESLT",
-      "sirket": "ELBIT SYSTEMS LTD",
-      "kisi": "Ariel Jonathan",
-      "unvan": "Executive Vice President",
-      "tur": "satim",
-      "adet": 12279,
-      "fiyat": 795,
-      "toplam_usd": 9761805,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/2109098/000117891326005903/0001178913-26-005903-index.htm"
-    },
-    {
-      "tarih": "2026-12-22",
-      "dosyalama": "2026-12-28T21:08:45Z",
-      "ticker": "ESLT",
-      "sirket": "ELBIT SYSTEMS LTD",
-      "kisi": "Cohen Boaz",
-      "unvan": "Executive Vice President",
-      "tur": "satim",
-      "adet": 6139,
-      "fiyat": 795,
-      "toplam_usd": 4880505,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/2109099/000117891326005902/0001178913-26-005902-index.htm"
     }
   ]
 }

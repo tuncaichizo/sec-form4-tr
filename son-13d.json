@@ -1,6 +1,72 @@
 {
-  "guncellendi": "2026-12-30T09:57:49.740Z",
+  "guncellendi": "2026-12-30T13:56:19.026Z",
   "kayitlar": [
+    {
+      "tarih": "2026-12-23",
+      "dosyalama": "2026-12-30T13:32:01Z",
+      "ticker": "VNET",
+      "sirket": "VNET Group, Inc.",
+      "bildiren": "Triata Capital Ltd",
+      "pay_yuzde": 5.1,
+      "tur": "13G",
+      "degisiklik": false,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1508475/000201403926000009/0002014039-26-000009-index.htm"
+    },
+    {
+      "tarih": "2026-12-23",
+      "dosyalama": "2026-12-30T13:29:49Z",
+      "ticker": "QFIN",
+      "sirket": "Qfin Holdings, Inc.",
+      "bildiren": "Triata Capital Ltd",
+      "pay_yuzde": 5.2,
+      "tur": "13G",
+      "degisiklik": false,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1741530/000201403926000008/0002014039-26-000008-index.htm"
+    },
+    {
+      "tarih": "2026-12-22",
+      "dosyalama": "2026-12-30T13:12:47Z",
+      "ticker": "PAVM",
+      "sirket": "PAVmed Inc.",
+      "bildiren": "Kallman Craig",
+      "pay_yuzde": 8.8,
+      "tur": "13G",
+      "degisiklik": false,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1624326/000109489126000350/0001094891-26-000350-index.htm"
+    },
+    {
+      "tarih": "2026-12-28",
+      "dosyalama": "2026-12-30T11:49:04Z",
+      "ticker": "MRT",
+      "sirket": "Marti Technologies, Inc.",
+      "bildiren": "Daniel Freifeld ve diğerleri",
+      "pay_yuzde": 12.86,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1852767/000121390026133823/0001213900-26-133823-index.htm"
+    },
+    {
+      "tarih": "2026-12-22",
+      "dosyalama": "2026-12-30T11:40:18Z",
+      "ticker": "ROLR",
+      "sirket": "High Roller Technologies, Inc.",
+      "bildiren": "Smith Jeffrey Loren",
+      "pay_yuzde": 0,
+      "tur": "13G",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1947210/000175392626002525/0001753926-26-002525-index.htm"
+    },
+    {
+      "tarih": "2026-12-30",
+      "dosyalama": "2026-12-30T11:15:58Z",
+      "ticker": "WBUY",
+      "sirket": "WEBUY GLOBAL LTD",
+      "bildiren": "Zheng Mingjie",
+      "pay_yuzde": 3.46,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1946703/000121390026133808/0001213900-26-133808-index.htm"
+    },
     {
       "tarih": "2026-12-24",
       "dosyalama": "2026-12-30T02:57:27Z",
@@ -926,17 +992,6 @@
       "sec_link": "https://www.sec.gov/Archives/edgar/data/1782303/000213619226000002/0002136192-26-000002-index.htm"
     },
     {
-      "tarih": "2026-12-21",
-      "dosyalama": "2026-12-24T02:40:21Z",
-      "ticker": "XWEL",
-      "sirket": "XWELL, Inc.",
-      "bildiren": "Bruce Bernstein",
-      "pay_yuzde": 11.6,
-      "tur": "13D",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1410428/000110465926140709/0001104659-26-140709-index.htm"
-    },
-    {
       "tarih": "2026-12-18",
       "dosyalama": "2026-12-24T01:56:49Z",
       "ticker": "AATD",
@@ -946,17 +1001,6 @@
       "tur": "13G",
       "degisiklik": false,
       "sec_link": "https://www.sec.gov/Archives/edgar/data/1782303/000216973026000001/0002169730-26-000001-index.htm"
-    },
-    {
-      "tarih": "2026-12-23",
-      "dosyalama": "2026-12-24T01:30:12Z",
-      "ticker": "SRXH",
-      "sirket": "SRX Global Inc.",
-      "bildiren": "Egan Kevin ve diğerleri",
-      "pay_yuzde": 7,
-      "tur": "13D",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1471727/000092189526003397/0000921895-26-003397-index.htm"
     },
     {
       "tarih": "2026-12-18",
@@ -1056,50 +1100,6 @@
       "tur": "13G",
       "degisiklik": false,
       "sec_link": "https://www.sec.gov/Archives/edgar/data/1369241/000121390026132492/0001213900-26-132492-index.htm"
-    },
-    {
-      "tarih": "2026-12-21",
-      "dosyalama": "2026-12-23T21:15:30Z",
-      "ticker": "ACNT",
-      "sirket": "ASCENT INDUSTRIES CO.",
-      "bildiren": "MRMP-Managers LLC ve diğerleri",
-      "pay_yuzde": 6.67,
-      "tur": "13G",
-      "degisiklik": false,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/95953/000121390026132486/0001213900-26-132486-index.htm"
-    },
-    {
-      "tarih": "2026-12-18",
-      "dosyalama": "2026-12-23T21:05:33Z",
-      "ticker": "CORZ",
-      "sirket": "Core Scientific, Inc./tx",
-      "bildiren": "JANE STREET GROUP, LLC ve diğerleri",
-      "pay_yuzde": 5.3,
-      "tur": "13G",
-      "degisiklik": false,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1839341/000159588826000180/0001595888-26-000180-index.htm"
-    },
-    {
-      "tarih": "2026-06-30",
-      "dosyalama": "2026-12-23T21:05:10Z",
-      "ticker": "SITM",
-      "sirket": "SITIME CORP",
-      "bildiren": "MEGACHIPS CORP /FI",
-      "pay_yuzde": 9.9,
-      "tur": "13G",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1451809/000107157126000007/0001071571-26-000007-index.htm"
-    },
-    {
-      "tarih": "2026-12-18",
-      "dosyalama": "2026-12-23T21:01:09Z",
-      "ticker": "WOLF",
-      "sirket": "Wolfspeed, Inc.",
-      "bildiren": "Micron Technology, Inc.",
-      "pay_yuzde": 9.6,
-      "tur": "13G",
-      "degisiklik": false,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/895419/000110465926140573/0001104659-26-140573-index.htm"
     }
   ]
 }
