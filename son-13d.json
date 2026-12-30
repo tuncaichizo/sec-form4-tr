@@ -1,6 +1,28 @@
 {
-  "guncellendi": "2026-12-30T02:41:59.988Z",
+  "guncellendi": "2026-12-30T09:57:49.740Z",
   "kayitlar": [
+    {
+      "tarih": "2026-12-24",
+      "dosyalama": "2026-12-30T02:57:27Z",
+      "ticker": "PULM",
+      "sirket": "Pulmatrix, Inc.",
+      "bildiren": "RCM Eos PIPE HOLDINGS, LLC ve diğerleri",
+      "pay_yuzde": 69.5,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1574235/000149315226058644/0001493152-26-058644-index.htm"
+    },
+    {
+      "tarih": "2026-12-24",
+      "dosyalama": "2026-12-30T02:45:24Z",
+      "ticker": "HCAT",
+      "sirket": "Health Catalyst, Inc.",
+      "bildiren": "First Light Asset Management, LLC ve diğerleri",
+      "pay_yuzde": 17.26,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1636422/000092963826004899/0000929638-26-004899-index.htm"
+    },
     {
       "tarih": "2026-12-28",
       "dosyalama": "2026-12-30T02:30:48Z",
@@ -935,28 +957,6 @@
       "tur": "13D",
       "degisiklik": true,
       "sec_link": "https://www.sec.gov/Archives/edgar/data/1471727/000092189526003397/0000921895-26-003397-index.htm"
-    },
-    {
-      "tarih": "2026-12-23",
-      "dosyalama": "2026-12-24T01:00:53Z",
-      "ticker": "AGLT",
-      "sirket": "Agility Robotics, Inc.",
-      "bildiren": "CHURCHILL SPONSOR XI LLC ve diğerleri",
-      "pay_yuzde": 5.19,
-      "tur": "13D",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/2074973/000121390026132672/0001213900-26-132672-index.htm"
-    },
-    {
-      "tarih": "2026-12-21",
-      "dosyalama": "2026-12-24T00:31:02Z",
-      "ticker": "NXXT",
-      "sirket": "NEXTNRG, INC.",
-      "bildiren": "Ezra J. Cattan ve diğerleri",
-      "pay_yuzde": 23.5,
-      "tur": "13D",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1817004/000121390026132664/0001213900-26-132664-index.htm"
     },
     {
       "tarih": "2026-12-18",
