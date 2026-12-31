@@ -1,6 +1,17 @@
 {
-  "guncellendi": "2026-12-31T14:10:53.278Z",
+  "guncellendi": "2026-12-31T19:00:19.268Z",
   "kayitlar": [
+    {
+      "tarih": "2026-12-31",
+      "dosyalama": "2026-12-31T18:21:15Z",
+      "ticker": "ASUR",
+      "sirket": "ASURE SOFTWARE INC",
+      "bildiren": "CALM WATERS PARTNERSHIP ve diğerleri",
+      "pay_yuzde": 0,
+      "tur": "13G",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/884144/000089271226000411/0000892712-26-000411-index.htm"
+    },
     {
       "tarih": "2025-01-15",
       "dosyalama": "2026-12-31T13:30:20Z",
@@ -1089,17 +1100,6 @@
       "tur": "13G",
       "degisiklik": false,
       "sec_link": "https://www.sec.gov/Archives/edgar/data/1894954/000217195626000001/0002171956-26-000001-index.htm"
-    },
-    {
-      "tarih": "2026-12-18",
-      "dosyalama": "2026-12-28T17:12:24Z",
-      "ticker": "INAB",
-      "sirket": "IN8BIO, INC.",
-      "bildiren": "MJL Manager LLC ve diğerleri",
-      "pay_yuzde": 9.2,
-      "tur": "13G",
-      "degisiklik": false,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1740279/000210337026000008/0002103370-26-000008-index.htm"
     }
   ]
 }

@@ -1,6 +1,19 @@
 {
-  "guncellendi": "2026-12-31T14:10:44.949Z",
+  "guncellendi": "2026-12-31T18:59:48.837Z",
   "kayitlar": [
+    {
+      "tarih": "2026-12-30",
+      "dosyalama": "2026-12-31T16:45:12Z",
+      "ticker": "CRK",
+      "sirket": "COMSTOCK RESOURCES INC",
+      "kisi": "Arkoma Drilling, L.P.",
+      "unvan": "10% Owner",
+      "tur": "alim",
+      "adet": 736257,
+      "fiyat": 10.1867,
+      "toplam_usd": 7499998.22,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/2033484/000175024026000007/0001750240-26-000007-index.htm"
+    },
     {
       "tarih": "2026-12-29",
       "dosyalama": "2026-12-31T13:30:16Z",
@@ -637,19 +650,6 @@
       "fiyat": 23.0198,
       "toplam_usd": 1483669.3,
       "sec_link": "https://www.sec.gov/Archives/edgar/data/2129376/000121390026133285/0001213900-26-133285-index.htm"
-    },
-    {
-      "tarih": "2026-12-23",
-      "dosyalama": "2026-12-29T01:41:16Z",
-      "ticker": "NAVN",
-      "sirket": "Navan, Inc.",
-      "kisi": "Cohen Ariel M.",
-      "unvan": "Chairperson and CEO",
-      "tur": "satim",
-      "adet": 45498,
-      "fiyat": 32.2579,
-      "toplam_usd": 1467669.93,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1853730/000162828026081337/0001628280-26-081337-index.htm"
     }
   ]
 }
