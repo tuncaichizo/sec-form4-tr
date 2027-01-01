@@ -1,6 +1,248 @@
 {
-  "guncellendi": "2026-12-31T19:00:19.268Z",
+  "guncellendi": "2027-01-01T00:19:12.950Z",
   "kayitlar": [
+    {
+      "tarih": "2026-12-29",
+      "dosyalama": "2026-12-31T23:51:37Z",
+      "ticker": "VRNO",
+      "sirket": "Verano Holdings Corp.",
+      "bildiren": "Archos George Peter ve diğerleri",
+      "pay_yuzde": 9.9,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1848416/000149315226059141/0001493152-26-059141-index.htm"
+    },
+    {
+      "tarih": "2026-12-29",
+      "dosyalama": "2026-12-31T23:08:33Z",
+      "ticker": "TALO",
+      "sirket": "Talos Energy Inc.",
+      "bildiren": "Carlos Slim Helu ve diğerleri",
+      "pay_yuzde": 8.5,
+      "tur": "13G",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1724965/000114036126050074/0001140361-26-050074-index.htm"
+    },
+    {
+      "tarih": "2026-12-31",
+      "dosyalama": "2026-12-31T22:33:06Z",
+      "ticker": "TONX",
+      "sirket": "TON Strategy Company",
+      "bildiren": "Manuel Stotz ve diğerleri",
+      "pay_yuzde": 21.75,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1566610/000149315226059138/0001493152-26-059138-index.htm"
+    },
+    {
+      "tarih": "2026-12-23",
+      "dosyalama": "2026-12-31T22:29:40Z",
+      "ticker": "MEC",
+      "sirket": "Mayville Engineering Company, Inc.",
+      "bildiren": "EVR Research LP ve diğerleri",
+      "pay_yuzde": 5.6,
+      "tur": "13G",
+      "degisiklik": false,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1766368/000090266426005027/0000902664-26-005027-index.htm"
+    },
+    {
+      "tarih": "2026-12-29",
+      "dosyalama": "2026-12-31T22:28:54Z",
+      "ticker": "NFE",
+      "sirket": "New Fortress Energy Inc.",
+      "bildiren": "Strategic Value Partners, L.P. ve diğerleri",
+      "pay_yuzde": 15.3,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1749723/000119312526516467/0001193125-26-516467-index.htm"
+    },
+    {
+      "tarih": "2026-12-30",
+      "dosyalama": "2026-12-31T22:19:42Z",
+      "ticker": "DDI",
+      "sirket": "DoubleDown Interactive Co., Ltd.",
+      "bildiren": "DoubleU Games Co., Ltd.",
+      "pay_yuzde": 94.9,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1799567/000119312526516459/0001193125-26-516459-index.htm"
+    },
+    {
+      "tarih": "2026-12-22",
+      "dosyalama": "2026-12-31T21:50:24Z",
+      "ticker": "SUNE",
+      "sirket": "SUNation Energy, Inc.",
+      "bildiren": "Casey Capital, LLC ve diğerleri",
+      "pay_yuzde": 6.6,
+      "tur": "13G",
+      "degisiklik": false,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/22701/000091957426008673/0000919574-26-008673-index.htm"
+    },
+    {
+      "tarih": "2026-12-29",
+      "dosyalama": "2026-12-31T21:38:31Z",
+      "ticker": "KOP",
+      "sirket": "Koppers Holdings Inc.",
+      "bildiren": "Simcoe Capital Management, LLC ve diğerleri",
+      "pay_yuzde": 4.8,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1315257/000092189526003418/0000921895-26-003418-index.htm"
+    },
+    {
+      "tarih": "2026-12-30",
+      "dosyalama": "2026-12-31T21:30:23Z",
+      "ticker": "MPU",
+      "sirket": "Mega Matrix Inc.",
+      "bildiren": "Starwin Technology Limited ve diğerleri",
+      "pay_yuzde": 9.034,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1953021/000121390026134631/0001213900-26-134631-index.htm"
+    },
+    {
+      "tarih": "2026-12-30",
+      "dosyalama": "2026-12-31T21:30:16Z",
+      "ticker": "MPU",
+      "sirket": "Mega Matrix Inc.",
+      "bildiren": "Yucheng Hu",
+      "pay_yuzde": 3.045,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1953021/000121390026134629/0001213900-26-134629-index.htm"
+    },
+    {
+      "tarih": "2026-12-29",
+      "dosyalama": "2026-12-31T21:22:16Z",
+      "ticker": "BOC",
+      "sirket": "Boston Omaha Corporation",
+      "bildiren": "Magnolia Capital Fund, LP ve diğerleri",
+      "pay_yuzde": 17.5,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1494582/000139834426022714/0001398344-26-022714-index.htm"
+    },
+    {
+      "tarih": "2026-12-29",
+      "dosyalama": "2026-12-31T21:17:56Z",
+      "ticker": "NREF",
+      "sirket": "NexPoint Real Estate Finance, Inc.",
+      "bildiren": "DONDERO JAMES D ve diğerleri",
+      "pay_yuzde": 56.1,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1786248/000143774926040979/0001437749-26-040979-index.htm"
+    },
+    {
+      "tarih": "2026-12-31",
+      "dosyalama": "2026-12-31T21:14:25Z",
+      "ticker": "AOS",
+      "sirket": "A. O. Smith Corporation",
+      "bildiren": "Smith Family Voting Trust",
+      "pay_yuzde": 19.5,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/91142/000089706926002102/0000897069-26-002102-index.htm"
+    },
+    {
+      "tarih": "2026-12-30",
+      "dosyalama": "2026-12-31T21:13:42Z",
+      "ticker": "BORR",
+      "sirket": "Borr Drilling Limited",
+      "bildiren": "Drew Holdings Ltd. ve diğerleri",
+      "pay_yuzde": 17.8,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1715497/000119312526516390/0001193125-26-516390-index.htm"
+    },
+    {
+      "tarih": "2026-12-31",
+      "dosyalama": "2026-12-31T21:10:34Z",
+      "ticker": "NDSN",
+      "sirket": "NORDSON CORPORATION",
+      "bildiren": "Jennifer A. Savage",
+      "pay_yuzde": 4.7,
+      "tur": "13G",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/72331/000110465926141973/0001104659-26-141973-index.htm"
+    },
+    {
+      "tarih": "2026-11-20",
+      "dosyalama": "2026-12-31T21:10:16Z",
+      "ticker": "EVRL",
+      "sirket": "Everli Global Holdings Inc.",
+      "bildiren": "Melar Acquisition Sponsor I LLC ve diğerleri",
+      "pay_yuzde": 47.1,
+      "tur": "13G",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/2016221/000121390026134601/0001213900-26-134601-index.htm"
+    },
+    {
+      "tarih": "2026-12-29",
+      "dosyalama": "2026-12-31T21:04:44Z",
+      "ticker": "STTK",
+      "sirket": "Shattuck Labs, Inc.",
+      "bildiren": "Prosight Fund, LP ve diğerleri",
+      "pay_yuzde": 10.14,
+      "tur": "13G",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1680367/000161720126000010/0001617201-26-000010-index.htm"
+    },
+    {
+      "tarih": "2026-12-29",
+      "dosyalama": "2026-12-31T21:01:10Z",
+      "ticker": "TE",
+      "sirket": "T1 Energy Inc.",
+      "bildiren": "Encompass Capital Advisors LLC ve diğerleri",
+      "pay_yuzde": 19.99,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1992243/000092189526003417/0000921895-26-003417-index.htm"
+    },
+    {
+      "tarih": "2026-12-24",
+      "dosyalama": "2026-12-31T20:17:32Z",
+      "ticker": "SVBL",
+      "sirket": "SILVER BULL RESOURCES, INC.",
+      "bildiren": "LSM Holdings Ltd.",
+      "pay_yuzde": 6.3,
+      "tur": "13G",
+      "degisiklik": false,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1031093/000217077826000001/0002170778-26-000001-index.htm"
+    },
+    {
+      "tarih": "2026-12-30",
+      "dosyalama": "2026-12-31T19:49:44Z",
+      "ticker": "TORO",
+      "sirket": "TORO CORP.",
+      "bildiren": "Pani Corp. ve diğerleri",
+      "pay_yuzde": 74.7,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1941131/000095015726001394/0000950157-26-001394-index.htm"
+    },
+    {
+      "tarih": "2026-12-21",
+      "dosyalama": "2026-12-31T19:37:41Z",
+      "ticker": "GNE",
+      "sirket": "Genie Energy Ltd.",
+      "bildiren": "Howard S. Jonas",
+      "pay_yuzde": 13.7,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1528356/000121390026134485/0001213900-26-134485-index.htm"
+    },
+    {
+      "tarih": "2026-11-30",
+      "dosyalama": "2026-12-31T19:07:42Z",
+      "ticker": "QSPC",
+      "sirket": "Quantum Space, Inc.",
+      "bildiren": "LMR Partners LLP ve diğerleri",
+      "pay_yuzde": 4.9,
+      "tur": "13G",
+      "degisiklik": false,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/2145371/000101143826000772/0001011438-26-000772-index.htm"
+    },
     {
       "tarih": "2026-12-31",
       "dosyalama": "2026-12-31T18:21:15Z",
@@ -717,28 +959,6 @@
       "sec_link": "https://www.sec.gov/Archives/edgar/data/1261654/000119312526513488/0001193125-26-513488-index.htm"
     },
     {
-      "tarih": "2026-12-24",
-      "dosyalama": "2026-12-29T21:18:14Z",
-      "ticker": "LOCL",
-      "sirket": "Local Bounti Corporation",
-      "bildiren": "McLeod Management Co. LLC ve diğerleri",
-      "pay_yuzde": 5.4,
-      "tur": "13D",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1840780/000119312526513477/0001193125-26-513477-index.htm"
-    },
-    {
-      "tarih": "2026-12-21",
-      "dosyalama": "2026-12-29T21:15:26Z",
-      "ticker": "AGNT",
-      "sirket": "AGNT, INC.",
-      "bildiren": "Gratitude 2022 Trust U/A/D 8/26/22 ve diğerleri",
-      "pay_yuzde": 9.1,
-      "tur": "13D",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1495932/000110465926141376/0001104659-26-141376-index.htm"
-    },
-    {
       "tarih": "2026-12-18",
       "dosyalama": "2026-12-29T21:10:22Z",
       "ticker": "FFM",
@@ -748,50 +968,6 @@
       "tur": "13G",
       "degisiklik": false,
       "sec_link": "https://www.sec.gov/Archives/edgar/data/2160342/000117266126005510/0001172661-26-005510-index.htm"
-    },
-    {
-      "tarih": "2026-12-21",
-      "dosyalama": "2026-12-29T21:08:25Z",
-      "ticker": "JOUT",
-      "sirket": "JOHNSON OUTDOORS INC",
-      "bildiren": "GAMCO INVESTORS, INC. ET AL ve diğerleri",
-      "pay_yuzde": 4.5,
-      "tur": "13D",
-      "degisiklik": false,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/788329/000080724926000111/0000807249-26-000111-index.htm"
-    },
-    {
-      "tarih": "2026-12-28",
-      "dosyalama": "2026-12-29T21:03:51Z",
-      "ticker": "MNRO",
-      "sirket": "MONRO, INC.",
-      "bildiren": "GAMCO INVESTORS, INC. ET AL ve diğerleri",
-      "pay_yuzde": 7.4,
-      "tur": "13D",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/876427/000080724926000110/0000807249-26-000110-index.htm"
-    },
-    {
-      "tarih": "2026-12-21",
-      "dosyalama": "2026-12-29T19:19:50Z",
-      "ticker": "RFL",
-      "sirket": "Rafael Holdings, Inc.",
-      "bildiren": "JONAS HOWARD S",
-      "pay_yuzde": 5.3,
-      "tur": "13D",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1713863/000121390026133481/0001213900-26-133481-index.htm"
-    },
-    {
-      "tarih": "2026-12-22",
-      "dosyalama": "2026-12-29T17:49:27Z",
-      "ticker": "MFA",
-      "sirket": "MFA FINANCIAL, INC.",
-      "bildiren": "Amster Howard ve diğerleri",
-      "pay_yuzde": 6.2,
-      "tur": "13D",
-      "degisiklik": false,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1055160/000090485326000009/0000904853-26-000009-index.htm"
     },
     {
       "tarih": "2026-12-22",
@@ -838,17 +1014,6 @@
       "sec_link": "https://www.sec.gov/Archives/edgar/data/1670076/000119312526511556/0001193125-26-511556-index.htm"
     },
     {
-      "tarih": "2026-12-24",
-      "dosyalama": "2026-12-29T13:54:30Z",
-      "ticker": "VEON",
-      "sirket": "VEON LTD.",
-      "bildiren": "LPE Middle East Limited ve diğerleri",
-      "pay_yuzde": 45.5,
-      "tur": "13D",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1468091/000119312526511422/0001193125-26-511422-index.htm"
-    },
-    {
       "tarih": "2026-12-22",
       "dosyalama": "2026-12-29T13:12:09Z",
       "ticker": "BORR",
@@ -858,83 +1023,6 @@
       "tur": "13G",
       "degisiklik": false,
       "sec_link": "https://www.sec.gov/Archives/edgar/data/1715497/000170593126000004/0001705931-26-000004-index.htm"
-    },
-    {
-      "tarih": "2026-12-17",
-      "dosyalama": "2026-12-29T02:30:03Z",
-      "ticker": "JUNS",
-      "sirket": "JUPITER NEUROSCIENCES, INC.",
-      "bildiren": "Ikarian Capital, LLC ve diğerleri",
-      "pay_yuzde": 12.7,
-      "tur": "13D",
-      "degisiklik": false,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1679628/000119312526511070/0001193125-26-511070-index.htm"
-    },
-    {
-      "tarih": "2026-12-22",
-      "dosyalama": "2026-12-29T02:08:29Z",
-      "ticker": "ELRY",
-      "sirket": "Elroy Air, Inc.",
-      "bildiren": "Columbus Circle 2 Sponsor Co ve diğerleri",
-      "pay_yuzde": 0.1,
-      "tur": "13D",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/2088805/000121390026133288/0001213900-26-133288-index.htm"
-    },
-    {
-      "tarih": "2026-12-23",
-      "dosyalama": "2026-12-29T00:49:07Z",
-      "ticker": "UAA",
-      "sirket": "Under Armour, Inc.",
-      "bildiren": "V. PREM WATSA ve diğerleri",
-      "pay_yuzde": 26.1,
-      "tur": "13D",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1336917/000094787126001135/0000947871-26-001135-index.htm"
-    },
-    {
-      "tarih": "2026-12-18",
-      "dosyalama": "2026-12-29T00:42:52Z",
-      "ticker": "CMCT",
-      "sirket": "Creative Media & Community Trust Corp",
-      "bildiren": "CIM GROUP, INC. ve diğerleri",
-      "pay_yuzde": 13.7,
-      "tur": "13D",
-      "degisiklik": false,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/908311/000149854726000110/0001498547-26-000110-index.htm"
-    },
-    {
-      "tarih": "2026-12-28",
-      "dosyalama": "2026-12-28T23:56:03Z",
-      "ticker": "SRL",
-      "sirket": "Scully Royalty Ltd.",
-      "bildiren": "SUBIN NEIL S ve diğerleri",
-      "pay_yuzde": 12.8,
-      "tur": "13D",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/16859/000121390026133244/0001213900-26-133244-index.htm"
-    },
-    {
-      "tarih": "2026-12-22",
-      "dosyalama": "2026-12-28T23:47:34Z",
-      "ticker": "GSHR",
-      "sirket": "Gesher Acquisition Corp. II",
-      "bildiren": "Gesher Acquisition Sponsor II LLC ve diğerleri",
-      "pay_yuzde": 54.07,
-      "tur": "13D",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/2044635/000121390026133240/0001213900-26-133240-index.htm"
-    },
-    {
-      "tarih": "2026-12-28",
-      "dosyalama": "2026-12-28T23:45:53Z",
-      "ticker": "SRL",
-      "sirket": "Scully Royalty Ltd.",
-      "bildiren": "Peter R. Kellogg ve diğerleri",
-      "pay_yuzde": 35.4,
-      "tur": "13D",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/16859/000121390026133239/0001213900-26-133239-index.htm"
     },
     {
       "tarih": "2026-12-23",
@@ -1012,94 +1100,6 @@
       "tur": "13G",
       "degisiklik": false,
       "sec_link": "https://www.sec.gov/Archives/edgar/data/1782303/000121390026133081/0001213900-26-133081-index.htm"
-    },
-    {
-      "tarih": "2026-12-18",
-      "dosyalama": "2026-12-28T21:00:02Z",
-      "ticker": "FFM",
-      "sirket": "Fairmount Biotech Opportunities Corp.",
-      "bildiren": "Perceptive Advisors LLC ve diğerleri",
-      "pay_yuzde": 6.7,
-      "tur": "13G",
-      "degisiklik": false,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/2160342/000119312526510680/0001193125-26-510680-index.htm"
-    },
-    {
-      "tarih": "2026-12-08",
-      "dosyalama": "2026-12-28T19:57:16Z",
-      "ticker": "KOS",
-      "sirket": "Kosmos Energy Ltd.",
-      "bildiren": "Phoenix Financial Ltd. ve diğerleri",
-      "pay_yuzde": 5.61,
-      "tur": "13G",
-      "degisiklik": false,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1509991/000117891326005889/0001178913-26-005889-index.htm"
-    },
-    {
-      "tarih": "2026-10-16",
-      "dosyalama": "2026-12-28T19:37:27Z",
-      "ticker": "TULP",
-      "sirket": "BLOOMIA HOLDINGS, INC.",
-      "bildiren": "Davis Joann Kay",
-      "pay_yuzde": 7.2,
-      "tur": "13G",
-      "degisiklik": false,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/875355/000217023226000002/0002170232-26-000002-index.htm"
-    },
-    {
-      "tarih": "2026-12-23",
-      "dosyalama": "2026-12-28T19:32:46Z",
-      "ticker": "SFM",
-      "sirket": "SPROUTS FARMERS MARKET INC",
-      "bildiren": "FMR LLC ve diğerleri",
-      "pay_yuzde": 5.5,
-      "tur": "13G",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1575515/000031506626003022/0000315066-26-003022-index.htm"
-    },
-    {
-      "tarih": "2026-12-24",
-      "dosyalama": "2026-12-28T17:53:01Z",
-      "ticker": "VJET",
-      "sirket": "Flyte Aviation, Inc.",
-      "bildiren": "SEG JETS SPV I, LLC",
-      "pay_yuzde": 9.94,
-      "tur": "13G",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1716621/000121390026132942/0001213900-26-132942-index.htm"
-    },
-    {
-      "tarih": "2026-12-18",
-      "dosyalama": "2026-12-28T17:49:27Z",
-      "ticker": "AATD",
-      "sirket": "Serapha Bio, Inc.",
-      "bildiren": "Logos Global Management LP ve diğerleri",
-      "pay_yuzde": 5.9,
-      "tur": "13G",
-      "degisiklik": false,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1782303/000093583626000684/0000935836-26-000684-index.htm"
-    },
-    {
-      "tarih": "2026-12-18",
-      "dosyalama": "2026-12-28T17:42:44Z",
-      "ticker": "AVTX",
-      "sirket": "Avalo Therapeutics, Inc.",
-      "bildiren": "Logos Global Management LP ve diğerleri",
-      "pay_yuzde": 5.6,
-      "tur": "13G",
-      "degisiklik": false,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1534120/000093583626000682/0000935836-26-000682-index.htm"
-    },
-    {
-      "tarih": "2026-12-14",
-      "dosyalama": "2026-12-28T17:32:06Z",
-      "ticker": "ENGY",
-      "sirket": "Expion Energy, Inc.",
-      "bildiren": "Ozolins Nicholas Christopher",
-      "pay_yuzde": 8.8,
-      "tur": "13G",
-      "degisiklik": false,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1894954/000217195626000001/0002171956-26-000001-index.htm"
     }
   ]
 }
