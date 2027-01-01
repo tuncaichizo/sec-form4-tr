@@ -1,6 +1,39 @@
 {
-  "guncellendi": "2027-01-01T00:19:12.950Z",
+  "guncellendi": "2027-01-01T07:18:06.750Z",
   "kayitlar": [
+    {
+      "tarih": "2026-12-23",
+      "dosyalama": "2027-01-01T01:09:38Z",
+      "ticker": "SNES",
+      "sirket": "SenesTech, Inc.",
+      "bildiren": "GLENBROOK CAPITAL MANAGEMENT",
+      "pay_yuzde": 34.3,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1680378/000173112226001612/0001731122-26-001612-index.htm"
+    },
+    {
+      "tarih": "2026-12-29",
+      "dosyalama": "2027-01-01T01:00:36Z",
+      "ticker": "AGLT",
+      "sirket": "Agility Robotics, Inc.",
+      "bildiren": "M. Klein Associates, Inc. ve diğerleri",
+      "pay_yuzde": 4.9,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/2074973/000121390026134695/0001213900-26-134695-index.htm"
+    },
+    {
+      "tarih": "2026-12-29",
+      "dosyalama": "2027-01-01T00:47:30Z",
+      "ticker": "TVGN",
+      "sirket": "Tevogen Inc.",
+      "bildiren": "Ryan Saadi",
+      "pay_yuzde": 87,
+      "tur": "13D",
+      "degisiklik": true,
+      "sec_link": "https://www.sec.gov/Archives/edgar/data/1860871/000112329226001736/0001123292-26-001736-index.htm"
+    },
     {
       "tarih": "2026-12-29",
       "dosyalama": "2026-12-31T23:51:37Z",
@@ -860,17 +893,6 @@
       "sec_link": "https://www.sec.gov/Archives/edgar/data/1624326/000110465926141409/0001104659-26-141409-index.htm"
     },
     {
-      "tarih": "2024-03-16",
-      "dosyalama": "2026-12-29T22:00:03Z",
-      "ticker": "NAGE",
-      "sirket": "Niagen Bioscience, Inc.",
-      "bildiren": "Robert N. Fried",
-      "pay_yuzde": 6.1,
-      "tur": "13D",
-      "degisiklik": false,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1386570/000101297526001233/0001012975-26-001233-index.htm"
-    },
-    {
       "tarih": "2026-12-17",
       "dosyalama": "2026-12-29T22:00:02Z",
       "ticker": "MIRA",
@@ -935,28 +957,6 @@
       "tur": "13G",
       "degisiklik": false,
       "sec_link": "https://www.sec.gov/Archives/edgar/data/2160342/000119312526513503/0001193125-26-513503-index.htm"
-    },
-    {
-      "tarih": "2026-12-23",
-      "dosyalama": "2026-12-29T21:26:46Z",
-      "ticker": "HCAT",
-      "sirket": "Health Catalyst, Inc.",
-      "bildiren": "Palogic Value Management, LP ve diğerleri",
-      "pay_yuzde": 8.8,
-      "tur": "13D",
-      "degisiklik": true,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1636422/000110465926141384/0001104659-26-141384-index.htm"
-    },
-    {
-      "tarih": "2026-12-23",
-      "dosyalama": "2026-12-29T21:22:01Z",
-      "ticker": "UTI",
-      "sirket": "Universal Technical Institute, Inc.",
-      "bildiren": "Coliseum Capital Management, LLC ve diğerleri",
-      "pay_yuzde": 6.42,
-      "tur": "13D",
-      "degisiklik": false,
-      "sec_link": "https://www.sec.gov/Archives/edgar/data/1261654/000119312526513488/0001193125-26-513488-index.htm"
     },
     {
       "tarih": "2026-12-18",
